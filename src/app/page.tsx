@@ -31,7 +31,7 @@ const PROMISES = [
   {
     title: "Honest readiness, not a fake score",
     detail:
-      "Objective Reading and Listening are auto-marked to a clear readiness band. Writing and Speaking get AI feedback labelled an estimate. We never invent an official SIRI or Ministry result.",
+      "Objective Reading and Listening are auto-marked to a clear readiness band. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). We never invent an official SIRI or Ministry result.",
   },
   {
     title: "100% original material",
@@ -46,17 +46,17 @@ const PROMISES = [
 ] as const;
 
 const PRICING_LINES = [
-  "Full access to Writing & Speaking AI-evaluation modules across every track",
+  "Full access to Writing & Speaking AI-evaluation modules across every track (speaking answers are typed and graded as text)",
   "Free, unlimited auto-marked Reading, Listening and knowledge-test practice",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official SIRI result",
-  "Full timed mock for your chosen exam, with per-skill readiness and progress tracking",
+  "Timed mocks with a countdown: Indfødsretsprøven-style tests (45 questions, 45 minutes), a Medborgerskabsprøven-style test (25 questions, 30 minutes) and a short timed mock for each language exam",
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
 const FAQ = [
   {
     q: "Which Danish exams does AlmiDanish cover?",
-    a: "The Prøve i Dansk ladder — Prøve i Dansk 1 (A1–A2), 2 (A2–B1, permanent residence) and 3 (B1–B2, citizenship) — plus Studieprøven (≈C1, university admission), all across Reading, Listening, Writing and Speaking. And the two Danish society knowledge tests: the Indfødsretsprøven (citizenship) and the Medborgerskabsprøven (permanent residence). The exams sit under the Ministry of Immigration and Integration. You pick your exam in your account, and your practice and full mock run for it.",
+    a: "The Prøve i Dansk ladder — Prøve i Dansk 1 (A1–A2), 2 (A2–B1, permanent residence) and 3 (B1–B2, citizenship) — plus Studieprøven (≈C1, university admission), all across Reading, Listening, Writing and Speaking. And the two Danish society knowledge tests: the Indfødsretsprøven (citizenship) and the Medborgerskabsprøven (permanent residence). The exams sit under the Ministry of Immigration and Integration. You pick your exam in your account, and your practice and timed mocks run for it.",
   },
   {
     q: "What do I need for Danish citizenship?",
@@ -68,7 +68,7 @@ const FAQ = [
   },
   {
     q: "How does the citizenship track work?",
-    a: "You practise the four skills — Reading, Listening, Writing and Speaking — at the Prøve i Dansk 3 level (B1–B2), and you can practise the Indfødsretsprøven society questions too. Reading, Listening and the knowledge MCQs are auto-marked; Writing and Speaking get honest AI feedback. It's preparation, not the official test, and it points you to what to work on next.",
+    a: "You practise the four skills — Reading, Listening, Writing and Speaking — at the Prøve i Dansk 3 level (B1–B2), and you can practise the Indfødsretsprøven society questions too. Reading, Listening and the knowledge MCQs are auto-marked; Writing and Speaking get honest AI feedback (speaking answers are typed and graded as text). It's preparation, not the official test, and it points you to what to work on next.",
   },
   {
     q: "Is the practice copied from a real exam?",
@@ -76,7 +76,7 @@ const FAQ = [
   },
   {
     q: "How much does AlmiDanish cost?",
-    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and knowledge-test practice are free. In your first 48 hours you also get Writing and Speaking practice with one AI-scored answer of each; unlimited AI feedback and the full timed mock are part of the subscription.",
+    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and knowledge-test practice are free. In your first 48 hours you also get Writing and Speaking practice with one AI-scored answer of each; unlimited AI feedback and the timed mocks are part of the subscription.",
   },
 ] as const;
 
@@ -226,7 +226,8 @@ export default function Home() {
           <h2 className="text-center text-3xl font-semibold text-almi-ink">Start from your goal</h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-base text-almi-text-muted">
             Reading, Listening and the society knowledge questions are auto-marked and free to practise.
-            Writing and Speaking are graded with honest AI feedback against each exam's real criteria.
+            Writing and Speaking are graded with honest AI feedback against each exam's real criteria (speaking answers are
+            typed and graded as text).
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {TRACKS.map((t) => (

@@ -50,7 +50,7 @@ export default async function PracticePage() {
         <p className="mt-2 max-w-2xl text-sm text-almi-text">
           Start from your goal. Reading, Listening and the society knowledge questions are auto-marked
           and free to practise. Writing and Speaking are graded with honest AI-style feedback against
-          the level&apos;s criteria. Every readout is a practice estimate — never an official SIRI or
+          the level&apos;s criteria (speaking answers are typed and graded as text). Every readout is a practice estimate — never an official SIRI or
           Ministry result.
         </p>
       </header>

@@ -73,7 +73,7 @@ const CITIZENSHIP_HEDGE =
 const MISSION_LINE =
   "25% of AlmiDanish proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
-  "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the full timed mock are $12/month after, cancel anytime.";
+  "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the timed mocks are $12/month after, cancel anytime.";
 
 function levelForSubject(subjectSlug: string): ExamMeta {
   // Danish-taught study typically asks for roughly B1–B2. We point demanding /
@@ -305,7 +305,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
         body: [
           isKnowledge
             ? `Every question is auto-marked so you see exactly where you stand. ${READINESS_LINE}`
-            : `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback labelled an estimate. ${READINESS_LINE}`,
+            : `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). ${READINESS_LINE}`,
           CTA_LINE,
         ],
       },
