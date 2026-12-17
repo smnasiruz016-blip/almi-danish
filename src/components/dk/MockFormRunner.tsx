@@ -20,6 +20,7 @@ import { VALUES_PART } from "@/lib/dk/mock-shared";
 import type { PlayState } from "@/lib/dk/play-once";
 import { PlayOnceFragment } from "./PlayOnceFragment";
 import { gradeProductive, type AiFeedback } from "./shared";
+import { BAND_UNIT, countWords } from "@/lib/dk/length";
 
 type Phase = "intro" | "running" | "marking" | "done";
 type AiResult = { status: "graded"; feedback: AiFeedback } | { status: "unavailable" } | { status: "error"; message: string } | { status: "short" } | { status: "empty" };
@@ -259,7 +260,7 @@ function ProductiveTask({ it, text, disabled, onText }: { it: MockClientItem; te
         className="w-full rounded-lg border border-almi-bg-peach bg-almi-paper p-3 text-sm text-almi-ink"
       />
       <p className="text-xs text-almi-text-muted">
-        {text.length} characters{it.charBand ? ` · aim for ${it.charBand.min}–${it.charBand.max}` : ""}
+        {countWords(text)} {BAND_UNIT}{it.charBand ? ` · aim for ${it.charBand.min}–${it.charBand.max} ${BAND_UNIT}` : ""}
       </p>
     </div>
   );

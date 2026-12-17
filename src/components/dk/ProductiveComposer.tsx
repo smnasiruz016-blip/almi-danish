@@ -14,6 +14,7 @@ import type {
   ProductivePayload,
 } from "@/lib/dk/types";
 import { SKILL_LABELS } from "@/lib/dk/registry";
+import { BAND_UNIT, countWords } from "@/lib/dk/length";
 import {
   submitAttempt,
   gradeProductive,
@@ -143,8 +144,9 @@ export function ProductiveComposer({
     );
   }
 
-  const charCount = text.trim().length;
-  const inBand = d.charBand ? charCount >= d.charBand.min && charCount <= d.charBand.max : true;
+  // RR-450: the band is a WORD target, so the counter counts words.
+  const wordCount = countWords(text);
+  const inBand = d.charBand ? wordCount >= d.charBand.min && wordCount <= d.charBand.max : true;
 
   return (
     <div className="space-y-5">
@@ -196,10 +198,10 @@ export function ProductiveComposer({
           <div className="mt-1 flex flex-wrap justify-between gap-2 text-xs">
             {writing && d.charBand ? (
               <span className={inBand ? "text-almi-teal" : "text-almi-text-muted"}>
-                {charCount} characters · target {d.charBand.min}–{d.charBand.max}
+                {wordCount} {BAND_UNIT} · target {d.charBand.min}–{d.charBand.max} {BAND_UNIT}
               </span>
             ) : writing ? (
-              <span className="text-almi-text-muted">{charCount} characters</span>
+              <span className="text-almi-text-muted">{wordCount} {BAND_UNIT}</span>
             ) : (
               <span className="text-almi-text-muted">
                 {d.minSeconds ? `Aim to speak for at least ${d.minSeconds} seconds.` : "Practise aloud from your notes."}{" "}
