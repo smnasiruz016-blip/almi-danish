@@ -1,0 +1,3715 @@
+{
+ "version": "AlmiDanish mocks v1",
+ "summary": {
+  "INDFODSRETSPROVEN": {
+   "counts": {
+    "KNOWLEDGE": 90
+   },
+   "balance": {
+    "3": {
+     "a": 30,
+     "b": 30,
+     "c": 30
+    }
+   }
+  },
+  "MEDBORGERSKABSPROVEN": {
+   "counts": {
+    "KNOWLEDGE": 25
+   },
+   "balance": {
+    "3": {
+     "a": 9,
+     "b": 8,
+     "c": 8
+    }
+   }
+  }
+ },
+ "items": {
+  "INDFODSRETSPROVEN": [
+   {
+    "title": "DK-IND-MA-01",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor mange medlemmer har Folketinget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "149"
+        },
+        {
+         "id": "b",
+         "text": "199"
+        },
+        {
+         "id": "c",
+         "text": "179"
+        }
+       ],
+       "answer": "c",
+       "explanation": "179, including 2 from the Faroe Islands and 2 from Greenland."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-02",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor ofte skal der som minimum være folketingsvalg?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Mindst hvert femte år"
+        },
+        {
+         "id": "b",
+         "text": "Mindst hvert fjerde år"
+        },
+        {
+         "id": "c",
+         "text": "Mindst hvert tredje år"
+        }
+       ],
+       "answer": "b",
+       "explanation": "At least every four years."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-03",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem leder regeringen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kongen"
+        },
+        {
+         "id": "b",
+         "text": "Folketingets formand"
+        },
+        {
+         "id": "c",
+         "text": "Statsministeren"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The prime minister."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-04",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor mange procent af stemmerne skal et parti have for at komme i Folketinget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Mindst 2 procent"
+        },
+        {
+         "id": "b",
+         "text": "Mindst 4 procent"
+        },
+        {
+         "id": "c",
+         "text": "Mindst 5 procent"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The 2 % threshold."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-05",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor mange kommuner er der i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "98"
+        },
+        {
+         "id": "b",
+         "text": "275"
+        },
+        {
+         "id": "c",
+         "text": "14"
+        }
+       ],
+       "answer": "a",
+       "explanation": "98 municipalities since 2007."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-06",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem kan stemme ved folketingsvalg?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Alle over 18 år, der bor i Danmark"
+        },
+        {
+         "id": "b",
+         "text": "Danske statsborgere over 18 år med fast bopæl i riget"
+        },
+        {
+         "id": "c",
+         "text": "Alle danske statsborgere over 16 år, også dem der bor i udlandet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Citizenship, age 18 and residence in the Realm."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-07",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder den bygning, hvor Folketinget holder til?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Christiansborg"
+        },
+        {
+         "id": "b",
+         "text": "Amalienborg"
+        },
+        {
+         "id": "c",
+         "text": "Rosenborg"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Christiansborg."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-08",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er Folketingets Ombudsmands opgave?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At kontrollere, at myndighederne behandler borgerne korrekt"
+        },
+        {
+         "id": "b",
+         "text": "At lede politiet og anklagemyndigheden i hele landet"
+        },
+        {
+         "id": "c",
+         "text": "At dømme i sager mellem borgere"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The Ombudsman supervises public authorities."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-09",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder Danmarks højeste domstol?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Landsretten"
+        },
+        {
+         "id": "b",
+         "text": "Højesteret"
+        },
+        {
+         "id": "c",
+         "text": "Byretten"
+        }
+       ],
+       "answer": "b",
+       "explanation": "The Supreme Court."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-10",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad kaldes den danske model på arbejdsmarkedet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At løn og vilkår aftales mellem arbejdsgivere og fagforeninger"
+        },
+        {
+         "id": "b",
+         "text": "At Folketinget hvert år fastsætter alle lønninger ved lov"
+        },
+        {
+         "id": "c",
+         "text": "At hver kommune bestemmer lønnen"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Collective agreements, no statutory minimum wage."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-11",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem udbetaler folkepension og børne- og ungeydelse?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Skattestyrelsen"
+        },
+        {
+         "id": "b",
+         "text": "Jobcentret"
+        },
+        {
+         "id": "c",
+         "text": "Udbetaling Danmark"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Udbetaling Danmark."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-12",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder den digitale signatur, man bruger til offentlige selvbetjeningsløsninger?",
+       "options": [
+        {
+         "id": "a",
+         "text": "MitID"
+        },
+        {
+         "id": "b",
+         "text": "NemKonto"
+        },
+        {
+         "id": "c",
+         "text": "e-Boks"
+        }
+       ],
+       "answer": "a",
+       "explanation": "MitID."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-13",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår fik Danmark sin første grundlov?",
+       "options": [
+        {
+         "id": "a",
+         "text": "5. maj 1945"
+        },
+        {
+         "id": "b",
+         "text": "9. april 1940"
+        },
+        {
+         "id": "c",
+         "text": "5. juni 1849"
+        }
+       ],
+       "answer": "c",
+       "explanation": "5 June 1849."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-14",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår fik kvinder valgret til Folketinget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1915"
+        },
+        {
+         "id": "b",
+         "text": "1849"
+        },
+        {
+         "id": "c",
+         "text": "1953"
+        }
+       ],
+       "answer": "a",
+       "explanation": "1915."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-15",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår blev Danmark besat af Tyskland?",
+       "options": [
+        {
+         "id": "a",
+         "text": "5. maj 1945"
+        },
+        {
+         "id": "b",
+         "text": "29. august 1943"
+        },
+        {
+         "id": "c",
+         "text": "9. april 1940"
+        }
+       ],
+       "answer": "c",
+       "explanation": "9 April 1940."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-16",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket år blev Sønderjylland genforenet med Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1864"
+        },
+        {
+         "id": "b",
+         "text": "1945"
+        },
+        {
+         "id": "c",
+         "text": "1920"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Reunification 1920."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-17",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket år blev Danmark medlem af EF (i dag EU)?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1957"
+        },
+        {
+         "id": "b",
+         "text": "1973"
+        },
+        {
+         "id": "c",
+         "text": "1993"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1 January 1973."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-18",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken konge fik rejst den store Jellingsten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Gorm den Gamle"
+        },
+        {
+         "id": "b",
+         "text": "Harald Blåtand"
+        },
+        {
+         "id": "c",
+         "text": "Knud den Store"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Harald Bluetooth, about 965."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-19",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår blev reformationen gennemført i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1536"
+        },
+        {
+         "id": "b",
+         "text": "1660"
+        },
+        {
+         "id": "c",
+         "text": "1849"
+        }
+       ],
+       "answer": "a",
+       "explanation": "1536 — Denmark became Lutheran."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-20",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår blev enevælden indført i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1660"
+        },
+        {
+         "id": "b",
+         "text": "1536"
+        },
+        {
+         "id": "c",
+         "text": "1814"
+        }
+       ],
+       "answer": "a",
+       "explanation": "1660–61."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-21",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket land mistede Danmark til Sverige i 1814?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Norge"
+        },
+        {
+         "id": "b",
+         "text": "Island"
+        },
+        {
+         "id": "c",
+         "text": "Skåne"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Norway went to Sweden in 1814."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-22",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket område mistede Danmark efter krigen i 1864?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Skåne, Halland, Blekinge og Bornholm"
+        },
+        {
+         "id": "b",
+         "text": "Hertugdømmerne Slesvig, Holsten og Lauenborg"
+        },
+        {
+         "id": "c",
+         "text": "Norge og Island"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Schleswig, Holstein and Lauenburg."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-23",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem anses for at være grundlæggeren af de danske folkehøjskoler?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Søren Kierkegaard"
+        },
+        {
+         "id": "b",
+         "text": "N.F.S. Grundtvig"
+        },
+        {
+         "id": "c",
+         "text": "H.C. Ørsted"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Grundtvig."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-24",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket land solgte Danmark De Vestindiske Øer til i 1917?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Storbritannien"
+        },
+        {
+         "id": "b",
+         "text": "Frankrig"
+        },
+        {
+         "id": "c",
+         "text": "USA"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Sold to the USA in 1917."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-25",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem skrev eventyret Den grimme ælling?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Karen Blixen"
+        },
+        {
+         "id": "b",
+         "text": "Ludvig Holberg"
+        },
+        {
+         "id": "c",
+         "text": "H.C. Andersen"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Hans Christian Andersen."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-26",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken dansk fysiker fik Nobelprisen i 1922?",
+       "options": [
+        {
+         "id": "a",
+         "text": "H.C. Ørsted"
+        },
+        {
+         "id": "b",
+         "text": "Tycho Brahe"
+        },
+        {
+         "id": "c",
+         "text": "Niels Bohr"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Niels Bohr."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-27",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår fejres sankthans?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Aftenen den 23. juni"
+        },
+        {
+         "id": "b",
+         "text": "Den 5. juni"
+        },
+        {
+         "id": "c",
+         "text": "Den 24. december om eftermiddagen"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Midsummer Eve, 23 June."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-28",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket legetøj stammer fra Billund?",
+       "options": [
+        {
+         "id": "a",
+         "text": "LEGO"
+        },
+        {
+         "id": "b",
+         "text": "Meccano"
+        },
+        {
+         "id": "c",
+         "text": "Playmobil"
+        }
+       ],
+       "answer": "a",
+       "explanation": "LEGO."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-29",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket slot i Helsingør er kendt fra Shakespeares Hamlet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Frederiksborg"
+        },
+        {
+         "id": "b",
+         "text": "Kronborg"
+        },
+        {
+         "id": "c",
+         "text": "Egeskov"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Kronborg."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-30",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er folkekirkens trosretning?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Evangelisk-luthersk"
+        },
+        {
+         "id": "b",
+         "text": "Katolsk"
+        },
+        {
+         "id": "c",
+         "text": "Græsk-ortodoks"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Evangelical Lutheran."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-31",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket land har Danmark landgrænse til?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sverige"
+        },
+        {
+         "id": "b",
+         "text": "Norge"
+        },
+        {
+         "id": "c",
+         "text": "Tyskland"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Only Germany."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-32",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilke dele består Rigsfællesskabet af?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Danmark, Island og Norge"
+        },
+        {
+         "id": "b",
+         "text": "Danmark, Grønland og Island"
+        },
+        {
+         "id": "c",
+         "text": "Danmark, Færøerne og Grønland"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Denmark, the Faroes, Greenland."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-33",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder Danmarks længste å?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Skjern Å"
+        },
+        {
+         "id": "b",
+         "text": "Storå"
+        },
+        {
+         "id": "c",
+         "text": "Gudenå"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Gudenå."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-34",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "På hvilken ø ligger Odense?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Fyn"
+        },
+        {
+         "id": "b",
+         "text": "Sjælland"
+        },
+        {
+         "id": "c",
+         "text": "Lolland"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Funen."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-35",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken bro forbinder Danmark og Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Storebæltsbroen"
+        },
+        {
+         "id": "b",
+         "text": "Lillebæltsbroen"
+        },
+        {
+         "id": "c",
+         "text": "Øresundsbroen"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The Øresund Bridge (2000)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-36",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Må man i Danmark gifte sig med en person af samme køn?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nej"
+        },
+        {
+         "id": "b",
+         "text": "Kun på rådhuset, ikke i kirken"
+        },
+        {
+         "id": "c",
+         "text": "Ja"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Same-sex marriage, also in church, since 2012."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-37",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem bestemmer, hvem en voksen skal gifte sig med?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Familien"
+        },
+        {
+         "id": "b",
+         "text": "Personen selv"
+        },
+        {
+         "id": "c",
+         "text": "Trossamfundet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Forced marriage is a crime."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-38",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Må forældre slå deres børn i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja, hvis barnet har gjort noget forkert"
+        },
+        {
+         "id": "b",
+         "text": "Nej, det er forbudt"
+        },
+        {
+         "id": "c",
+         "text": "Ja, men kun i hjemmet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Banned since 1997."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-39",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad betyder ytringsfrihed i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At man må sige sin mening offentligt, men man er ansvarlig for det efter loven"
+        },
+        {
+         "id": "b",
+         "text": "At man aldrig må kritisere regeringen, kongehuset eller folkekirken offentligt"
+        },
+        {
+         "id": "c",
+         "text": "At kun journalister må udtale sig"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Grundloven § 77 — with legal responsibility."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-40",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Har kvinder og mænd lige rettigheder i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nej, mænd har flere rettigheder"
+        },
+        {
+         "id": "b",
+         "text": "Kun på arbejdsmarkedet"
+        },
+        {
+         "id": "c",
+         "text": "Ja, efter loven"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Equal rights by law."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-41",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem blev konge i Danmark i januar 2024?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Christian 10."
+        },
+        {
+         "id": "b",
+         "text": "Frederik 10."
+        },
+        {
+         "id": "c",
+         "text": "Frederik 9."
+        }
+       ],
+       "answer": "b",
+       "explanation": "14 January 2024."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-42",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket forbehold over for EU stemte danskerne for at afskaffe i 2022?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Euroforbeholdet"
+        },
+        {
+         "id": "b",
+         "text": "Retsforbeholdet om politi"
+        },
+        {
+         "id": "c",
+         "text": "Forsvarsforbeholdet"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Referendum 1 June 2022."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-43",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken helligdag blev afskaffet fra 2024?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kristi himmelfartsdag"
+        },
+        {
+         "id": "b",
+         "text": "Store bededag"
+        },
+        {
+         "id": "c",
+         "text": "Anden pinsedag"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Store bededag abolished as a public holiday."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-44",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "I hvilken periode sidder Danmark i FN's Sikkerhedsråd?",
+       "options": [
+        {
+         "id": "a",
+         "text": "2019–2020"
+        },
+        {
+         "id": "b",
+         "text": "2027–2028"
+        },
+        {
+         "id": "c",
+         "text": "2025–2026"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Elected in 2024 for 2025–26."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MA-45",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket land havde formandskabet for Rådet for Den Europæiske Union i andet halvår 2025?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Danmark"
+        },
+        {
+         "id": "b",
+         "text": "Sverige"
+        },
+        {
+         "id": "c",
+         "text": "Tyskland"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Denmark, July–December 2025."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-01",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem udnævner ministrene formelt?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kongen (monarken) efter statsministerens indstilling"
+        },
+        {
+         "id": "b",
+         "text": "Folketingets formand"
+        },
+        {
+         "id": "c",
+         "text": "Højesteret"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Formally the monarch, on the PM's advice."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-02",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er Grundlovens tredeling af magten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kongen, folkekirken og kommunerne"
+        },
+        {
+         "id": "b",
+         "text": "Lovgivende, udøvende og dømmende magt"
+        },
+        {
+         "id": "c",
+         "text": "Folketinget, EU og NATO"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Separation of powers."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-03",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken dato er det Grundlovsdag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1. maj"
+        },
+        {
+         "id": "b",
+         "text": "15. juni"
+        },
+        {
+         "id": "c",
+         "text": "5. juni"
+        }
+       ],
+       "answer": "c",
+       "explanation": "5 June."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-04",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem har ansvaret for folkeskolen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kommunerne"
+        },
+        {
+         "id": "b",
+         "text": "Regionerne"
+        },
+        {
+         "id": "c",
+         "text": "Staten alene"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Municipalities run the folkeskole."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-05",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad har regionerne først og fremmest ansvaret for?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Folkeskolen"
+        },
+        {
+         "id": "b",
+         "text": "Sygehusene"
+        },
+        {
+         "id": "c",
+         "text": "Politiet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Hospitals."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-06",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor mange års undervisningspligt er der i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "9 år"
+        },
+        {
+         "id": "b",
+         "text": "10 år"
+        },
+        {
+         "id": "c",
+         "text": "12 år"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ten years (0.–9. klasse)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-07",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder byretten, landsretten og Højesteret tilsammen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Folketinget"
+        },
+        {
+         "id": "b",
+         "text": "Ombudsmanden"
+        },
+        {
+         "id": "c",
+         "text": "Domstolene"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The courts."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-08",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor mange ugers ferie har en lønmodtager ret til om året efter ferieloven?",
+       "options": [
+        {
+         "id": "a",
+         "text": "3 uger"
+        },
+        {
+         "id": "b",
+         "text": "7 uger"
+        },
+        {
+         "id": "c",
+         "text": "5 uger"
+        }
+       ],
+       "answer": "c",
+       "explanation": "25 days."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-09",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvordan finansieres det meste af den danske velfærd?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Gennem private forsikringer"
+        },
+        {
+         "id": "b",
+         "text": "Gennem skatter"
+        },
+        {
+         "id": "c",
+         "text": "Gennem gaver fra virksomheder"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Taxes."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-10",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder den myndighed, der opkræver skat?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Udbetaling Danmark"
+        },
+        {
+         "id": "b",
+         "text": "Skattestyrelsen"
+        },
+        {
+         "id": "c",
+         "text": "Rigspolitiet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Skattestyrelsen."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-11",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad får man ved at blive registreret i CPR?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Et pas"
+        },
+        {
+         "id": "b",
+         "text": "Et personnummer"
+        },
+        {
+         "id": "c",
+         "text": "En bankkonto"
+        }
+       ],
+       "answer": "b",
+       "explanation": "A CPR number."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-12",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er en fagforening?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En organisation, der varetager lønmodtagernes interesser"
+        },
+        {
+         "id": "b",
+         "text": "En statslig myndighed, der hjælper arbejdsløse med at finde job"
+        },
+        {
+         "id": "c",
+         "text": "En forening for arbejdsgivere"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Trade union."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-13",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår blev Danmark befriet efter besættelsen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "9. april 1940"
+        },
+        {
+         "id": "b",
+         "text": "5. maj 1945"
+        },
+        {
+         "id": "c",
+         "text": "8. maj 1946"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Liberation 5 May 1945 (announced the evening of 4 May)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-14",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår blev stavnsbåndet ophævet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1849"
+        },
+        {
+         "id": "b",
+         "text": "1788"
+        },
+        {
+         "id": "c",
+         "text": "1915"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1788."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-15",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår blev slaveriet afskaffet i Dansk Vestindien?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1792"
+        },
+        {
+         "id": "b",
+         "text": "1848"
+        },
+        {
+         "id": "c",
+         "text": "1917"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1848."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-16",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår blev Island en selvstændig republik?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1814"
+        },
+        {
+         "id": "b",
+         "text": "1918"
+        },
+        {
+         "id": "c",
+         "text": "1944"
+        }
+       ],
+       "answer": "c",
+       "explanation": "1944."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-17",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår fik Grønland selvstyre?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1953"
+        },
+        {
+         "id": "b",
+         "text": "1979"
+        },
+        {
+         "id": "c",
+         "text": "2009"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Self-government 2009 (home rule 1979)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-18",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår fik Færøerne hjemmestyre?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1979"
+        },
+        {
+         "id": "b",
+         "text": "2009"
+        },
+        {
+         "id": "c",
+         "text": "1948"
+        }
+       ],
+       "answer": "c",
+       "explanation": "1948."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-19",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår blev Danmark medlem af NATO?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1973"
+        },
+        {
+         "id": "b",
+         "text": "1995"
+        },
+        {
+         "id": "c",
+         "text": "1949"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Founding member 1949."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-20",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad skete der med de danske jøder i oktober 1943?",
+       "options": [
+        {
+         "id": "a",
+         "text": "De fleste blev hjulpet i sikkerhed i Sverige"
+        },
+        {
+         "id": "b",
+         "text": "De blev alle deporteret til lejre i Tyskland"
+        },
+        {
+         "id": "c",
+         "text": "De flygtede til Norge"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Most escaped to Sweden."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-21",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad kaldes perioden fra cirka 800 til 1050 i dansk historie?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Middelalderen"
+        },
+        {
+         "id": "b",
+         "text": "Vikingetiden"
+        },
+        {
+         "id": "c",
+         "text": "Enevælden"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Viking Age."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-22",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket år stemte danskerne nej til at indføre euroen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "2000"
+        },
+        {
+         "id": "b",
+         "text": "1992"
+        },
+        {
+         "id": "c",
+         "text": "2015"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Referendum 28 September 2000."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-23",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad blev indført i 1989 som noget af det første i verden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Registreret partnerskab for par af samme køn"
+        },
+        {
+         "id": "b",
+         "text": "Kvinders valgret til Folketinget"
+        },
+        {
+         "id": "c",
+         "text": "Folkepension"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Registered partnership 1989."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-24",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken dansk filosof skrev Enten – Eller?",
+       "options": [
+        {
+         "id": "a",
+         "text": "N.F.S. Grundtvig"
+        },
+        {
+         "id": "b",
+         "text": "Søren Kierkegaard"
+        },
+        {
+         "id": "c",
+         "text": "Ludvig Holberg"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Kierkegaard."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-25",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken dansk forfatter skrev Den afrikanske farm?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Tove Ditlevsen"
+        },
+        {
+         "id": "b",
+         "text": "Herman Bang"
+        },
+        {
+         "id": "c",
+         "text": "Karen Blixen"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Karen Blixen."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-26",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er Dannebrog?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Danmarks nationalsang"
+        },
+        {
+         "id": "b",
+         "text": "Danmarks flag"
+        },
+        {
+         "id": "c",
+         "text": "Et dansk slot"
+        }
+       ],
+       "answer": "b",
+       "explanation": "The flag."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-27",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder Danmarks kongelige nationalsang?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kong Christian stod ved højen mast"
+        },
+        {
+         "id": "b",
+         "text": "Der er et yndigt land"
+        },
+        {
+         "id": "c",
+         "text": "Danmark, nu blunder den lyse nat"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The royal anthem; Der er et yndigt land is the civil anthem."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-28",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken komponist skrev musikken til mange danske sange og symfonier, bl.a. Maskarade?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Carl Nielsen"
+        },
+        {
+         "id": "b",
+         "text": "Edvard Grieg"
+        },
+        {
+         "id": "c",
+         "text": "Jean Sibelius"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Carl Nielsen."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-29",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår fejrer man traditionelt fastelavn?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den sidste dag i december om aftenen"
+        },
+        {
+         "id": "b",
+         "text": "Den 23. juni"
+        },
+        {
+         "id": "c",
+         "text": "Om søndagen syv uger før påske"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Shrovetide Sunday."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-30",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken arkitekt og designer tegnede Ægget og Svanen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Arne Jacobsen"
+        },
+        {
+         "id": "b",
+         "text": "Jørn Utzon"
+        },
+        {
+         "id": "c",
+         "text": "Bjarke Ingels"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Arne Jacobsen."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-31",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er Danmarks hovedstad?",
+       "options": [
+        {
+         "id": "a",
+         "text": "København"
+        },
+        {
+         "id": "b",
+         "text": "Aarhus"
+        },
+        {
+         "id": "c",
+         "text": "Odense"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Copenhagen."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-32",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken bro forbinder Fyn og Sjælland?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Lillebæltsbroen"
+        },
+        {
+         "id": "b",
+         "text": "Storebæltsbroen"
+        },
+        {
+         "id": "c",
+         "text": "Øresundsbroen"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Great Belt Bridge."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-33",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken by er Danmarks næststørste?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Aalborg"
+        },
+        {
+         "id": "b",
+         "text": "Aarhus"
+        },
+        {
+         "id": "c",
+         "text": "Esbjerg"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Aarhus."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-34",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket hav ligger vest for Jylland?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Østersøen"
+        },
+        {
+         "id": "b",
+         "text": "Kattegat"
+        },
+        {
+         "id": "c",
+         "text": "Nordsøen"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The North Sea."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-35",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Omtrent hvor mange indbyggere har Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Omkring 10 millioner"
+        },
+        {
+         "id": "b",
+         "text": "Omkring 6 millioner"
+        },
+        {
+         "id": "c",
+         "text": "Omkring 3 millioner"
+        }
+       ],
+       "answer": "b",
+       "explanation": "About 6 million."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-36",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Må man i Danmark skifte religion eller være uden religion?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nej, alle skal være medlem af folkekirken"
+        },
+        {
+         "id": "b",
+         "text": "Kun hvis man er over 25 år"
+        },
+        {
+         "id": "c",
+         "text": "Ja, der er religionsfrihed"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Freedom of religion."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-37",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad gælder for vold i en familie i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Det er en privat sag for familien"
+        },
+        {
+         "id": "b",
+         "text": "Det er kun strafbart, når det sker uden for hjemmet"
+        },
+        {
+         "id": "c",
+         "text": "Det er strafbart, også når det sker i hjemmet"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Domestic violence is a crime."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-38",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad skal gå forud, hvis religiøse regler og dansk lov er i strid med hinanden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "De religiøse regler"
+        },
+        {
+         "id": "b",
+         "text": "Dansk lov"
+        },
+        {
+         "id": "c",
+         "text": "Familiens beslutning"
+        }
+       ],
+       "answer": "b",
+       "explanation": "The law applies to everyone."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-39",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Må en arbejdsgiver afvise en ansøger på grund af hans eller hendes etniske oprindelse?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nej, det er forbudt"
+        },
+        {
+         "id": "b",
+         "text": "Ja, hvis arbejdsgiveren ønsker det"
+        },
+        {
+         "id": "c",
+         "text": "Ja, i private virksomheder"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Discrimination is banned."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-40",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Værdier",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem har ret til at stemme hemmeligt ved valg?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kun mænd"
+        },
+        {
+         "id": "b",
+         "text": "Alle vælgere"
+        },
+        {
+         "id": "c",
+         "text": "Kun partimedlemmer"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Secret ballot."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-41",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem regerede som dronning i 52 år, indtil januar 2024?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Margrethe 2."
+        },
+        {
+         "id": "b",
+         "text": "Ingrid"
+        },
+        {
+         "id": "c",
+         "text": "Alexandrine"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Queen Margrethe II, 1972–2024."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-42",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder Danmarks kronprins (efter 2024)?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Vincent"
+        },
+        {
+         "id": "b",
+         "text": "Nikolai"
+        },
+        {
+         "id": "c",
+         "text": "Christian"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Crown Prince Christian."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-43",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "I hvilket land er dronning Mary født?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Australien"
+        },
+        {
+         "id": "b",
+         "text": "New Zealand"
+        },
+        {
+         "id": "c",
+         "text": "Canada"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Australia (Tasmania)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-44",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket nordisk land blev medlem af NATO i 2024?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sverige"
+        },
+        {
+         "id": "b",
+         "text": "Finland"
+        },
+        {
+         "id": "c",
+         "text": "Island"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Sweden, March 2024 (Finland 2023)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-IND-MB-45",
+    "exam": "INDFODSRETSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Aktuelt",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket år holdt Danmark folkeafstemning om at afskaffe forsvarsforbeholdet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "2015"
+        },
+        {
+         "id": "b",
+         "text": "2022"
+        },
+        {
+         "id": "c",
+         "text": "2000"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1 June 2022."
+      }
+     ]
+    }
+   }
+  ],
+  "MEDBORGERSKABSPROVEN": [
+   {
+    "title": "DK-MED-MA-01",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem vælger medlemmerne af Folketinget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kongen"
+        },
+        {
+         "id": "b",
+         "text": "Regeringen efter hvert valg"
+        },
+        {
+         "id": "c",
+         "text": "Vælgerne ved valg"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Voters elect the Folketing."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-02",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad laver Folketinget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Dømmer i straffesager og civile sager"
+        },
+        {
+         "id": "b",
+         "text": "Vedtager love og statens budget"
+        },
+        {
+         "id": "c",
+         "text": "Leder politiet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Legislature."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-03",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket valg kan udenlandske statsborgere med lovligt ophold stemme ved efter nogle år?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Folketingsvalg og valg til Europa-Parlamentet"
+        },
+        {
+         "id": "b",
+         "text": "Kommunal- og regionsrådsvalg"
+        },
+        {
+         "id": "c",
+         "text": "Alle valg"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Local and regional elections."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-04",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad betyder det, at Danmark er et konstitutionelt monarki?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kongen bestemmer alle love og udnævner alle dommere selv"
+        },
+        {
+         "id": "b",
+         "text": "Der er ingen konge, kun en præsident valgt af folket"
+        },
+        {
+         "id": "c",
+         "text": "Kongen er statsoverhoved, men magten er begrænset af grundloven"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Constitutional monarchy."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-05",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er en folkeafstemning?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Når vælgerne selv stemmer direkte om et bestemt spørgsmål"
+        },
+        {
+         "id": "b",
+         "text": "Når Folketinget vælger en ny statsminister efter et valg"
+        },
+        {
+         "id": "c",
+         "text": "Når kommunalbestyrelsen vælger en ny borgmester"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Referendum."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-06",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheder",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvornår er man myndig i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Som 16-årig"
+        },
+        {
+         "id": "b",
+         "text": "Som 21-årig"
+        },
+        {
+         "id": "c",
+         "text": "Som 18-årig"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Majority at 18."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-07",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheder",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er den kriminelle lavalder i Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "12 år"
+        },
+        {
+         "id": "b",
+         "text": "18 år"
+        },
+        {
+         "id": "c",
+         "text": "15 år"
+        }
+       ],
+       "answer": "c",
+       "explanation": "15."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-08",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheder",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad sikrer foreningsfriheden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At alle lønmodtagere skal være med i en fagforening"
+        },
+        {
+         "id": "b",
+         "text": "At man må danne foreninger med lovlige formål"
+        },
+        {
+         "id": "c",
+         "text": "At staten bestemmer alle foreninger"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Freedom of association."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-09",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheder",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad sikrer forsamlingsfriheden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At borgere må samles uden våben"
+        },
+        {
+         "id": "b",
+         "text": "At alle skal deltage i demonstrationer"
+        },
+        {
+         "id": "c",
+         "text": "At kun politikere må holde møder"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Freedom of assembly."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-10",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheder",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem kan en kvinde i Danmark gifte sig med?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den hendes far vælger"
+        },
+        {
+         "id": "b",
+         "text": "Kun en person med samme religion og fra samme land"
+        },
+        {
+         "id": "c",
+         "text": "Den hun selv vælger, hvis personen også ønsker det"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Free choice of spouse."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-11",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbejde",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er en overenskomst?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En lov om løn, som Folketinget vedtager hvert år"
+        },
+        {
+         "id": "b",
+         "text": "En aftale om løn og arbejdsvilkår mellem fagforening og arbejdsgiver"
+        },
+        {
+         "id": "c",
+         "text": "En ansøgning om dagpenge fra en ledig lønmodtager"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Collective agreement."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-12",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbejde",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er en a-kasse?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En bank, der giver billige lån til lønmodtagere"
+        },
+        {
+         "id": "b",
+         "text": "En kasse, der kan udbetale dagpenge, hvis man bliver ledig"
+        },
+        {
+         "id": "c",
+         "text": "En del af skattevæsenet, der opkræver ekstra skat"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Unemployment insurance fund."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-13",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbejde",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor kan man få hjælp til at finde arbejde?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Jobcentret"
+        },
+        {
+         "id": "b",
+         "text": "Borgerservice"
+        },
+        {
+         "id": "c",
+         "text": "Sygehuset"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Jobcentre."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-14",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbejde",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad skal man normalt have, når man bliver ansat?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Et særligt pas udstedt af arbejdsgiveren"
+        },
+        {
+         "id": "b",
+         "text": "En lægeerklæring"
+        },
+        {
+         "id": "c",
+         "text": "En skriftlig ansættelseskontrakt"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Written terms of employment."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-15",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Velfærd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad nummer ringer man til ved akut fare for liv?",
+       "options": [
+        {
+         "id": "a",
+         "text": "112"
+        },
+        {
+         "id": "b",
+         "text": "114"
+        },
+        {
+         "id": "c",
+         "text": "1813"
+        }
+       ],
+       "answer": "a",
+       "explanation": "112."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-16",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Velfærd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem skal man normalt kontakte først ved sygdom, der ikke er akut?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Skadestuen på sygehuset"
+        },
+        {
+         "id": "b",
+         "text": "Sin egen læge"
+        },
+        {
+         "id": "c",
+         "text": "Apoteket"
+        }
+       ],
+       "answer": "b",
+       "explanation": "GP first."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-17",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Velfærd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad viser det gule sundhedskort?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At man har betalt skat"
+        },
+        {
+         "id": "b",
+         "text": "At man har ret til gratis læge og hospital"
+        },
+        {
+         "id": "c",
+         "text": "At man har dansk statsborgerskab og må stemme"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Health insurance card."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-18",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Velfærd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er en sundhedsplejerske?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En person, der besøger familier med små børn"
+        },
+        {
+         "id": "b",
+         "text": "En læge på sygehuset"
+        },
+        {
+         "id": "c",
+         "text": "En ansat på apoteket, der giver medicin"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Health visitor."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-19",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Velfærd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Er det gratis at gå i folkeskole?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nej, man betaler hver måned"
+        },
+        {
+         "id": "b",
+         "text": "Kun for danske statsborgere"
+        },
+        {
+         "id": "c",
+         "text": "Ja"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Free."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-20",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdag",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor skal man henvende sig for at få et CPR-nummer, når man flytter til Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Borgerservice i kommunen"
+        },
+        {
+         "id": "b",
+         "text": "Politistationen i byen"
+        },
+        {
+         "id": "c",
+         "text": "Banken, hvor man har sin konto"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Citizen service in the municipality."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-21",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdag",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad bruger offentlige myndigheder til at sende digital post til borgere?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Digital Post (fx i e-Boks eller borger.dk)"
+        },
+        {
+         "id": "b",
+         "text": "Facebook og andre sociale medier"
+        },
+        {
+         "id": "c",
+         "text": "Almindelig sms fra en privat telefon"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Digital Post."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-22",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdag",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad er SU?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Statens Uddannelsesstøtte til studerende"
+        },
+        {
+         "id": "b",
+         "text": "En særlig skat på nye biler og motorcykler"
+        },
+        {
+         "id": "c",
+         "text": "En privat sygeforsikring for unge"
+        }
+       ],
+       "answer": "a",
+       "explanation": "State education grant."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-23",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvad hedder Danmarks valuta?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kroner"
+        },
+        {
+         "id": "b",
+         "text": "Euro"
+        },
+        {
+         "id": "c",
+         "text": "Pund"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Danish krone."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-24",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem er Danmarks statsoverhoved?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Statsministeren"
+        },
+        {
+         "id": "b",
+         "text": "Folketingets formand"
+        },
+        {
+         "id": "c",
+         "text": "Kongen"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The monarch."
+      }
+     ]
+    }
+   },
+   {
+    "title": "DK-MED-MA-25",
+    "exam": "MEDBORGERSKABSPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Samfund",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken international organisation blev Danmark medlem af i 1973?",
+       "options": [
+        {
+         "id": "a",
+         "text": "NATO (Atlantpagten)"
+        },
+        {
+         "id": "b",
+         "text": "EF (i dag EU)"
+        },
+        {
+         "id": "c",
+         "text": "FN"
+        }
+       ],
+       "answer": "b",
+       "explanation": "EC in 1973."
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -227,3 +227,27 @@ export function pickPractice(
       : stableShuffle(pool, seed ^ hashSeed(`${exam}:${skill}`));
   return ordered.slice(0, Math.max(0, n));
 }
+
+/**
+ * RR-445 · the whole bank, reachable. pickPractice() was called with no seed, so every learner saw the same first items
+ * of each exam + skill (112 of 270, and never a MATCHING or CLOZE task). This gives each learner their own order of the
+ * WHOLE pool (seeded by learner, exam and skill) and walks it in windows: the round (the day number, plus "Next set")
+ * moves the window, so over successive rounds every item, and every task type, appears. Deterministic: no Math.random.
+ */
+export function pickPracticeFor(
+  exam: DanishExam,
+  skill: DanishSkill,
+  n: number,
+  learnerId: string,
+  round: number,
+): DanishItemSeed[] {
+  const pool = stableShuffle(getItems({ exam, skill }), hashSeed(`${learnerId}|${exam}:${skill}`));
+  const size = Math.min(Math.max(0, n), pool.length);
+  if (!size) return [];
+  const r = Math.max(0, Math.floor(round));
+  const start = ((r % pool.length) * size) % pool.length;
+  return Array.from({ length: size }, (_, i) => pool[(start + i) % pool.length]);
+}
+
+/** The day number used as the base practice round: it changes once a day (UTC). */
+export const practiceDay = (now: Date = new Date()) => Math.floor(now.getTime() / 86_400_000);

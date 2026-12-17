@@ -1,0 +1,666 @@
+{
+  "/audio/dk/practice/134egfz.mp3": {
+    "kind": "practice",
+    "title": "Fields and questions",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 23.3,
+    "bytes": 140636
+  },
+  "/audio/dk/practice/13cexpy.mp3": {
+    "kind": "practice",
+    "title": "Ordering at a café",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 2.7,
+    "bytes": 17084
+  },
+  "/audio/dk/practice/13oytav.mp3": {
+    "kind": "practice",
+    "title": "Lecture on memory",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 32.0,
+    "bytes": 192620
+  },
+  "/audio/dk/practice/148xa50.mp3": {
+    "kind": "practice",
+    "title": "My brother's age",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 6.1,
+    "bytes": 37244
+  },
+  "/audio/dk/practice/14wq4vp.mp3": {
+    "kind": "practice",
+    "title": "The apartment",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 3.1,
+    "bytes": 18956
+  },
+  "/audio/dk/practice/16lmopj.mp3": {
+    "kind": "practice",
+    "title": "Podcast on sleep",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 21.2,
+    "bytes": 127820
+  },
+  "/audio/dk/practice/17d8rye.mp3": {
+    "kind": "practice",
+    "title": "People and jobs",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 5.6,
+    "bytes": 34364
+  },
+  "/audio/dk/practice/17pnmsc.mp3": {
+    "kind": "practice",
+    "title": "Anna at work",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 4.7,
+    "bytes": 28892
+  },
+  "/audio/dk/practice/18a1wht.mp3": {
+    "kind": "practice",
+    "title": "Events and times",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 6.1,
+    "bytes": 37388
+  },
+  "/audio/dk/practice/1aip89z.mp3": {
+    "kind": "practice",
+    "title": "Match person to shopping item",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.2,
+    "bytes": 86060
+  },
+  "/audio/dk/practice/1b16eh2.mp3": {
+    "kind": "practice",
+    "title": "The bus to the centre",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 2.9,
+    "bytes": 17660
+  },
+  "/audio/dk/practice/1cnayby.mp3": {
+    "kind": "practice",
+    "title": "Energy sources",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 24.0,
+    "bytes": 144524
+  },
+  "/audio/dk/practice/1h0zvd4.mp3": {
+    "kind": "practice",
+    "title": "Match departments to tasks",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.1,
+    "bytes": 109388
+  },
+  "/audio/dk/practice/1hcf8j7.mp3": {
+    "kind": "practice",
+    "title": "Match speaker to weekend plan",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.7,
+    "bytes": 88940
+  },
+  "/audio/dk/practice/1hde5o0.mp3": {
+    "kind": "practice",
+    "title": "Doctor's appointment",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.5,
+    "bytes": 111404
+  },
+  "/audio/dk/practice/1hqabaf.mp3": {
+    "kind": "practice",
+    "title": "Seminar on sleep",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 33.0,
+    "bytes": 198668
+  },
+  "/audio/dk/practice/1hztp00.mp3": {
+    "kind": "practice",
+    "title": "Lecture on migration",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 31.5,
+    "bytes": 189740
+  },
+  "/audio/dk/practice/1j29wm3.mp3": {
+    "kind": "practice",
+    "title": "Radio interview on food waste",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.1,
+    "bytes": 121196
+  },
+  "/audio/dk/practice/1jsrprq.mp3": {
+    "kind": "practice",
+    "title": "Shop opening time",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 3.8,
+    "bytes": 23420
+  },
+  "/audio/dk/practice/1lfg2j6.mp3": {
+    "kind": "practice",
+    "title": "Phone message from the dentist",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 18.7,
+    "bytes": 112556
+  },
+  "/audio/dk/practice/1mcgfuj.mp3": {
+    "kind": "practice",
+    "title": "Interview about learning Danish",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.8,
+    "bytes": 119468
+  },
+  "/audio/dk/practice/1mfjp5q.mp3": {
+    "kind": "practice",
+    "title": "Colleague on the phone",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.1,
+    "bytes": 85484
+  },
+  "/audio/dk/practice/1mm0e32.mp3": {
+    "kind": "practice",
+    "title": "Reading habits claim",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 26.1,
+    "bytes": 156908
+  },
+  "/audio/dk/practice/1mygihe.mp3": {
+    "kind": "practice",
+    "title": "Weather tomorrow",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 5.1,
+    "bytes": 31484
+  },
+  "/audio/dk/practice/1n1c0ql.mp3": {
+    "kind": "practice",
+    "title": "Message about a package",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 21.2,
+    "bytes": 128108
+  },
+  "/audio/dk/practice/1ourmd7.mp3": {
+    "kind": "practice",
+    "title": "Neighbour's request",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.1,
+    "bytes": 115004
+  },
+  "/audio/dk/practice/1qlq16u.mp3": {
+    "kind": "practice",
+    "title": "Vaccine claim",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.6,
+    "bytes": 172028
+  },
+  "/audio/dk/practice/1ui1doc.mp3": {
+    "kind": "practice",
+    "title": "Health message",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 16.3,
+    "bytes": 98300
+  },
+  "/audio/dk/practice/1v92jha.mp3": {
+    "kind": "practice",
+    "title": "Train announcement",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 16.7,
+    "bytes": 100604
+  },
+  "/audio/dk/practice/1w3pm3n.mp3": {
+    "kind": "practice",
+    "title": "Weekend visit",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 4.3,
+    "bytes": 26156
+  },
+  "/audio/dk/practice/4kvfqd.mp3": {
+    "kind": "practice",
+    "title": "Ethics claim",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 30.4,
+    "bytes": 182828
+  },
+  "/audio/dk/practice/7yvb6m.mp3": {
+    "kind": "practice",
+    "title": "Match announcements to places",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.4,
+    "bytes": 117164
+  },
+  "/audio/dk/practice/8c1wel.mp3": {
+    "kind": "practice",
+    "title": "At the bakery",
+    "voices": [
+      "da-DK-ChristelNeural",
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 4,
+    "rate": -8,
+    "durationSec": 16.0,
+    "bytes": 96428
+  },
+  "/audio/dk/practice/9gi5ic.mp3": {
+    "kind": "practice",
+    "title": "School information meeting",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.7,
+    "bytes": 112556
+  },
+  "/audio/dk/practice/b42v2v.mp3": {
+    "kind": "practice",
+    "title": "Thinkers and ideas",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 27.2,
+    "bytes": 164108
+  },
+  "/audio/dk/practice/gif8z1.mp3": {
+    "kind": "practice",
+    "title": "Colleague asks a favour",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.6,
+    "bytes": 112268
+  },
+  "/audio/dk/practice/h5jlxz.mp3": {
+    "kind": "practice",
+    "title": "Talk on biodiversity",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 33.2,
+    "bytes": 199532
+  },
+  "/audio/dk/practice/hlc9ej.mp3": {
+    "kind": "practice",
+    "title": "Lecture on architecture",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 34.8,
+    "bytes": 209468
+  },
+  "/audio/dk/practice/i0wlte.mp3": {
+    "kind": "practice",
+    "title": "Gym membership",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.1,
+    "bytes": 115148
+  },
+  "/audio/dk/practice/jazi5t.mp3": {
+    "kind": "practice",
+    "title": "Voicemail from a friend",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 16.1,
+    "bytes": 97436
+  },
+  "/audio/dk/practice/jzmi07.mp3": {
+    "kind": "practice",
+    "title": "Days and weather",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 6.8,
+    "bytes": 41132
+  },
+  "/audio/dk/practice/k8bwiz.mp3": {
+    "kind": "practice",
+    "title": "Call to the kommune",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 16.6,
+    "bytes": 99884
+  },
+  "/audio/dk/practice/l0f9kh.mp3": {
+    "kind": "practice",
+    "title": "Match person to appointment",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.8,
+    "bytes": 89516
+  },
+  "/audio/dk/practice/m1tmsh.mp3": {
+    "kind": "practice",
+    "title": "Discussion on statistics",
+    "voices": [
+      "da-DK-ChristelNeural",
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 2,
+    "rate": 0,
+    "durationSec": 32.4,
+    "bytes": 194780
+  },
+  "/audio/dk/practice/mmvr63.mp3": {
+    "kind": "practice",
+    "title": "Economics claim",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 30.1,
+    "bytes": 180956
+  },
+  "/audio/dk/practice/mr58u4.mp3": {
+    "kind": "practice",
+    "title": "Where is Thomas from",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 5.2,
+    "bytes": 31916
+  },
+  "/audio/dk/practice/my9it6.mp3": {
+    "kind": "practice",
+    "title": "Weather on the radio",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 15.8,
+    "bytes": 95276
+  },
+  "/audio/dk/practice/nghdgd.mp3": {
+    "kind": "practice",
+    "title": "Shop hours",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 5.2,
+    "bytes": 31772
+  },
+  "/audio/dk/practice/ofobmk.mp3": {
+    "kind": "practice",
+    "title": "Match hobbies to reasons",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.9,
+    "bytes": 114140
+  },
+  "/audio/dk/practice/p2o70g.mp3": {
+    "kind": "practice",
+    "title": "Train platform",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 2.9,
+    "bytes": 17804
+  },
+  "/audio/dk/practice/qrh4yl.mp3": {
+    "kind": "practice",
+    "title": "Weather forecast",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.8,
+    "bytes": 125660
+  },
+  "/audio/dk/practice/qzg9jz.mp3": {
+    "kind": "practice",
+    "title": "Food and prices",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 8.1,
+    "bytes": 49340
+  },
+  "/audio/dk/practice/rcvkws.mp3": {
+    "kind": "practice",
+    "title": "Match room to task at work",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 12.5,
+    "bytes": 75836
+  },
+  "/audio/dk/practice/uj6rg4.mp3": {
+    "kind": "practice",
+    "title": "Job interview invitation",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 17.3,
+    "bytes": 104348
+  },
+  "/audio/dk/practice/v93j33.mp3": {
+    "kind": "practice",
+    "title": "Train announcement",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.2,
+    "bytes": 121772
+  },
+  "/audio/dk/practice/xh93dd.mp3": {
+    "kind": "practice",
+    "title": "Supermarket announcement",
+    "voices": [
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 15.5,
+    "bytes": 93404
+  },
+  "/audio/dk/practice/xl9ksa.mp3": {
+    "kind": "practice",
+    "title": "Speakers and views",
+    "voices": [
+      "da-DK-ChristelNeural",
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 30.0,
+    "bytes": 180380
+  },
+  "/audio/dk/practice/xz5ks8.mp3": {
+    "kind": "practice",
+    "title": "Match speakers to opinions",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.2,
+    "bytes": 116156
+  },
+  "/audio/dk/practice/y4i3as.mp3": {
+    "kind": "practice",
+    "title": "Debate on tuition",
+    "voices": [
+      "da-DK-ChristelNeural",
+      "da-DK-JeppeNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 38.2,
+    "bytes": 230204
+  },
+  "/audio/dk/practice/yc8ipi.mp3": {
+    "kind": "practice",
+    "title": "Message from school",
+    "voices": [
+      "da-DK-ChristelNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 16.4,
+    "bytes": 99020
+  }
+}

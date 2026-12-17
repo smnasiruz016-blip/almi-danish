@@ -79,7 +79,7 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 180,
   },
   {
-    exam: "PD3", track: "CITIZENSHIP", slug: "prove-i-dansk-3", name: "Prøve i Dansk 3", cefr: "B2", goalCefr: "B2",
+    exam: "PD3", track: "CITIZENSHIP", slug: "prove-i-dansk-3", name: "Prøve i Dansk 3", cefr: "B1–B2", goalCefr: "B2",
     blurb: "The B2 Danish exam commonly required for Danish citizenship — Reading, Listening, Written Presentation and Speaking.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], lead: true, mockMinutes: 240,
   },
@@ -98,7 +98,7 @@ export const KNOWLEDGE_EXAMS: ExamMeta[] = [
   {
     exam: "INDFODSRETSPROVEN", track: "CITIZENSHIP", slug: "indfodsretsproven", name: "Indfødsretsprøven", cefr: "Knowledge test",
     blurb: "The Danish citizenship knowledge test — society, history and culture, in multiple-choice form. Required for citizenship in addition to Prøve i Dansk 3.",
-    skills: ["KNOWLEDGE"], knowledge: true, mockMinutes: 30,
+    skills: ["KNOWLEDGE"], knowledge: true, mockMinutes: 45,
   },
   {
     exam: "MEDBORGERSKABSPROVEN", track: "PERMANENT_RESIDENCE", slug: "medborgerskabsproven", name: "Medborgerskabsprøven", cefr: "Knowledge test",

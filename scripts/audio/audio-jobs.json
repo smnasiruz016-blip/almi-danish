@@ -1,0 +1,952 @@
+[
+  {
+    "kind": "practice",
+    "title": "Where is Thomas from",
+    "name": "mr58u4",
+    "out": "public/audio/dk/practice/mr58u4.mp3",
+    "url": "/audio/dk/practice/mr58u4.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Hej, jeg hedder Thomas. Jeg kommer fra Sverige, men jeg bor i Danmark nu."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Shop opening time",
+    "name": "1jsrprq",
+    "out": "public/audio/dk/practice/1jsrprq.mp3",
+    "url": "/audio/dk/practice/1jsrprq.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Klokken er ni nu. Butikken åbner klokken ti."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Ordering at a café",
+    "name": "13cexpy",
+    "out": "public/audio/dk/practice/13cexpy.mp3",
+    "url": "/audio/dk/practice/13cexpy.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Jeg vil gerne have en kop te og et stykke kage, tak."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Train platform",
+    "name": "p2o70g",
+    "out": "public/audio/dk/practice/p2o70g.mp3",
+    "url": "/audio/dk/practice/p2o70g.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Toget til Odense kører fra spor tre klokken halv to."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "My brother's age",
+    "name": "148xa50",
+    "out": "public/audio/dk/practice/148xa50.mp3",
+    "url": "/audio/dk/practice/148xa50.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Min bror hedder Mikkel. Han er ti år ældre end mig. Jeg er tyve år."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weekend visit",
+    "name": "1w3pm3n",
+    "out": "public/audio/dk/practice/1w3pm3n.mp3",
+    "url": "/audio/dk/practice/1w3pm3n.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "I weekenden besøger vi min mormor. Hun bor på landet."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weather tomorrow",
+    "name": "1mygihe",
+    "out": "public/audio/dk/practice/1mygihe.mp3",
+    "url": "/audio/dk/practice/1mygihe.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Det bliver solrigt og varmt i morgen. Temperaturen bliver femogtyve grader."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Shop hours",
+    "name": "nghdgd",
+    "out": "public/audio/dk/practice/nghdgd.mp3",
+    "url": "/audio/dk/practice/nghdgd.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Butikken har åbent fra mandag til fredag. I weekenden er der lukket."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Anna at work",
+    "name": "17pnmsc",
+    "out": "public/audio/dk/practice/17pnmsc.mp3",
+    "url": "/audio/dk/practice/17pnmsc.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Anna arbejder på et kontor. Hun starter klokken otte om morgenen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The apartment",
+    "name": "14wq4vp",
+    "out": "public/audio/dk/practice/14wq4vp.mp3",
+    "url": "/audio/dk/practice/14wq4vp.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Der er tre soveværelser i lejligheden og et stort køkken."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The bus to the centre",
+    "name": "1b16eh2",
+    "out": "public/audio/dk/practice/1b16eh2.mp3",
+    "url": "/audio/dk/practice/1b16eh2.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Bus nummer fem kører til centrum hvert tiende minut."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "People and jobs",
+    "name": "17d8rye",
+    "out": "public/audio/dk/practice/17d8rye.mp3",
+    "url": "/audio/dk/practice/17d8rye.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Lars er kok. Sofie er lærer. Peter er buschauffør."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Food and prices",
+    "name": "qzg9jz",
+    "out": "public/audio/dk/practice/qzg9jz.mp3",
+    "url": "/audio/dk/practice/qzg9jz.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "En kaffe koster femten kroner. En sandwich koster tredive kroner. Et æble koster fem kroner."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Events and times",
+    "name": "18a1wht",
+    "out": "public/audio/dk/practice/18a1wht.mp3",
+    "url": "/audio/dk/practice/18a1wht.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Middagen er klokken seks. Bussen kommer klokken fem. Filmen starter klokken syv."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Days and weather",
+    "name": "jzmi07",
+    "out": "public/audio/dk/practice/jzmi07.mp3",
+    "url": "/audio/dk/practice/jzmi07.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Om mandagen regner det. Om tirsdagen er det solrigt. Om onsdagen sner det."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Phone message from the dentist",
+    "name": "1lfg2j6",
+    "out": "public/audio/dk/practice/1lfg2j6.mp3",
+    "url": "/audio/dk/practice/1lfg2j6.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Goddag, det er tandlægeklinikken i Valby. Vi ringer for at minde dig om din tid på fredag klokken ti. Hvis du ikke kan komme, så ring til os på 44 55 66 77 senest torsdag. Husk at børste tænder, inden du kommer. På gensyn."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Train announcement",
+    "name": "1v92jha",
+    "out": "public/audio/dk/practice/1v92jha.mp3",
+    "url": "/audio/dk/practice/1v92jha.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Vi beklager. Toget mod Odense er forsinket cirka tyve minutter på grund af en fejl på skinnerne. Toget forventes nu at afgå fra spor tre klokken kvart over ni. Rejsende bedes holde afstand til kanten af perronen. Tak for tålmodigheden."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "At the bakery",
+    "name": "8c1wel",
+    "out": "public/audio/dk/practice/8c1wel.mp3",
+    "url": "/audio/dk/practice/8c1wel.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Hej, jeg vil gerne have to rugbrød og fire rundstykker."
+      },
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Ja, det bliver seksogfyrre kroner i alt."
+      },
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Kan jeg betale med kort?"
+      },
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Ja, det kan du godt. Bare sæt kortet i maskinen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Message from school",
+    "name": "yc8ipi",
+    "out": "public/audio/dk/practice/yc8ipi.mp3",
+    "url": "/audio/dk/practice/yc8ipi.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Kære forældre. I morgen tager klassen på tur til Zoologisk Have. Børnene skal møde i skolen klokken otte som altid. Husk at give dem en stor madpakke og noget at drikke med. Vi er tilbage igen klokken to. Venlig hilsen, klasselæreren."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weather on the radio",
+    "name": "my9it6",
+    "out": "public/audio/dk/practice/my9it6.mp3",
+    "url": "/audio/dk/practice/my9it6.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Og så vejret. I morgen bliver det køligt med en del regn om formiddagen. Om eftermiddagen klarer det op, og solen kommer frem. Temperaturen bliver omkring tolv grader. Der er en frisk vind fra vest, så tag en jakke på."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Job interview invitation",
+    "name": "uj6rg4",
+    "out": "public/audio/dk/practice/uj6rg4.mp3",
+    "url": "/audio/dk/practice/uj6rg4.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Hej Fatima, det er Henrik fra rengøringsfirmaet Rent Hus. Tak for din ansøgning. Vi vil gerne invitere dig til en samtale på mandag klokken elleve. Kom til vores kontor på Industrivej 8. Ring endelig, hvis tidspunktet ikke passer dig."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Call to the kommune",
+    "name": "k8bwiz",
+    "out": "public/audio/dk/practice/k8bwiz.mp3",
+    "url": "/audio/dk/practice/k8bwiz.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Du har ringet til Borgerservice. Alle vores medarbejdere er optaget lige nu. Du er nummer tre i køen. Hvis du vil bestille tid, kan du også gøre det på vores hjemmeside. Vent venligst, så kommer du til at tale med en medarbejder."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Voicemail from a friend",
+    "name": "jazi5t",
+    "out": "public/audio/dk/practice/jazi5t.mp3",
+    "url": "/audio/dk/practice/jazi5t.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Hej, det er Anna. Jeg kan desværre ikke komme til middag i aften, fordi jeg skal arbejde længe. Kan vi ikke ses i morgen i stedet? Ring til mig, når du hører beskeden. Vi tales ved. Hej hej."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Supermarket announcement",
+    "name": "xh93dd",
+    "out": "public/audio/dk/practice/xh93dd.mp3",
+    "url": "/audio/dk/practice/xh93dd.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Kære kunder. Vi lukker om ti minutter. Tag venligst jeres sidste varer og gå til kassen nu. Vi åbner igen i morgen klokken otte. Tak fordi I handlede hos os i dag. God aften."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Colleague on the phone",
+    "name": "1mfjp5q",
+    "out": "public/audio/dk/practice/1mfjp5q.mp3",
+    "url": "/audio/dk/practice/1mfjp5q.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Hej Thomas, det er Mads. Jeg kommer lidt for sent på arbejde i dag, fordi bussen er aflyst. Jeg tager cyklen i stedet, så jeg er der om cirka en halv time. Kan du sige det til chefen? Tak."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Health message",
+    "name": "1ui1doc",
+    "out": "public/audio/dk/practice/1ui1doc.mp3",
+    "url": "/audio/dk/practice/1ui1doc.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Goddag, det er sygeplejersken fra lægehuset. Dine blodprøver ser fine ud, og der er ikke noget at være bekymret for. Du behøver ikke at komme forbi igen. Hvis du får spørgsmål, er du velkommen til at ringe. Hav en god dag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match speaker to weekend plan",
+    "name": "1hcf8j7",
+    "out": "public/audio/dk/practice/1hcf8j7.mp3",
+    "url": "/audio/dk/practice/1hcf8j7.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Tre venner fortæller om weekenden. Omar siger: Jeg skal besøge min familie i Aarhus. Lin siger: Jeg bliver hjemme og maler mit soveværelse. Nadia siger: Jeg skal løbe et halvmaraton i parken."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match person to shopping item",
+    "name": "1aip89z",
+    "out": "public/audio/dk/practice/1aip89z.mp3",
+    "url": "/audio/dk/practice/1aip89z.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Familien skriver en indkøbsliste. Far skal huske mælk og æg til morgenmaden. Mor skal købe et nyt viskestykke til køkkenet. Sønnen Yusuf skal købe æbler og bananer til sin madpakke."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match person to appointment",
+    "name": "l0f9kh",
+    "out": "public/audio/dk/practice/l0f9kh.mp3",
+    "url": "/audio/dk/practice/l0f9kh.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Tre kolleger taler om ugen. Sara skal til møde med sin sagsbehandler på jobcentret om onsdagen. Peter skal til lægen for at få en vaccination om torsdagen. Mai skal til forældremøde på skolen om fredagen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match room to task at work",
+    "name": "rcvkws",
+    "out": "public/audio/dk/practice/rcvkws.mp3",
+    "url": "/audio/dk/practice/rcvkws.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "På plejehjemmet fordeler de opgaverne. Ida arbejder i køkkenet og laver frokost til beboerne. Kasper gør rent på badeværelserne. Lena sidder på kontoret og svarer på telefonen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Train announcement",
+    "name": "v93j33",
+    "out": "public/audio/dk/practice/v93j33.mp3",
+    "url": "/audio/dk/practice/v93j33.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Vi vil gerne informere om, at toget mod København er cirka ti minutter forsinket. Årsagen er et signalproblem længere fremme på strækningen. Vi beklager de gener, det måtte give. Passagerer, der skal videre med et tog fra hovedbanegården, bedes henvende sig til personalet, hvis de er i tvivl om deres videre rejse."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Doctor's appointment",
+    "name": "1hde5o0",
+    "out": "public/audio/dk/practice/1hde5o0.mp3",
+    "url": "/audio/dk/practice/1hde5o0.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Godmorgen, det er lægehuset. Jeg ringer, fordi du har bestilt en tid til på torsdag klokken elleve. Desværre er lægen blevet syg, så vi bliver nødt til at flytte din tid. Kan du i stedet komme mandag klokken ni? Hvis det ikke passer, finder vi selvfølgelig en anden dag, der passer bedre for dig."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Radio interview on food waste",
+    "name": "1j29wm3",
+    "out": "public/audio/dk/practice/1j29wm3.mp3",
+    "url": "/audio/dk/practice/1j29wm3.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "I studiet har vi i dag en kok, der arbejder med at mindske madspild. Hun fortæller, at danske husholdninger hvert år smider store mængder god mad ud, ofte fordi folk ikke ved, hvordan de skal bruge rester. Hendes bedste råd er at planlægge ugens måltider, inden man går i supermarkedet, og at fryse mad ned, før den bliver for gammel."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Message about a package",
+    "name": "1n1c0ql",
+    "out": "public/audio/dk/practice/1n1c0ql.mp3",
+    "url": "/audio/dk/practice/1n1c0ql.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Hej, det er pakkeshoppen på hjørnet. Vi har modtaget en pakke til dig, og den ligger klar til afhentning. Du skal huske at tage et billede af dit ID og din pakkekode med, når du henter den. Vi har åbent alle hverdage til klokken atten og om lørdagen til klokken fjorten. Pakken bliver hos os i syv dage, før den bliver sendt retur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Colleague asks a favour",
+    "name": "gif8z1",
+    "out": "public/audio/dk/practice/gif8z1.mp3",
+    "url": "/audio/dk/practice/gif8z1.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Du, jeg ville lige høre, om du kunne tage min vagt på fredag? Min datter har fået fri fra skole, og jeg vil gerne bruge dagen sammen med hende. Jeg skal nok tage en af dine vagter til gengæld, hvis du får brug for det senere. Sig endelig til, hvis det ikke passer, så finder jeg en anden løsning."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weather forecast",
+    "name": "qrh4yl",
+    "out": "public/audio/dk/practice/qrh4yl.mp3",
+    "url": "/audio/dk/practice/qrh4yl.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Og så til vejret. I morgen starter dagen gråt med lidt regn i den vestlige del af landet. Hen på eftermiddagen trækker skyerne væk, og solen kommer frem de fleste steder. Det bliver op til atten grader, men der kan blæse en frisk vind ved kysterne. Til aften bliver det køligere, så tag en trøje med, hvis du skal ud."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Interview about learning Danish",
+    "name": "1mcgfuj",
+    "out": "public/audio/dk/practice/1mcgfuj.mp3",
+    "url": "/audio/dk/practice/1mcgfuj.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Jeg flyttede til Danmark for fem år siden, og i begyndelsen var det svært at forstå folk på gaden. Det, der virkelig hjalp mig, var at melde mig ind i en løbeklub. Der blev jeg nødt til at tale dansk hver uge, og lidt efter lidt turde jeg mere. I dag arbejder jeg som pædagog, og jeg taler dansk hele dagen uden at tænke over det."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "School information meeting",
+    "name": "9gi5ic",
+    "out": "public/audio/dk/practice/9gi5ic.mp3",
+    "url": "/audio/dk/practice/9gi5ic.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Velkommen til forældremødet. I aften vil vi fortælle om det nye skoleår og om den tur, klassen skal på til foråret. Turen går til en lejrskole ved vestkysten, hvor børnene skal overnatte i tre dage. Det er vigtigt, at I husker at underskrive tilladelsen, ellers kan jeres barn desværre ikke komme med."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Gym membership",
+    "name": "i0wlte",
+    "out": "public/audio/dk/practice/i0wlte.mp3",
+    "url": "/audio/dk/practice/i0wlte.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Hej og tak, fordi du ringer til fitnesscenteret. Jeg kan fortælle, at vi lige nu har et tilbud til nye medlemmer. Du betaler ikke oprettelsesgebyr, hvis du melder dig ind inden udgangen af måneden. Selve medlemskabet koster to hundrede og ni og tyve kroner om måneden, og du kan altid opsige det med en måneds varsel."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Podcast on sleep",
+    "name": "16lmopj",
+    "out": "public/audio/dk/practice/16lmopj.mp3",
+    "url": "/audio/dk/practice/16lmopj.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "I dagens afsnit taler vi om søvn. En forsker forklarer, at voksne i gennemsnit har brug for mellem syv og otte timers søvn hver nat for at fungere godt. Hun understreger, at det ikke kun handler om, hvor længe man sover, men også om kvaliteten. Hvis man ser på skærmen lige inden sengetid, kan det gøre det sværere at falde i søvn."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Neighbour's request",
+    "name": "1ourmd7",
+    "out": "public/audio/dk/practice/1ourmd7.mp3",
+    "url": "/audio/dk/practice/1ourmd7.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Hej nabo, det er Mette fra nummer tolv. Vi skal holde en lille fest på lørdag, og der kommer nok en del gæster hen på aftenen. Jeg ville bare sige det på forhånd, så I ikke bliver overraskede over lidt musik. Vi lover at skrue ned ved midnat, og I er selvfølgelig meget velkomne til at kigge forbi, hvis I har lyst."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match speakers to opinions",
+    "name": "xz5ks8",
+    "out": "public/audio/dk/practice/xz5ks8.mp3",
+    "url": "/audio/dk/practice/xz5ks8.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Tre kolleger taler om, hvordan de helst kommer på arbejde. Jonas siger: Jeg tager altid cyklen, for så får jeg lidt motion, inden dagen går i gang. Priya siger: Jeg foretrækker bussen, fordi jeg kan slappe af og læse undervejs. Og Tom siger: Jeg er nødt til at køre i bil, fordi jeg skal hente børnene bagefter."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match departments to tasks",
+    "name": "1h0zvd4",
+    "out": "public/audio/dk/practice/1h0zvd4.mp3",
+    "url": "/audio/dk/practice/1h0zvd4.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Velkommen til kommunens hovednummer. Vi guider dig videre. Har du spørgsmål om skat og betaling, skal du tale med økonomiafdelingen. Handler det om din bolig og husleje, hjælper boligkontoret dig. Og hvis du har brug for hjælp til jobsøgning, sender vi dig videre til jobcentret."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match hobbies to reasons",
+    "name": "ofobmk",
+    "out": "public/audio/dk/practice/ofobmk.mp3",
+    "url": "/audio/dk/practice/ofobmk.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Tre venner fortæller om deres fritidsinteresser. Sofie siger: Jeg synger i et kor, fordi jeg får så meget energi af at være sammen med de andre. Karim siger: Jeg dyrker havearbejde, fordi jeg kan lide at være ude og se tingene gro. Og Ida siger: Jeg maler billeder, fordi det hjælper mig med at slappe af efter en travl dag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match announcements to places",
+    "name": "7yvb6m",
+    "out": "public/audio/dk/practice/7yvb6m.mp3",
+    "url": "/audio/dk/practice/7yvb6m.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Du hører tre korte beskeder i løbet af en dag. Den første lyder: Kære kunder, vi lukker om ti minutter, så tag jeres sidste varer med til kassen nu. Den anden lyder: Næste stop er Nørreport, skift her til S-tog og Metro. Og den tredje lyder: Lægen er klar til dig nu, gå venligst ind i rum tre."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture on memory",
+    "name": "13oytav",
+    "out": "public/audio/dk/practice/13oytav.mp3",
+    "url": "/audio/dk/practice/13oytav.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Velkommen til dagens forelæsning om hukommelse. Vi taler ofte om hukommelsen, som var den et arkiv, hvor minderne ligger uforandrede, indtil vi henter dem frem. Men den moderne kognitionsforskning tegner et ganske andet billede. Hver gang vi genkalder os en episode, rekonstruerer hjernen den nærmest på ny, og under den proces kan minder påvirkes af vores nuværende viden og forventninger. Det forklarer, hvorfor to mennesker kan huske den samme begivenhed vidt forskelligt, og hvorfor vidneudsagn i retssale skal behandles med stor forsigtighed."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Debate on tuition",
+    "name": "y4i3as",
+    "out": "public/audio/dk/practice/y4i3as.mp3",
+    "url": "/audio/dk/practice/y4i3as.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Vi diskuterer i dag, om videregående uddannelse fortsat bør være gratis. Første debattør, værsgo."
+      },
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Gratis uddannelse er en investering, ikke en udgift. Når staten betaler, sikrer vi, at talent og ikke pengepung afgør, hvem der læser videre."
+      },
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": -14,
+        "text": "Men vi må erkende, at en betydelig del af de offentlige midler tilfalder studerende fra velstillede hjem, som ville have studeret uanset. Jeg efterlyser ikke afgifter, men en mere målrettet fordeling af støtten."
+      },
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Der er jeg uenig; enhver form for målretning risikerer at stigmatisere og afskrække netop dem, vi vil hjælpe."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Seminar on sleep",
+    "name": "1hqabaf",
+    "out": "public/audio/dk/practice/1hqabaf.mp3",
+    "url": "/audio/dk/practice/1hqabaf.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "I dette seminar ser vi nærmere på søvnens betydning for indlæring. Flere studier tyder på, at det især er under den dybe søvn, at hjernen konsoliderer det, vi har lært i løbet af dagen. Studerende, der nedprioriterer søvn til fordel for natlæsning op til eksamen, opnår derfor sjældent den ønskede effekt. Faktisk peger forsøg på, at en god nats søvn efter en studiesession kan være mere gavnlig end yderligere timers repetition uden søvn. Pointen er ikke, at repetition er ligegyldig, men at hvile er en aktiv del af selve læreprocessen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture on migration",
+    "name": "1hztp00",
+    "out": "public/audio/dk/practice/1hztp00.mp3",
+    "url": "/audio/dk/practice/1hztp00.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Når vi taler om migration i den offentlige debat, forenkles billedet ofte til et spørgsmål om ind- eller udvandring. Men demografer minder os om, at migration er et langt mere sammensat fænomen. Mange, der flytter over grænser, gør det midlertidigt, cirkulært eller flere gange i løbet af livet. Statistikken, der opgør nettoindvandring for et enkelt år, kan derfor skjule store bevægelser i begge retninger. Hvis politikken bygger på et statisk billede af permanente flytninger, risikerer den at ramme ved siden af den virkelighed, den skal regulere."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Talk on biodiversity",
+    "name": "h5jlxz",
+    "out": "public/audio/dk/practice/h5jlxz.mp3",
+    "url": "/audio/dk/practice/h5jlxz.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Tab af biodiversitet omtales sjaldnere end klimaforandringer, men de to kriser hænger tæt sammen. Sunde økosystemer med mange arter er nemlig mere modstandsdygtige over for forstyrrelser, herunder et varmere klima. Når vi dræner vådområder eller opdyrker artsrige enge, mister vi ikke blot enkelte arter, men også de tjenester, naturen leverer gratis, såsom bestøvning og rensning af vand. Derfor argumenterer flere forskere for, at genopretning af natur bør ses som en integreret del af klimaindsatsen frem for som en konkurrerende dagsorden."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Discussion on statistics",
+    "name": "m1tmsh",
+    "out": "public/audio/dk/practice/m1tmsh.mp3",
+    "url": "/audio/dk/practice/m1tmsh.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Du advarer mod, hvad du kalder gennemsnittets tyranni. Hvad mener du med det?"
+      },
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Jo, når medierne rapporterer et gennemsnit, forsvinder al variationen. Et land kan have en pæn gennemsnitsindkomst, samtidig med at store grupper lever i fattigdom, hvis blot nogle få tjener ekstremt meget. Gennemsnittet er følsomt over for ekstreme værdier, og derfor kan medianen ofte give et mere retvisende billede af, hvordan det står til for den typiske borger. Min pointe er ikke, at gennemsnit er ubrugelige, men at de sjældent bør stå alene."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture on architecture",
+    "name": "hlc9ej",
+    "out": "public/audio/dk/practice/hlc9ej.mp3",
+    "url": "/audio/dk/practice/hlc9ej.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Byplanlægning handler ikke kun om æstetik, men om, hvordan fysiske rammer former menneskers adfærd. Når vi anlægger brede veje og placerer indkøbscentre uden for byen, skaber vi et bilafhængigt samfund, næsten uden at bemærke det. Omvendt kan tætte, blandede kvarterer med korte afstande fremme både gang, cykling og tilfældige møder mellem mennesker. Arkitekten former altså ikke blot bygninger, men indirekte også de sociale mønstre, der udspiller sig imellem dem. Derfor bør planlægning altid ledsages af en refleksion over, hvilket liv vi ønsker at muliggøre."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Vaccine claim",
+    "name": "1qlq16u",
+    "out": "public/audio/dk/practice/1qlq16u.mp3",
+    "url": "/audio/dk/practice/1qlq16u.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "I dagens oplæg vil jeg tale om, hvordan tillid påvirker folkesundheden. Vacciners effektivitet afhænger ikke alene af biologien, men også af, hvor mange der faktisk lader sig vaccinere. Og den tilslutning hviler i høj grad på tillid til myndighederne. I samfund, hvor tilliden er lav, spreder tvivl og misinformation sig hurtigere, og det kan underminere selv en veltilrettelagt indsats. Derfor er kommunikation ikke en eftertanke, men en central del af enhver sundhedsstrategi."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Economics claim",
+    "name": "mmvr63",
+    "out": "public/audio/dk/practice/mmvr63.mp3",
+    "url": "/audio/dk/practice/mmvr63.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Inflation forklares ofte enkelt som for mange penge, der jager for få varer. Men den seneste tids prisstigninger skyldes i vid udstrækning forstyrrelser på udbudssiden, altså flaskehalse i produktion og transport snarere end en overophedet efterspørgsel. Det har betydning for, hvilken medicin der virker. Renteforhøjelser dæmper efterspørgslen, men de kan ikke uden videre løse en knaphed, der bunder i afbrudte forsyningskæder. Derfor er nationalbankernes opgave i øjeblikket usædvanlig vanskelig."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Reading habits claim",
+    "name": "1mm0e32",
+    "out": "public/audio/dk/practice/1mm0e32.mp3",
+    "url": "/audio/dk/practice/1mm0e32.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "En undersøgelse af unges læsevaner giver et mere nuanceret billede, end overskrifterne antyder. Det er rigtigt, at unge læser færre romaner end tidligere generationer, men de læser til gengæld enorme mængder tekst på skærm hver eneste dag. Spørgsmålet er derfor ikke, om de unge læser, men hvad og hvordan de læser. Den dybe, koncentrerede læsning af lange tekster ser ud til at være under pres, og netop den evne er afgørende i en akademisk sammenhæng."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Ethics claim",
+    "name": "4kvfqd",
+    "out": "public/audio/dk/practice/4kvfqd.mp3",
+    "url": "/audio/dk/practice/4kvfqd.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "Når vi diskuterer kunstig intelligens og etik, glider samtalen let over i science fiction om selvbevidste maskiner. Men de påtrængende etiske problemer er langt mere jordnære. De handler om, hvilke data systemerne trænes på, om hvem der holdes ansvarlig, når en algoritme fejler, og om, hvordan bias i historiske data risikerer at blive kodet ind i fremtidige beslutninger. At fokusere ensidigt på fjerne fremtidsscenarier kan faktisk aflede opmærksomheden fra de skævheder, der allerede påvirker mennesker i dag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Speakers and views",
+    "name": "xl9ksa",
+    "out": "public/audio/dk/practice/xl9ksa.mp3",
+    "url": "/audio/dk/practice/xl9ksa.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "Vi har tre paneldeltagere til dagens debat om fjernundervisning."
+      },
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "For mig er den store gevinst fleksibiliteten; studerende kan nu følge undervisning uanset bopæl og livssituation."
+      },
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": -14,
+        "text": "Jeg er mere bekymret for det sociale. Meget læring sker jo i de uformelle samtaler, som forsvinder, når alle sidder derhjemme."
+      },
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": -14,
+        "text": "Min hovedpointe er en anden, nemlig at kvaliteten svinger enormt; noget onlineundervisning er fremragende, andet er blot en optaget forelæsning uden interaktion."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fields and questions",
+    "name": "134egfz",
+    "out": "public/audio/dk/practice/134egfz.mp3",
+    "url": "/audio/dk/practice/134egfz.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "I introduktionen til studiet vil jeg kort skitsere, hvad tre beslægtede fag beskæftiger sig med. Sociologien spørger, hvordan samfundets strukturer former grupper og individer. Psykologien retter i stedet blikket indad og undersøger den enkeltes tanker, følelser og adfærd. Antropologien søger gennem tæt feltarbejde at forstå kultur indefra, ofte i samfund, der adskiller sig markant fra forskerens eget."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Energy sources",
+    "name": "1cnayby",
+    "out": "public/audio/dk/practice/1cnayby.mp3",
+    "url": "/audio/dk/practice/1cnayby.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-ChristelNeural",
+        "pitch": 0,
+        "text": "I denne del af forelæsningen sammenligner vi tre energikilder. Vindkraft er billig i drift, men produktionen svinger med vejret og er derfor svær at planlægge. Kernekraft leverer til gengæld en stabil grundlast døgnet rundt, men rejser vanskelige spørgsmål om affald og sikkerhed. Solceller er blevet bemærkelsesværdigt billige og velegnede til decentral produktion på tage, men de yder naturligvis kun, når solen skinner."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Thinkers and ideas",
+    "name": "b42v2v",
+    "out": "public/audio/dk/practice/b42v2v.mp3",
+    "url": "/audio/dk/practice/b42v2v.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "da-DK-JeppeNeural",
+        "pitch": 0,
+        "text": "I idehistorien støder vi på en række tænkere, hvis grundtanker stadig præger vores samfundsdebat. Én tænker hævdede, at samfundet hviler på en kontrakt, hvor borgerne afgiver en del af deres frihed mod til gengæld at nyde beskyttelse. En anden fremhævede arbejdsdelingen som drivkraften bag velstand, idet specialisering gør produktionen langt mere effektiv. En tredje rettede en skarp kritik mod, at markedet gør menneskers arbejde til en vare på lige fod med andre varer."
+      }
+    ]
+  }
+]
