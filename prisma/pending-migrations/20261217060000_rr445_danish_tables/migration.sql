@@ -6,9 +6,10 @@
 -- this file has no ALTER, DROP or RENAME of anything, and never touches the Icelandic tables, their data, or "User"
 -- (the new tables only reference "User"."id").
 
--- New enum types (none existed).
+-- New enum types (none existed). "DanishExam" is NOT created here: the separate migration
+-- 20261217050000_rr445_user_target_exam_danish (owner GREEN for STOP 4) creates it and moves "User"."targetExam" onto
+-- it. That migration sorts first, so it is applied before this one.
 CREATE TYPE "DanishTrack" AS ENUM ('CITIZENSHIP', 'PERMANENT_RESIDENCE', 'GETTING_STARTED', 'UNIVERSITY');
-CREATE TYPE "DanishExam" AS ENUM ('PD1', 'PD2', 'PD3', 'STUDIEPROVEN', 'INDFODSRETSPROVEN', 'MEDBORGERSKABSPROVEN');
 CREATE TYPE "DanishSkill" AS ENUM ('READING', 'LISTENING', 'WRITING', 'SPEAKING', 'KNOWLEDGE');
 CREATE TYPE "DanishTaskType" AS ENUM ('MCQ_SINGLE', 'MATCHING', 'CLOZE', 'ORDERING', 'TRUE_FALSE', 'WRITING_PROMPT', 'SPEAKING_PROMPT');
 CREATE TYPE "DanishDifficulty" AS ENUM ('FOUNDATION', 'CORE', 'STRETCH');
