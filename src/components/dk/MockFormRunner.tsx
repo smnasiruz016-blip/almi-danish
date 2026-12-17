@@ -20,7 +20,7 @@ import { VALUES_PART } from "@/lib/dk/mock-shared";
 import type { PlayState } from "@/lib/dk/play-once";
 import { PlayOnceFragment } from "./PlayOnceFragment";
 import { gradeProductive, type AiFeedback } from "./shared";
-import { BAND_UNIT, countWords } from "@/lib/dk/length";
+import { BAND_UNIT, MIN_GRADE_CHARS, countWords, gradableLength } from "@/lib/dk/length";
 
 type Phase = "intro" | "running" | "marking" | "done";
 type AiResult = { status: "graded"; feedback: AiFeedback } | { status: "unavailable" } | { status: "error"; message: string } | { status: "short" } | { status: "empty" };
@@ -91,7 +91,7 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
           const id = it.id;
           const text = (textsRef.current[id] ?? "").trim();
           if (!text) { setAi((a) => ({ ...a, [id]: { status: "empty" } })); continue; }
-          if (text.length < 20) { setAi((a) => ({ ...a, [id]: { status: "short" } })); continue; }
+          if (gradableLength(text) < MIN_GRADE_CHARS) { setAi((a) => ({ ...a, [id]: { status: "short" } })); continue; }
           // The existing grader re-loads the task by id on the server (level, criteria, text), with its existing limits.
           const r = await gradeProductive({ itemId: it.id, response: text });
           setAi((a) => ({ ...a, [id]: r }));
