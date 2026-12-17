@@ -26,7 +26,7 @@
 //               submits the mock; the mock route is posted once, with the whole form
 //  D13 RESULT   raw results: "x of N", per area; never a pass/fail verdict on the attempt
 //  D14 AI       writing/speaking answers go to the existing AI grader (gradeProductive → /api/dk/grade); no self-rating
-//  D15 SAVE     a migration creates DanishAttempt (and DanishItem), additive only (it waits in prisma/pending-migrations
+//  D15 SAVE     a migration creates DanishAttempt (and DanishItem), additive only (in prisma/migrations since RR-449; it waited in prisma/pending-migrations
 //               until the owner applies it), and every attempt write logs a clear server error when it fails (the local
 //               proof writes one through the app path and reads it back)
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
@@ -285,8 +285,9 @@ const world = (): World => ({
   project: toClientItem,
   files: new Map([
     ...["src/app/api/dk/mock/submit/route.ts", "src/lib/dk/grade-attempt.ts", "src/components/dk/shared.ts", "src/app/api/dk/grade/route.ts"].map((p) => [p, readFileSync(join(ROOT, p), "utf8")] as [string, string]),
-    // The RR-445 migration lives in prisma/pending-migrations until the owner applies it (a migration in prisma/migrations
-    // is applied by every build, preview builds included, and preview shares the production database). Either place counts.
+    // The RR-445 migration is in prisma/migrations since RR-449 (owner, 17 Dec): preview builds apply it to their own Neon
+    // branch database, and the PRODUCTION build applies it to production. It waited in prisma/pending-migrations before;
+    // either place counts.
     ["__migrations__", ["migrations", "pending-migrations"].filter((d) => existsSync(join(ROOT, "prisma", d))).flatMap((d) => readdirSync(join(ROOT, "prisma", d), { withFileTypes: true }).filter((x) => x.isDirectory()).map((x) => readFileSync(join(ROOT, "prisma", d, x.name, "migration.sql"), "utf8"))).join("\n")],
     ["__rr445__", readFileSync(RR445_MIGRATION, "utf8")],
   ]),
