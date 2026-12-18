@@ -4,7 +4,20 @@
 // and the target now use the same unit: words. Gate: scripts/gates/rr450-word-counter.mts.
 export const BAND_UNIT = "words";
 
-/** Words as a learner counts them: runs of non-space characters. */
+// RR-456 · a word must contain a letter or a digit (the Goethe #38 rule). Before, every run of non-space characters
+// counted, so a lone dash was a word: "Jeg bor i København — det er godt." showed 8 words for 7.
+const IS_WORD = /[\p{L}\p{N}]/u;
+const realWords = (text: string) => text.split(/\s+/).filter((t) => IS_WORD.test(t));
+
+/** Words as a learner counts them: whitespace-separated pieces that contain a letter or a digit. */
 export function countWords(text: string): number {
-  return text.trim().match(/\S+/g)?.length ?? 0;
+  return realWords(text).length;
+}
+
+/** The AI feedback floor: at least this many characters of real words (dashes, dots and extra spaces do not count). */
+export const MIN_GRADE_CHARS = 20;
+
+/** Characters of the answer's real words, joined by one space: what the AI floor measures. */
+export function gradableLength(text: string): number {
+  return realWords(text).join(" ").length;
 }

@@ -14,7 +14,7 @@ import type {
   ProductivePayload,
 } from "@/lib/dk/types";
 import { SKILL_LABELS } from "@/lib/dk/registry";
-import { BAND_UNIT, countWords } from "@/lib/dk/length";
+import { BAND_UNIT, MIN_GRADE_CHARS, countWords, gradableLength } from "@/lib/dk/length";
 import {
   submitAttempt,
   gradeProductive,
@@ -84,7 +84,7 @@ export function ProductiveComposer({
   const d = useMemo(() => readDisplay(item), [item]);
   const writing = isWritingType(item.taskType);
   const isLast = step === items.length - 1;
-  const canGrade = text.trim().length >= 20;
+  const canGrade = gradableLength(text) >= MIN_GRADE_CHARS;
 
   async function getFeedback() {
     if (aiBusy || saved || !canGrade) return;
