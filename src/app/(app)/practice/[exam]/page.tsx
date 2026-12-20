@@ -6,12 +6,15 @@ import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { examBySlug, SKILL_LABELS } from "@/lib/dk/registry";
 import { MOCK_FORMS } from "@/lib/dk/mocks";
+import { LISTENING_DRILLS, NO_LISTENING } from "@/lib/dk/exam-facts";
+import { PackMockList } from "@/components/dk/PackMockList";
+import { packForExam } from "@/lib/dk/pack-2026";
 import { isFreeSkill } from "@/lib/dk/types";
 import type { DanishSkill, DanishTrack } from "@/lib/dk/types";
 
 const TRACK_LABEL: Record<DanishTrack, string> = {
   CITIZENSHIP: "Citizenship — Prøve i Dansk 3 + Indfødsretsprøven",
-  PERMANENT_RESIDENCE: "Permanent residence — Prøve i Dansk 2 + Medborgerskabsprøven",
+  PERMANENT_RESIDENCE: "Permanent residence — Prøve i Dansk 2, Medborgerskabsprøven",
   GETTING_STARTED: "Getting started — Prøve i Dansk 1",
   UNIVERSITY: "University admission — Studieprøven",
 };
@@ -46,6 +49,7 @@ export default async function ExamPage({
 
       <section>
         <h2 className="text-lg font-semibold text-almi-ink">Practise by skill</h2>
+        {exam.skills.includes("LISTENING") ? <p className="mt-1 max-w-2xl text-sm text-almi-text">{exam.exam === "STUDIEPROVEN" ? "Studieprøven has three parts: reading, writing and oral, with no separate listening paper." : NO_LISTENING} {LISTENING_DRILLS}</p> : null}
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           {exam.skills.map((skill: DanishSkill) => {
             const free = isFreeSkill(skill);
@@ -75,6 +79,13 @@ export default async function ExamPage({
           })}
         </div>
       </section>
+
+      {packForExam(exam.slug).length ? (
+        <section>
+          <h2 className="text-lg font-semibold text-almi-ink">Complete timed mocks</h2>
+          <PackMockList mocks={packForExam(exam.slug).map((m) => m.page)} />
+        </section>
+      ) : null}
 
       {MOCK_FORMS.filter((f) => f.examSlug === exam.slug).map((f) => (
         <Link

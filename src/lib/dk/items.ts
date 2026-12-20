@@ -8,6 +8,7 @@
 
 import fs from "fs";
 import path from "path";
+import { packSeedById } from "./pack-2026";
 import type {
   DanishTrack,
   DanishExam,
@@ -150,7 +151,7 @@ export function stableItemId(
  *  This is the function that makes grading authoritative: the route calls it instead of
  *  believing the request. */
 export function getItemById(id: string): DanishItemSeed | undefined {
-  return allItems().find((it) => stableItemId(it) === id);
+  return allItems().find((it) => stableItemId(it) === id) ?? packSeedById(id); // RR-489: a task of a 2026 mock, by its pack id
 }
 
 /**

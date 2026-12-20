@@ -1,62 +1,44 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CHECKED_ON, CITIZENSHIP_FACTS, CITIZENSHIP_RULE, DECIDES, IR_PASS, LISTENING_DRILLS, NO_LISTENING, PASS_RULE, PD3_LEVEL, SRC, testFact } from "@/lib/dk/exam-facts";
+import { PACK_COUNTS } from "@/lib/dk/pack-2026";
 
-// Honest requirements explainer: what Danish you need for citizenship —
-// Prøve i Dansk 3 at B1–B2 — and how to PREPARE for it. Framed as honest
-// preparation, never as beating or getting around SIRI.
+// What Danish you need for citizenship: Prøve i Dansk 3 (B2) and Indfødsretsprøven, and how to PREPARE for them. RR-489:
+// every rule comes from lib/dk/exam-facts.ts (official sources, with the day they were read).
 // HOLDING 2026-08-09 — was `2592000` (30-day ISR). No recurring regeneration under holding; the
 // page is static content that only changes on redeploy anyway. Restore `2592000` to reverse.
 export const revalidate = false;
 
-const SITE = "https://almidanish.almiworld.com";
 const PATH = "/requirements/denmark/prove-i-dansk-3-citizenship";
 
 export const metadata: Metadata = {
-  title: { absolute: "Prøve i Dansk 3 for Citizenship: Honest Readiness Check" },
+  title: { absolute: "Prøve i Dansk 3 for Danish citizenship: level, parts and pass rule" },
   description:
-    "Stop risking residency or citizenship on inflated mock marks. Prøve i Dansk 3 passes on a combined average (speaking counts double) — test your real readiness with AlmiDanish.",
+    "Danish citizenship normally needs Prøve i Dansk 3 (CEFR B2) and Indfødsretsprøven. The three parts, the pass rule (the oral grade counts double), and how to prepare.",
   alternates: { canonical: PATH },
   openGraph: {
-    title: "Prøve i Dansk 3 for citizenship — an honest readiness check",
-    description:
-      "Honest guide to the Danish citizenship language requirement (Prøve i Dansk 3, B1–B2) and how it is passed. Confirm residency and other conditions with SIRI.",
+    title: "Prøve i Dansk 3 for citizenship: level, parts and pass rule",
+    description: "Reading, writing and an oral test at B2, an average of at least 2.0, and Indfødsretsprøven. With official sources.",
   },
 };
 
+const PD3 = testFact("prove-i-dansk-3")!;
 const FAQ = [
-  {
-    q: "What Danish level do I need for citizenship?",
-    a: "The language requirement for Danish citizenship is Prøve i Dansk 3, a Danish-language test set at CEFR B1–B2 across Reading, Listening, Writing and Speaking. The exam is administered under the Ministry of Immigration and Integration. It passes on a combined average (with the oral exam weighted double), not a floor in every section. Passing it demonstrates the language proof — the rest of the application, handled by SIRI, is decided separately.",
-  },
-  {
-    q: "Is passing Prøve i Dansk 3 enough for citizenship?",
-    a: "No — it is the language requirement, not the whole application. Citizenship also depends on residency and other conditions, and those are decided by SIRI. We don't state a fixed number of years or a fixed step, because the conditions change. Always confirm the current requirement for your own situation with SIRI.",
-  },
-  {
-    q: "Which skills does Prøve i Dansk 3 test?",
-    a: "All four language skills at B1–B2: Reading (Læsning), Listening (Lytning), Writing (Skrivning) and Speaking (Tal). Preparing means getting comfortable with everyday Danish across each of them, rather than focusing on only one.",
-  },
-  {
-    q: "How does AlmiDanish help?",
-    a: "AlmiDanish is honest practice, not the official exam. You practise the four language skills (Reading, Listening, Writing, Speaking) at B1–B2 and get a per-skill readiness band (Clear or Borderline) against the real task criteria — an estimate to guide your prep, never an official SIRI or Ministry result.",
-  },
-] as const;
+  { q: "What Danish level do I need for citizenship?", a: `${PD3_LEVEL} ${CITIZENSHIP_RULE}` },
+  { q: "Does Prøve i Dansk 3 have a listening part?", a: `${NO_LISTENING} ${LISTENING_DRILLS}` },
+  { q: "How do I pass Prøve i Dansk 3?", a: `${PASS_RULE} Without a pass in writing part 2 you cannot get 02 or more in writing.` },
+  { q: "Is passing Prøve i Dansk 3 enough for citizenship?", a: `No. You also need Indfødsretsprøven (${IR_PASS}) and you must meet the other conditions. ${DECIDES}` },
+  { q: "How does AlmiDanish help?", a: `${PACK_COUNTS.pd3} complete timed mocks of Prøve i Dansk 3 and ${PACK_COUNTS.ir} of Indfødsretsprøven, with model answers, a reason for every answer and an estimate of your grade. It is practice, never an official result.` },
+];
 
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 };
-
-function Row({ skill, ice, note }: { skill: string; ice: string; note: string }) {
-  return (
-    <div className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 rounded-2xl border border-almi-bg-peach bg-almi-paper p-5 sm:grid-cols-[8rem_6rem_1fr]">
-      <div className="text-sm font-semibold text-almi-ink">{skill}</div>
-      <div className="text-sm font-bold text-almi-coral-deep">{ice}</div>
-      <div className="text-sm text-almi-text sm:col-span-1 col-span-2">{note}</div>
-    </div>
-  );
-}
+const CARD = "mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6";
+const LINK = "font-semibold text-almi-coral-deep underline";
+const PILL = "inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral";
 
 export default function Page() {
   return (
@@ -75,62 +57,32 @@ export default function Page() {
         <header>
           <p className="text-sm font-bold uppercase tracking-widest text-almi-accent-deep">Requirements · Denmark</p>
           <h1 className="mt-2 text-3xl font-semibold leading-tight text-almi-ink sm:text-4xl">
-            What Danish do you need for citizenship? Prøve i Dansk 3 at B1–B2.
+            What Danish do you need for citizenship? Prøve i Dansk 3, at B2.
           </h1>
-          <p className="mt-3 text-base text-almi-text">
-            The Danish-language requirement for citizenship is <strong>Prøve i Dansk 3</strong>, a test set at CEFR{" "}
-            <strong>B1–B2</strong> across Reading, Listening, Writing and Speaking. It sits under the{" "}
-            <strong>Ministry of Immigration and Integration</strong>; residency and citizenship itself are handled by{" "}
-            <strong>SIRI</strong> (Styrelsen for International Rekruttering og Integration).
-            Here&apos;s an honest read on what it covers, how it is passed, and how to prepare for it fairly.
-          </p>
+          <p className="mt-3 text-base text-almi-text">{PD3_LEVEL} {CITIZENSHIP_RULE}</p>
         </header>
 
-        <section className="mt-8 space-y-3">
-          <Row skill="Reading" ice="Læsning" note="Understand short, everyday Danish texts — signs, notices, simple messages and forms." />
-          <Row skill="Listening" ice="Lytning" note="Follow clear, everyday spoken Danish on familiar topics at a natural but unhurried pace." />
-          <Row skill="Writing" ice="Skrivning" note="Write short, practical texts — a note, a form, a simple message — with B1 accuracy." />
-          <Row skill="Speaking" ice="Tale" note="Take part in everyday conversations about everyday matters and answer familiar questions." />
-          <p className="text-xs text-almi-text-muted">
-            All four skills are assessed at B1–B2. This is general information about the language requirement, not advice
-            about your citizenship application.
-          </p>
+        <section className={CARD}>
+          <h2 className="text-xl font-semibold text-almi-ink">The three parts</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-base text-almi-text">{PD3.parts.map((p) => <li key={p}>{p}.</li>)}</ul>
+          <p className="mt-3 text-base text-almi-text">{NO_LISTENING}</p>
+          <p className="mt-2 text-sm text-almi-text">{LISTENING_DRILLS}</p>
         </section>
 
-        <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
+        <section className={CARD}>
           <h2 className="text-xl font-semibold text-almi-ink">How Prøve i Dansk 3 is passed</h2>
-          <p className="mt-3 text-base text-almi-text">
-            Prøve i Dansk 3 passes on a <strong>combined average (≥2.0, with the oral exam weighted double)</strong> — not
-            per-section floors. A strong overall result, with speaking carrying extra weight, matters more than clearing a
-            fixed minimum in every single paper. Marking and pass rules can change, so always{" "}
-            <strong>confirm current rules with SIRI.</strong>
-          </p>
+          <p className="mt-3 text-base text-almi-text">{PASS_RULE} Without a pass in writing part 2 you cannot get 02 or more in writing.</p>
         </section>
 
-        <section className="mt-10">
-          <h2 className="text-xl font-semibold text-almi-ink">The language requirement is only one part</h2>
-          <p className="mt-3 text-base text-almi-text">
-            Passing Prøve i Dansk 3 proves the <strong>language</strong> requirement for citizenship. It does not decide
-            your application on its own — citizenship also depends on <strong>residency and other conditions</strong>, and
-            those are set by <strong>SIRI</strong>. Those rules change over
-            time, so we don&apos;t state a fixed number of years or a fixed step. The reliable move is to check your own
-            situation directly with SIRI rather than assuming.
-          </p>
-        </section>
-
-        <section className="mt-10">
-          <h2 className="text-xl font-semibold text-almi-ink">How to prepare — honestly</h2>
-          <p className="mt-3 text-base text-almi-text">
-            Preparation has the same shape whichever your circumstances: get comfortable with the four language skills —
-            Reading (Læsning), Listening (Lytning), Writing (Skrivning) and Speaking (Tal) — at B1–B2. AlmiDanish lets you
-            practise all of them and shows an honest per-skill readiness band (Clear or Borderline) against the real task
-            criteria — an estimate to guide your prep, never an official SIRI or Ministry of Immigration and Integration
-            result. We help you prepare fairly; we don&apos;t claim to shortcut the process.
-          </p>
+        <section className={CARD}>
+          <h2 className="text-xl font-semibold text-almi-ink">Citizenship asks for more than the language test</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-base text-almi-text">{CITIZENSHIP_FACTS.map((x) => <li key={x}>{x}</li>)}</ul>
+          <p className="mt-3 text-base text-almi-text">There are more conditions and some exceptions. {DECIDES}</p>
+          <p className="mt-3 text-base"><Link href="/requirements/denmark/check" className={LINK}>Check what you still need</Link></p>
         </section>
 
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 text-center shadow-sm">
-          <p className="text-base font-semibold text-almi-ink">Practise the four skills at B1–B2 — honestly.</p>
+          <p className="text-base font-semibold text-almi-ink">Practise Prøve i Dansk 3 and Indfødsretsprøven.</p>
           <Link
             href="/signup"
             className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
@@ -138,14 +90,6 @@ export default function Page() {
             Try free for 48 hours
           </Link>
           <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime</p>
-        </section>
-
-        <section className="mt-10 rounded-2xl border border-almi-accent/40 bg-almi-accent/10 p-5">
-          <p className="text-sm text-almi-ink">
-            <strong>Always confirm your own requirement with SIRI.</strong> Residency and citizenship rules
-            change, and only the official authorities can tell you which conditions apply to your situation. AlmiDanish
-            helps you prepare for the language test — it doesn&apos;t decide or replace the official process.
-          </p>
         </section>
 
         <section className="mt-10">
@@ -160,12 +104,19 @@ export default function Page() {
           </dl>
         </section>
 
+        <p className="mt-6 text-sm text-almi-text">
+          Sources, read {CHECKED_ON}: <a href={SRC.order} target="_blank" rel="noopener noreferrer" className={LINK}>the order on the Danish tests</a>,{" "}
+          <a href={SRC.pd3} target="_blank" rel="noopener noreferrer" className={LINK}>danskogproever.dk</a> and{" "}
+          <a href={SRC.ministry} target="_blank" rel="noopener noreferrer" className={LINK}>the ministry</a>. General information, not legal advice.
+        </p>
+
         <section className="mt-10">
           <h2 className="text-lg font-semibold text-almi-ink">Related</h2>
           <ul className="mt-3 flex flex-wrap gap-2">
-            <li><Link href="/exams/prove-i-dansk-3" className="inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral">Prøve i Dansk 3 (B1–B2) guide</Link></li>
-            <li><Link href="/exams/prove-i-dansk-1" className="inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral">Prøve i Dansk 1 (A1–A2) guide</Link></li>
-            <li><Link href="/exams" className="inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral">All Danish exams</Link></li>
+            <li><Link href="/exams/prove-i-dansk-3" className={PILL}>Prøve i Dansk 3 (B2) guide</Link></li>
+            <li><Link href="/exams/indfodsretsproven" className={PILL}>Indfødsretsprøven guide</Link></li>
+            <li><Link href="/exams/facts" className={PILL}>Test parts, pass marks, dates and fees</Link></li>
+            <li><Link href="/mock#pd3" className={PILL}>Timed mocks</Link></li>
           </ul>
         </section>
       </div>

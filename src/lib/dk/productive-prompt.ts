@@ -61,7 +61,7 @@ export function criteriaOf(item: DanishItemSeed): string[] {
  * is a single valid level, so the fallback always lands. DENMARK IS THE OPPOSITE CASE
  * and the sibling's reassurance must not be carried across:
  *
- *   PD1 "A1–A2"  ·  PD2 "A2–B1"  ·  Indfødsretsprøven / Medborgerskabsprøven
+ *   PD1 "A1 / A2+"  ·  PD2 "B1 / B1+"  ·  Indfødsretsprøven / Medborgerskabsprøven
  *   "Knowledge test"       → isCefrLevel rejects all four, so no level is handed over
  *   PD3 "B2"  ·  Studieprøven "C1"  → resolve
  *

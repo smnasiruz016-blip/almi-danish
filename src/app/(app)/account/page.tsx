@@ -143,7 +143,7 @@ export default async function AccountPage({
       <section className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 shadow-sm">
         <h2 className="text-lg font-semibold text-almi-ink">Which exam are you preparing for?</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
-          Pick Prøve i Dansk 3 (citizenship, B1–B2), Prøve i Dansk 2 (residence, A2–B1), Prøve i Dansk 1 (getting started), Studieprøven (university), or a knowledge test. This sets the default for your practice. You can
+          Pick Prøve i Dansk 3 (citizenship, B2), Prøve i Dansk 2 (residence, B1 / B1+), Prøve i Dansk 1 (getting started), Studieprøven (university), or a knowledge test. This sets the default for your practice. You can
           change it any time.
         </p>
         <form action={setExam} className="mt-4 flex flex-wrap items-center gap-3">
@@ -160,7 +160,7 @@ export default async function AccountPage({
                 </option>
               ))}
             </optgroup>
-            <optgroup label="Permanent residence — Prøve i Dansk 2 + Medborgerskabsprøven">
+            <optgroup label="Permanent residence — Prøve i Dansk 2, Medborgerskabsprøven">
               {ALL_EXAMS.filter((e) => e.track === "PERMANENT_RESIDENCE").map((e) => (
                 <option key={e.exam} value={e.exam}>
                   {e.name} · {e.cefr}
@@ -190,7 +190,7 @@ export default async function AccountPage({
           </button>
         </form>
         <p className="mt-2 text-xs text-almi-text-muted">
-          Not sure which exam you need? Confirm citizenship requirements with SIRI, and
+          Not sure which exam you need? Check the citizenship rules at the Ministry of Immigration and Integration, and
           study-programme requirements with the specific Danish university.
         </p>
       </section>

@@ -23,6 +23,7 @@ import { prisma } from "@/lib/prisma";
 import { gradeObjective } from "@/lib/dk/grading";
 import { getItemById } from "@/lib/dk/items";
 import { isMockItemId } from "@/lib/dk/mocks";
+import { isPackId } from "@/lib/dk/pack-2026";
 import { isObjectiveTask, isFreeSkill } from "@/lib/dk/types";
 import type { ObjectiveAnswer } from "@/lib/dk/types";
 
@@ -56,6 +57,7 @@ export async function gradeAttempt(body: AttemptBody, user: PaidUser): Promise<G
   // RR-445: a knowledge-test mock question is marked only by /api/dk/mock/submit, as part of its whole form (which reveals
   // nothing before Finish). Posted here it would be a per-question answer oracle, so it is refused.
   if (isMockItemId(itemId)) return { ok: false, status: 400, error: "This task belongs to a mock; finish the mock to see results." };
+  if (isPackId(itemId)) return { ok: false, status: 400, error: "This task belongs to a mock; finish the mock to see results." }; // RR-489: the 2026 mocks, same rule
 
   const item = getItemById(itemId);
   if (!item) return { ok: false, status: 404, error: "Unknown item" };

@@ -201,8 +201,10 @@ function check(w: World): string[] {
   if (!page.includes("A practice test in the style of the")) f.push("D6 WORDING   the knowledge-test page does not say \"practice test in the style of the\"");
   if (!page.includes(flat(AKTUELT))) f.push("D6 WORDING   the Indfødsretsprøven page lacks the \"aktuelt\" note");
   for (const form of w.forms.filter(isKnowledge)) if (form.passLine !== PASS_LINES[form.exam]) f.push(`D6 WORDING   ${form.slug} pass line is "${form.passLine}", expected "${PASS_LINES[form.exam]}"`);
+  // RR-489: the official facts (with their sources) and the 2026 packs live here; rr489-world-class.mts G9 + G10 guard them
+  const FACT_FILES = /src\/lib\/dk\/(exam-facts|pack-2026)\.ts$/;
   const OK_OFFICIAL = /is the official pass line|not (an |a )?(real result|official[^."]*)|never an official[^."]*|not official[^."]*/gi;
-  for (const [file, src] of w.sources) if (!src.startsWith("__PACKAGE__ ") && /\bofficial\b/i.test(code(src).replace(OK_OFFICIAL, ""))) f.push(`D6 WORDING   ${file.replace(ROOT, ".")} uses "official" for something other than the pass line`);
+  for (const [file, src] of w.sources) if (!src.startsWith("__PACKAGE__ ") && !FACT_FILES.test(file.replace(/\\/g, "/")) && /\bofficial\b/i.test(code(src).replace(OK_OFFICIAL, ""))) f.push(`D6 WORDING   ${file.replace(ROOT, ".")} uses "official" for something other than the pass line`);
   for (const form of w.forms) if (/\bofficial\b/i.test(form.name + " " + form.kind)) f.push(`D6 WORDING   ${form.slug} is named official`);
   // D7
   const seen = new Set<string>();
@@ -338,7 +340,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "part-clock": ["D11", (w) => patch(w, RUNNER, (s) => s.replace("seconds: s.minutes * 60", "seconds: 600"))],
   "no-timer": ["D12", (w) => patch(w, RUNNER, (s) => s.replace('role="timer"', 'role="status"'))],
   "no-auto-end": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("now >= endsAt) endStep()", "now >= endsAt) setNow(0)"))],
-  "no-auto-submit": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("if (last) {\n      void finish();", "if (last) {\n      setPhase(\"intro\");"))],
+  "no-auto-submit": ["D12", (w) => patch(w, RUNNER, (s) => s.replace(/if \(last\) \{\r?\n\s*void finish\(\);/, "if (last) {\n      setPhase(\"intro\");"))],
   "per-item-post": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("body: JSON.stringify({ form: form.slug, answers: answersRef.current })", "body: JSON.stringify({ itemId: items[0].id })"))],
   verdict: ["D13", (w) => patch(w, RUNNER, (s) => s.replace("your raw results</p>", "your raw results</p><p>{marks.length > 35 ? \"You passed\" : \"You failed\"}</p>"))],
   "no-areas": ["D13", (w) => patch(w, RUNNER, (s) => s.replace("{areas.map(", "{[].map("))],

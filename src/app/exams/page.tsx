@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { MEDBORGER_SHORT, NO_LISTENING, PASS_RULE, PD2_LEVEL, PD3_LEVEL } from "@/lib/dk/exam-facts";
 import {
   LANGUAGE_EXAMS,
   KNOWLEDGE_EXAMS,
@@ -25,7 +26,7 @@ function ExamList({ exams }: { exams: ExamMeta[] }) {
             href={`/exams/${e.slug}`}
             className="flex h-full flex-col rounded-2xl border border-almi-bg-peach bg-almi-paper p-5 hover:border-almi-coral"
           >
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex h-6 min-w-[2.5rem] items-center justify-center rounded-md bg-almi-bg-peach px-1.5 text-xs font-bold text-almi-ink">{e.cefr}</span>
               <span className="text-lg font-semibold text-almi-ink">{e.name}</span>
               {e.lead && <span className="rounded-full bg-almi-coral/15 px-2 py-0.5 text-xs font-semibold text-almi-coral-deep">Citizenship</span>}
@@ -47,18 +48,23 @@ export default function DanishExamsHub() {
         </h1>
         <p className="mt-3 max-w-2xl text-base text-almi-text">
           The Prøve i Dansk ladder (PD1–PD3 and Studieprøven), administered under the Ministry of
-          Immigration and Integration, plus the two Danish society knowledge tests. Each language
-          exam tests Reading, Listening, Writing and Speaking. Pick a level for an honest readiness
-          estimate — never a fabricated official result.
+          Immigration and Integration, plus the two Danish society knowledge tests. {NO_LISTENING} Pick a
+          level for an honest readiness estimate — never a fabricated official result.
+        </p>
+        <p className="mt-3 text-sm">
+          <Link href="/exams/facts" className="font-semibold text-almi-coral-deep underline">Test parts, pass marks, dates and fees</Link>
+          {" · "}
+          <Link href="/requirements/denmark/check" className="font-semibold text-almi-coral-deep underline">What do I still need?</Link>
+          {" · "}
+          <Link href="/mock" className="font-semibold text-almi-coral-deep underline">All timed mocks</Link>
         </p>
 
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">Prøve i Dansk ladder</h2>
           <p className="mt-1 text-sm text-almi-text-muted">
-            The core Danish-language exams. Prøve i Dansk 3 (B1–B2) is commonly required for Danish
-            citizenship; Prøve i Dansk 2 (A2–B1) for permanent residence; Prøve i Dansk 1 (A1–A2) to
-            get started; and Studieprøven (≈C1) for admission to Danish-taught university programmes.
-            Confirm the current residency and citizenship rules with SIRI.
+            {PD2_LEVEL} {PD3_LEVEL} {PASS_RULE} Prøve i Dansk 3 is normally required for Danish
+            citizenship, Prøve i Dansk 2 for permanent residence, and Studieprøven (C1) is for
+            Danish-taught university programmes.
           </p>
           <ExamList exams={LANGUAGE_EXAMS} />
         </section>
@@ -68,8 +74,7 @@ export default function DanishExamsHub() {
           <p className="mt-1 text-sm text-almi-text-muted">
             Multiple-choice tests about Danish society, history and culture — not language
             proficiency. The Indfødsretsprøven is required for citizenship in addition to Prøve i
-            Dansk 3; the Medborgerskabsprøven is used on the permanent-residence path. Our questions
-            are original practice, not the official question bank.
+            Dansk 3. {MEDBORGER_SHORT} Our questions are original practice, not the official question bank.
           </p>
           <ExamList exams={KNOWLEDGE_EXAMS} />
         </section>

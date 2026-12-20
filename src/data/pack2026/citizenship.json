@@ -1,0 +1,4496 @@
+{
+ "product": "AlmiDanish",
+ "pack": "Indfødsretsprøven + Medborgerskabsprøven – original practice mocks",
+ "built": "2026-12-18",
+ "honesty_note_en": "Original AlmiWorld questions on the official study-material themes. Not copied from published official tests or commercial apps. Every fact links to the official page where it was checked.",
+ "source_classes_en": {
+  "listed": "uim.dk / ft.dk / borger.dk / dst.dk / danmarkshistorien.dk (named in the brief)",
+  "official": "Other Danish state bodies: stm.dk, um.dk, kongehuset.dk, natmus.dk, retsinformation.dk, and cas.au.dk (Aarhus University's copy of the danmarkshistorien.dk Open Online Course)"
+ },
+ "indfodsretsproven": {
+  "format": {
+   "questions": 45,
+   "time_min": 45,
+   "split": {
+    "study_material": 35,
+    "current_affairs": 5,
+    "values": 5
+   },
+   "pass_rule": "At least 36 of 45 correct, including at least 4 of the 5 values questions."
+  },
+  "mocks": [
+   {
+    "id": "IR-M1",
+    "questions": [
+     {
+      "id": "IR1-01",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilken periode kaldes normalt vikingetiden i Danmark?",
+      "options": {
+       "A": "Ca. 1397–1523",
+       "B": "Ca. 1536–1660",
+       "C": "Ca. 790–1050"
+      },
+      "key": "C",
+      "answer": "Ca. 790–1050",
+      "explanation_en": "danmarkshistorien.dk dates the Viking Age to 790–1050.",
+      "source": {
+       "title": "danmarkshistorien.dk – Open Online Course: Introduction",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/introduction",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-02",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår gik Harald Blåtand over til kristendommen?",
+      "options": {
+       "A": "I 960'erne",
+       "B": "I 1530'erne",
+       "C": "I 1660'erne"
+      },
+      "key": "A",
+      "answer": "I 960'erne",
+      "explanation_en": "Harald Bluetooth adopted Christianity in the 960s.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 1.4 Viking Age culture",
+       "url": "https://cas.au.dk/en/danish-history/modules/translate-to-english-lektion-1-vikingetiden-790-1050/4-culture",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-03",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilken betydning fik reformationen for kongens forhold til kirken?",
+      "options": {
+       "A": "Kongen blev leder af en selvstændig dansk kirke",
+       "B": "Paven fik endnu større magt over den danske kirke og kongen",
+       "C": "Kirken blev helt adskilt fra staten"
+      },
+      "key": "A",
+      "answer": "Kongen blev leder af en selvstændig dansk kirke",
+      "explanation_en": "With the new Lutheran church (1536–37) the king became leader of an independent Danish church.",
+      "source": {
+       "title": "danmarkshistorien.dk – Module 4: Reformation and power state 1523–1660",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/modules/4-reformation-and-power-state-1523-1660",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-04",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilke landsdele mistede Danmark til Sverige kort før 1660?",
+      "options": {
+       "A": "Skåne, Halland og Blekinge",
+       "B": "Slesvig, Holsten og Lauenborg",
+       "C": "Island, Grønland og Færøerne"
+      },
+      "key": "A",
+      "answer": "Skåne, Halland og Blekinge",
+      "explanation_en": "Shortly before 1660 Denmark lost Skåne, Halland and Blekinge.",
+      "source": {
+       "title": "danmarkshistorien.dk – Module 5: Introduction of absolute monarchy",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/modules/module-5-absolute-monarchy-1660-1814/1-the-introduction-and-consolidation-of-absolute-monarchy",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-05",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår blev stavnsbåndet ophævet?",
+      "options": {
+       "A": "1660",
+       "B": "1788",
+       "C": "1901"
+      },
+      "key": "B",
+      "answer": "1788",
+      "explanation_en": "The adscription (stavnsbånd) was abolished in 1788.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.5 Individualisation and national identity",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/5-individualisation-and-national-identity",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-06",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvem fik valgret til Folketinget efter grundloven af 1849?",
+      "options": {
+       "A": "Mænd over 30 år med egen husstand",
+       "B": "Alle mænd og kvinder over 25 år",
+       "C": "Kun adelige godsejere og præster"
+      },
+      "key": "A",
+      "answer": "Mænd over 30 år med egen husstand",
+      "explanation_en": "In 1849 only men over thirty with their own household could vote.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.3 Revolution, constitutional struggles",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/3-revolution-constitutional-struggles-and-mass-politics",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-07",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilke områder afstod Danmark ved fredsslutningen i oktober 1864?",
+      "options": {
+       "A": "Skåne, Halland og Blekinge",
+       "B": "Øerne Island, Færøerne og Grønland i Nordatlanten",
+       "C": "Hertugdømmerne Slesvig, Holsten og Lauenborg"
+      },
+      "key": "C",
+      "answer": "Hertugdømmerne Slesvig, Holsten og Lauenborg",
+      "explanation_en": "By the peace of 30 October 1864 Denmark ceded Schleswig, Holstein and Lauenburg.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.2 National conflict, war and neutrality",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/2-national-conflict-war-and-neutrality",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-08",
+      "section": "study_material",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvis tanker dannede grundlaget for folkehøjskolebevægelsen?",
+      "options": {
+       "A": "Georg Brandes'",
+       "B": "H.C. Andersens",
+       "C": "N.F.S. Grundtvigs"
+      },
+      "key": "C",
+      "answer": "N.F.S. Grundtvigs",
+      "explanation_en": "The page says Grundtvig's thinking was the basis of the folk high school movement.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.5 Individualisation and national identity",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/5-individualisation-and-national-identity",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-09",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår blev Island anerkendt som en selvstændig stat i personalunion med Danmark?",
+      "options": {
+       "A": "1849",
+       "B": "1918",
+       "C": "1973"
+      },
+      "key": "B",
+      "answer": "1918",
+      "explanation_en": "In 1918 the Icelandic and Danish parliaments recognised Iceland as an independent state.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 7.2 Nation state in the shadow of the world wars",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-7-the-world-war-era-1914-1945/2-the-consolidation-of-the-nation-state-in-the-shadow-of-the-world-wars",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-10",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår blev Danmark angrebet af Tyskland?",
+      "options": {
+       "A": "9. april 1940",
+       "B": "29. august 1943",
+       "C": "1. september 1939"
+      },
+      "key": "A",
+      "answer": "9. april 1940",
+      "explanation_en": "On the morning of 9 April 1940 Denmark was attacked by Germany.",
+      "source": {
+       "title": "Nationalmuseet – German occupation 1940–1945",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-11",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår blev det meddelt i britisk radio, at de tyske tropper i Danmark havde overgivet sig?",
+      "options": {
+       "A": "9. april 1945",
+       "B": "4. maj 1945",
+       "C": "24. oktober 1945"
+      },
+      "key": "B",
+      "answer": "4. maj 1945",
+      "explanation_en": "On 4 May 1945 at 20.35 British radio announced the German surrender in Denmark.",
+      "source": {
+       "title": "Nationalmuseet – German occupation 1940–1945",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-12",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvornår blev Nordisk Råd grundlagt?",
+      "options": {
+       "A": "1973",
+       "B": "1952",
+       "C": "1918"
+      },
+      "key": "B",
+      "answer": "1952",
+      "explanation_en": "The page links Nordic cooperation to the founding of the Nordic Council (1952).",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 8.2 Denmark in the Nordic region, Europe and the Western bloc",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-8-the-post-war-era-1945-1973/2-denmark-in-the-nordic-region-europe-and-the-western-bloc",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-13",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvilke lande blev medlem af EF sammen med Danmark i 1973?",
+      "options": {
+       "A": "Norge og Sverige",
+       "B": "Storbritannien og Irland",
+       "C": "Finland, Østrig og Sverige"
+      },
+      "key": "B",
+      "answer": "Storbritannien og Irland",
+      "explanation_en": "Denmark joined together with the UK and Ireland.",
+      "source": {
+       "title": "um.dk – Danmarks EU-medlemskab",
+       "url": "https://um.dk/eu/info-om-dk-i-eu/danmarks-eu-medlemsskab/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-14",
+      "section": "study_material",
+      "theme": "rigsfaellesskab",
+      "type": "mcq3",
+      "stem": "Hvad fastslog Den Internationale Domstol i Haag i 1933?",
+      "options": {
+       "A": "At Slesvig skulle deles i to afstemningszoner mellem landene",
+       "B": "At Island skulle være en republik",
+       "C": "At Danmark havde suverænitet over hele Grønland"
+      },
+      "key": "C",
+      "answer": "At Danmark havde suverænitet over hele Grønland",
+      "explanation_en": "In 1933 the International Court in The Hague confirmed Danish sovereignty over all of Greenland.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 7.2 Nation state in the shadow of the world wars",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-7-the-world-war-era-1914-1945/2-the-consolidation-of-the-nation-state-in-the-shadow-of-the-world-wars",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-15",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvilken dato er den nuværende danske grundlov fra?",
+      "options": {
+       "A": "5. juni 1849",
+       "B": "5. juni 1953",
+       "C": "5. juni 1915"
+      },
+      "key": "B",
+      "answer": "5. juni 1953",
+      "explanation_en": "The current constitution is Danmarks Riges Grundlov af 5. juni 1953.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-16",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvem har den dømmende magt i Danmark?",
+      "options": {
+       "A": "Folketinget",
+       "B": "Regeringen",
+       "C": "Domstolene"
+      },
+      "key": "C",
+      "answer": "Domstolene",
+      "explanation_en": "Min grundlov: judicial power lies with the courts (domstolene).",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-17",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvilken kirke skal kongen høre til ifølge grundloven?",
+      "options": {
+       "A": "Den evangelisk-lutherske kirke",
+       "B": "Den kirke, kongen selv vælger",
+       "C": "Ingen bestemt kirke"
+      },
+      "key": "A",
+      "answer": "Den evangelisk-lutherske kirke",
+      "explanation_en": "§ 6: the King must belong to the Evangelical-Lutheran church.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-18",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "For hvor mange år vælges Folketingets medlemmer?",
+      "options": {
+       "A": "Fire år",
+       "B": "Tre år",
+       "C": "Fem år"
+      },
+      "key": "A",
+      "answer": "Fire år",
+      "explanation_en": "§ 32: members are elected for four years.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-19",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvor mange gange skal et lovforslag behandles i Folketinget?",
+      "options": {
+       "A": "To gange",
+       "B": "Tre gange",
+       "C": "Én gang"
+      },
+      "key": "B",
+      "answer": "Tre gange",
+      "explanation_en": "§ 41: a bill must be dealt with three times in the Folketing.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-20",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvor stor en andel af alle stemmeberettigede skal mindst stemme ja, før en grundlovsændring er vedtaget?",
+      "options": {
+       "A": "50 procent",
+       "B": "40 procent",
+       "C": "25 procent"
+      },
+      "key": "B",
+      "answer": "40 procent",
+      "explanation_en": "The amendment needs a yes-majority of at least 40% of all voters.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-21",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvilken domstol dømmer i sager mod ministre for deres embedsførelse?",
+      "options": {
+       "A": "Rigsretten",
+       "B": "Byretten",
+       "C": "Den Europæiske Menneskerettighedsdomstol"
+      },
+      "key": "A",
+      "answer": "Rigsretten",
+      "explanation_en": "The Rigsret hears cases against ministers for their conduct in office.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-22",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvilket udvalg i Folketinget behandler forslag til finans- og tillægsbevillingslove?",
+      "options": {
+       "A": "Europaudvalget",
+       "B": "Retsudvalget",
+       "C": "Finansudvalget"
+      },
+      "key": "C",
+      "answer": "Finansudvalget",
+      "explanation_en": "The Finance Committee handles finance and supplementary appropriation bills.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-23",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvilket valgsystem bruges ved folketingsvalg?",
+      "options": {
+       "A": "Forholdstalsvalg",
+       "B": "Flertalsvalg i enkeltmandskredse",
+       "C": "Indirekte valg via valgmænd"
+      },
+      "key": "A",
+      "answer": "Forholdstalsvalg",
+      "explanation_en": "Seats are distributed by proportional representation (forholdstalsvalg).",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-24",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvad blev valgretsalderen til Folketinget sat ned til i 1915?",
+      "options": {
+       "A": "18 år",
+       "B": "25 år",
+       "C": "21 år"
+      },
+      "key": "B",
+      "answer": "25 år",
+      "explanation_en": "In 1915 the voting age dropped from 30 to 25.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-25",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvad siger grundloven om kommunerne?",
+      "options": {
+       "A": "At de ledes af en minister",
+       "B": "At de under statens tilsyn selv styrer deres anliggender",
+       "C": "At de selv kan vedtage love, der går forud for Folketingets love"
+      },
+      "key": "B",
+      "answer": "At de under statens tilsyn selv styrer deres anliggender",
+      "explanation_en": "§ 82: municipalities manage their own affairs under state supervision.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-26",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Til hvilken af disse forsamlinger vælger danske vælgere repræsentanter?",
+      "options": {
+       "A": "Europa-Parlamentet",
+       "B": "FN's Generalforsamling",
+       "C": "NATO's Nordatlantiske Råd"
+      },
+      "key": "A",
+      "answer": "Europa-Parlamentet",
+      "explanation_en": "Danes elect the Folketing, regional and municipal councils and the European Parliament.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-27",
+      "section": "study_material",
+      "theme": "kongehus",
+      "type": "mcq3",
+      "stem": "Hvornår blev Kong Frederik 10. proklameret fra Christiansborg Slots balkon?",
+      "options": {
+       "A": "5. juni 2023",
+       "B": "1. januar 2025",
+       "C": "14. januar 2024"
+      },
+      "key": "C",
+      "answer": "14. januar 2024",
+      "explanation_en": "The proclamation took place on 14 January 2024.",
+      "source": {
+       "title": "kongehuset.dk – Proklamation af H.M. Kong Frederik 10.",
+       "url": "https://kongehuset.dk/foto-video/proklamation-af-h-m-kong-frederik-10-fra-balkonen-paa-christiansborg-slot",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-28",
+      "section": "study_material",
+      "theme": "kongehus",
+      "type": "mcq3",
+      "stem": "Hvem udnævner og afskediger formelt ministrene?",
+      "options": {
+       "A": "Kongen",
+       "B": "Folketingets formand",
+       "C": "Højesteret"
+      },
+      "key": "A",
+      "answer": "Kongen",
+      "explanation_en": "The King formally appoints and dismisses ministers.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-29",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvad indebærer NATO-traktatens artikel 5?",
+      "options": {
+       "A": "At medlemslandene har fælles valuta",
+       "B": "At medlemslandene har fri bevægelighed for arbejdskraft og varer",
+       "C": "At et angreb på ét medlemsland betragtes som et angreb på alle"
+      },
+      "key": "C",
+      "answer": "At et angreb på ét medlemsland betragtes som et angreb på alle",
+      "explanation_en": "Members commit to defend each other if one is attacked.",
+      "source": {
+       "title": "um.dk – NATO: historie",
+       "url": "https://um.dk/danato/om-nato/historie/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-30",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvor mange lande var medlemmer af FN fra pagtens ikrafttræden, herunder Danmark?",
+      "options": {
+       "A": "12",
+       "B": "51",
+       "C": "193"
+      },
+      "key": "B",
+      "answer": "51",
+      "explanation_en": "Denmark is one of 51 countries that were UN members from 24 October 1945.",
+      "source": {
+       "title": "um.dk – Danmark i FN",
+       "url": "https://um.dk/udenrigspolitik/internationalt-samarbejde/fn-da/danmark-i-fn/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-31",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvilket af disse EU-forbehold har Danmark stadig?",
+      "options": {
+       "A": "Euroforbeholdet",
+       "B": "Forsvarsforbeholdet",
+       "C": "Forbeholdet om det indre marked"
+      },
+      "key": "A",
+      "answer": "Euroforbeholdet",
+      "explanation_en": "Remaining opt-outs: the euro, justice and home affairs, and EU citizenship.",
+      "source": {
+       "title": "um.dk – Danmarks EU-medlemskab",
+       "url": "https://um.dk/eu/info-om-dk-i-eu/danmarks-eu-medlemsskab/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-32",
+      "section": "study_material",
+      "theme": "rigsfaellesskab",
+      "type": "mcq3",
+      "stem": "Hvornår fik Grønland hjemmestyre?",
+      "options": {
+       "A": "1948",
+       "B": "1953",
+       "C": "1979"
+      },
+      "key": "C",
+      "answer": "1979",
+      "explanation_en": "Greenland got home rule in 1979.",
+      "source": {
+       "title": "um.dk – Selvstyreordningerne på Færøerne og i Grønland",
+       "url": "https://um.dk/udenrigspolitik/lande-og-regioner/rigsfaellesskabet/selvstyreordningerne-paa-faeroeerne-og-i-groenland/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-33",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "I hvilken periode var Danmark medlem af EFTA?",
+      "options": {
+       "A": "1949–1973",
+       "B": "1973–1992",
+       "C": "1960–1972"
+      },
+      "key": "C",
+      "answer": "1960–1972",
+      "explanation_en": "Denmark joined EFTA at its inauguration in 1960 and left in 1972.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 8.2 Denmark in the Nordic region, Europe and the Western bloc",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-8-the-post-war-era-1945-1973/2-denmark-in-the-nordic-region-europe-and-the-western-bloc",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-34",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvornår holdes kommunal- og regionalvalg?",
+      "options": {
+       "A": "Den sidste søndag i september, året efter folketingsvalget",
+       "B": "Den tredje tirsdag i november i valgåret",
+       "C": "Grundlovsdag den 5. juni i valgåret"
+      },
+      "key": "B",
+      "answer": "Den tredje tirsdag i november i valgåret",
+      "explanation_en": "The election always takes place on the third Tuesday of November.",
+      "source": {
+       "title": "borger.dk – Om kommunale og regionale valg",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/demokrati-og-valg/Kommunal--og-regionsvalg/Om-kommunal-og-regionsraadsvalg",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-35",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvilken lov trådte i kraft i 1976 og byggede på hjælp efter behov?",
+      "options": {
+       "A": "Ferieloven",
+       "B": "Grundloven",
+       "C": "Bistandsloven"
+      },
+      "key": "C",
+      "answer": "Bistandsloven",
+      "explanation_en": "The Social Security Act (bistandslov) came into force in 1976.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 9.3 Growth and welfare dilemmas",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-9-global-times-after-1973/3-growth-and-welfare-dilemmas",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-36",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvornår blev det seneste folketingsvalg afholdt?",
+      "options": {
+       "A": "24. marts 2026",
+       "B": "1. november 2022",
+       "C": "18. november 2025"
+      },
+      "key": "A",
+      "answer": "24. marts 2026",
+      "explanation_en": "Statistics Denmark: Folketingsvalg tirsdag 24. marts 2026.",
+      "source": {
+       "title": "dst.dk – Folketingsvalg tirsdag 24. marts 2026 (nyheder)",
+       "url": "https://www.dst.dk/Valg/Valg2546527/other/nyheder.htm",
+       "class": "listed",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR1-37",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvilke fire partier dannede regering i juni 2026?",
+      "options": {
+       "A": "Socialdemokratiet, Venstre, Moderaterne og Liberal Alliance",
+       "B": "Venstre, Konservative, Liberal Alliance og Dansk Folkeparti",
+       "C": "Socialdemokratiet, SF, Moderaterne og Radikale Venstre"
+      },
+      "key": "C",
+      "answer": "Socialdemokratiet, SF, Moderaterne og Radikale Venstre",
+      "explanation_en": "The 'firkløverregering' platform (June 2026) is signed by S, SF, M and RV leaders.",
+      "source": {
+       "title": "stm.dk – Det politiske grundlag for firkløverregeringen (juni 2026)",
+       "url": "https://stm.dk/media/rc1ktdmg/det-politiske-grundlag-for-firkloeverregeringen.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR1-38",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvem er udlændinge- og integrationsminister i regeringen Mette Frederiksen III?",
+      "options": {
+       "A": "Lars Løkke Rasmussen",
+       "B": "Morten Bødskov",
+       "C": "Nicolai Wammen"
+      },
+      "key": "B",
+      "answer": "Morten Bødskov",
+      "explanation_en": "stm.dk list of 3 June 2026: udlændinge- og integrationsminister Morten Bødskov.",
+      "source": {
+       "title": "stm.dk – Regeringen Mette Frederiksen III (3. juni 2026)",
+       "url": "https://stm.dk/media/utnhl5on/regeringen-mette-frederiksen-iii.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR1-39",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvor mange regioner er der i Danmark fra 2027?",
+      "options": {
+       "A": "5",
+       "B": "14",
+       "C": "4"
+      },
+      "key": "C",
+      "answer": "4",
+      "explanation_en": "borger.dk: from 2027 there are 4 regions (Nordjylland, Midtjylland, Syddanmark, Østdanmark).",
+      "source": {
+       "title": "borger.dk – Om kommunale og regionale valg",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/demokrati-og-valg/Kommunal--og-regionsvalg/Om-kommunal-og-regionsraadsvalg",
+       "class": "listed",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR1-40",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Omtrent hvor mange indbyggere havde Danmark i november 2026?",
+      "options": {
+       "A": "Ca. 6,0 millioner",
+       "B": "Ca. 4,3 millioner",
+       "C": "Ca. 8,5 millioner"
+      },
+      "key": "A",
+      "answer": "Ca. 6,0 millioner",
+      "explanation_en": "Statistics Denmark: 6,047,010 inhabitants (November 2026).",
+      "source": {
+       "title": "dst.dk – Befolkningstal",
+       "url": "https://www.dst.dk/da/Statistik/emner/borgere/befolkning/befolkningstal",
+       "class": "listed",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR1-41",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Må forældre i Danmark slå deres barn som en del af opdragelsen?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "Parental Responsibility Act § 2(2): a child must not be subjected to corporal punishment or other degrading treatment.",
+      "source": {
+       "title": "retsinformation.dk – Forældreansvarsloven (LBK, Lovtidende A 2026 nr. 662)",
+       "url": "https://www.retsinformation.dk/eli/lta/2026/662/pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-42",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Må myndighederne i Danmark indføre censur af aviser og bøger?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "§ 77 states that censorship can never again be introduced.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-43",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Må myndighederne frihedsberøve en dansk borger på grund af hans eller hendes politiske overbevisning?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "§ 71: no Danish citizen may be deprived of liberty because of political or religious conviction or descent.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-44",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Har kvinder og mænd i Danmark den samme ret til at stemme ved folketingsvalg?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "A",
+      "answer": "Ja",
+      "explanation_en": "Women got the vote in 1915; today the voting conditions are the same for everyone.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR1-45",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Må politiet som hovedregel ransage et hjem uden en dommers tilladelse?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "The home is inviolable (§ 72); searches as a rule need a judge's permission.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     }
+    ]
+   },
+   {
+    "id": "IR-M2",
+    "questions": [
+     {
+      "id": "IR2-01",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvem rejste de to runesten i Jelling?",
+      "options": {
+       "A": "Christian 4. og hans far Frederik 2.",
+       "B": "Gorm den Gamle og hans søn Harald Blåtand",
+       "C": "Valdemar den Store og hans søn Knud 6. af Danmark"
+      },
+      "key": "B",
+      "answer": "Gorm den Gamle og hans søn Harald Blåtand",
+      "explanation_en": "Gorm the Old and his son Harald Bluetooth raised the two Jelling stones.",
+      "source": {
+       "title": "danmarkshistorien.dk – Open Online Course: Introduction",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/introduction",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-02",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad hed unionen, der samlede de tre skandinaviske kongeriger fra 1397 til 1523?",
+      "options": {
+       "A": "Kalmarunionen",
+       "B": "Hansaforbundet",
+       "C": "Nordisk Råd"
+      },
+      "key": "A",
+      "answer": "Kalmarunionen",
+      "explanation_en": "From 1397 to 1523 the three kingdoms shared one monarch in the Kalmar Union.",
+      "source": {
+       "title": "danmarkshistorien.dk – Open Online Course: Introduction",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/introduction",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-03",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilken konge regerede fra 1588 til 1648?",
+      "options": {
+       "A": "Christian 4.",
+       "B": "Frederik 7.",
+       "C": "Christian 9."
+      },
+      "key": "A",
+      "answer": "Christian 4.",
+      "explanation_en": "Christian IV reigned 1588–1648.",
+      "source": {
+       "title": "Nationalmuseet – Renaissance 1536–1660",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/renaissance-1536-1660/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-04",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår blev enevælden indført i Danmark?",
+      "options": {
+       "A": "1536",
+       "B": "1849",
+       "C": "1660"
+      },
+      "key": "C",
+      "answer": "1660",
+      "explanation_en": "Absolute monarchy was introduced in 1660.",
+      "source": {
+       "title": "danmarkshistorien.dk – Module 5: Introduction of absolute monarchy",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/modules/module-5-absolute-monarchy-1660-1814/1-the-introduction-and-consolidation-of-absolute-monarchy",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-05",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad måtte Danmark gøre ved freden i Kiel i 1814?",
+      "options": {
+       "A": "Afstå Norge til den svenske konge",
+       "B": "Afstå Skåne, Halland og Blekinge til Sverige",
+       "C": "Sælge Dansk Vestindien til USA"
+      },
+      "key": "A",
+      "answer": "Afstå Norge til den svenske konge",
+      "explanation_en": "Under the Treaty of Kiel Frederik VI had to cede Norway to the Swedish king.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.2 National conflict, war and neutrality",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/2-national-conflict-war-and-neutrality",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-06",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad kaldes krigen 1848–1850 også?",
+      "options": {
+       "A": "Syvårskrigen",
+       "B": "Treårskrigen",
+       "C": "Kalmarkrigen"
+      },
+      "key": "B",
+      "answer": "Treårskrigen",
+      "explanation_en": "The First Schleswig War is also known as the Three Years' War.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.2 National conflict, war and neutrality",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/2-national-conflict-war-and-neutrality",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-07",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilket parti blev grundlagt i 1871 som en afdeling af Den Internationale Arbejderforening?",
+      "options": {
+       "A": "Venstre",
+       "B": "Det Konservative Folkeparti",
+       "C": "Socialdemokratiet"
+      },
+      "key": "C",
+      "answer": "Socialdemokratiet",
+      "explanation_en": "The Social Democrats were founded in 1871 as a branch of the International Workers' Association.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.3 Revolution, constitutional struggles",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/3-revolution-constitutional-struggles-and-mass-politics",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-08",
+      "section": "study_material",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvem indledte i 1871 Det Moderne Gennembrud med en række forelæsninger?",
+      "options": {
+       "A": "N.F.S. Grundtvig",
+       "B": "Georg Brandes",
+       "C": "Søren Kierkegaard"
+      },
+      "key": "B",
+      "answer": "Georg Brandes",
+      "explanation_en": "Georg Brandes's 1871 lecture series launched the Modern Breakthrough.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.5 Individualisation and national identity",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/5-individualisation-and-national-identity",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-09",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår blev der holdt folkeafstemning i den 1. zone i Slesvig?",
+      "options": {
+       "A": "10. februar 1920",
+       "B": "4. maj 1945",
+       "C": "2. oktober 1972"
+      },
+      "key": "A",
+      "answer": "10. februar 1920",
+      "explanation_en": "Statistics Denmark: the referendum in zone 1 was held on 10 February 1920.",
+      "source": {
+       "title": "dst.dk – Genforeningen (tema)",
+       "url": "https://www.dst.dk/genforeningen",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-10",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad skete der med den danske regering den 29. august 1943?",
+      "options": {
+       "A": "Den flygtede til London",
+       "B": "Den ophørte med at fungere",
+       "C": "Den erklærede Tyskland krig"
+      },
+      "key": "B",
+      "answer": "Den ophørte med at fungere",
+      "explanation_en": "On 29 August 1943 the government ceased to function.",
+      "source": {
+       "title": "Nationalmuseet – German occupation 1940–1945",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-11",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad gjorde besættelsesmagten den 19. september 1944?",
+      "options": {
+       "A": "Overgav sig til briterne",
+       "B": "Opløste det danske politi",
+       "C": "Genindsatte den danske regering"
+      },
+      "key": "B",
+      "answer": "Opløste det danske politi",
+      "explanation_en": "On 19 September 1944 the Germans dissolved the Danish police.",
+      "source": {
+       "title": "Nationalmuseet – German occupation 1940–1945",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-12",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvornår blev folkepensionen indført for alle?",
+      "options": {
+       "A": "1891",
+       "B": "1956",
+       "C": "2007"
+      },
+      "key": "B",
+      "answer": "1956",
+      "explanation_en": "Old age pension was introduced for all in 1956.",
+      "source": {
+       "title": "Nationalmuseet – Welfare state 1915–2000",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/welfare-state-1915-2000",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-13",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvor mange kommuner fik Danmark ved kommunalreformen i 2007?",
+      "options": {
+       "A": "98",
+       "B": "271",
+       "C": "14"
+      },
+      "key": "A",
+      "answer": "98",
+      "explanation_en": "The 2007 reform reduced the municipalities from 271 to 98.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 9.3 Growth and welfare dilemmas",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-9-global-times-after-1973/3-growth-and-welfare-dilemmas",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-14",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår blev Det Forenede Venstre grundlagt?",
+      "options": {
+       "A": "1870",
+       "B": "1901",
+       "C": "1945"
+      },
+      "key": "A",
+      "answer": "1870",
+      "explanation_en": "Det Forenede Venstre (the United Liberals) was founded in 1870.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.3 Revolution, constitutional struggles",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/3-revolution-constitutional-struggles-and-mass-politics",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-15",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvilken regeringsform har Danmark ifølge grundloven?",
+      "options": {
+       "A": "Enevældig",
+       "B": "Indskrænket-monarkisk",
+       "C": "Republik med præsident"
+      },
+      "key": "B",
+      "answer": "Indskrænket-monarkisk",
+      "explanation_en": "§ 2: 'Regeringsformen er indskrænket-monarkisk.'",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-16",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvem har den udøvende magt i Danmark?",
+      "options": {
+       "A": "Domstolene",
+       "B": "Folketingets Ombudsmand",
+       "C": "Regeringen"
+      },
+      "key": "C",
+      "answer": "Regeringen",
+      "explanation_en": "Min grundlov: executive power lies with the government.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-17",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvor mange medlemmer kan Folketinget højst have?",
+      "options": {
+       "A": "149",
+       "B": "175",
+       "C": "179"
+      },
+      "key": "C",
+      "answer": "179",
+      "explanation_en": "§ 28: the Folketing has at most 179 members.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-18",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvem kan til enhver tid opløse Folketinget og udskrive valg?",
+      "options": {
+       "A": "Statsministeren",
+       "B": "Folketingets formand",
+       "C": "Højesterets præsident"
+      },
+      "key": "A",
+      "answer": "Statsministeren",
+      "explanation_en": "The prime minister can dissolve the Folketing at any time.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-19",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvad skal der ske, før en vedtaget lov bliver gældende?",
+      "options": {
+       "A": "Den skal godkendes af EU-Kommissionen",
+       "B": "Den skal godkendes ved en folkeafstemning",
+       "C": "Den skal underskrives af kongen"
+      },
+      "key": "C",
+      "answer": "Den skal underskrives af kongen",
+      "explanation_en": "Laws must be signed by the King to take effect.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-20",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvornår blev der senest holdt folkeafstemning om en ændring af tronfølgeloven?",
+      "options": {
+       "A": "2. oktober 1972",
+       "B": "1. juni 2022",
+       "C": "7. juni 2009"
+      },
+      "key": "C",
+      "answer": "7. juni 2009",
+      "explanation_en": "The referendum on changing the Act of Succession (equal right of succession for girls and boys) was held on 7 June 2009. Note: the Constitution itself was last changed in 1953.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-21",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvad er Folketingets Ombudsmands opgave?",
+      "options": {
+       "A": "At føre tilsyn med den offentlige forvaltning",
+       "B": "At lede møderne i Folketingssalen og fordele taletiden mellem partierne",
+       "C": "At dømme i straffesager"
+      },
+      "key": "A",
+      "answer": "At føre tilsyn med den offentlige forvaltning",
+      "explanation_en": "The Folketing elects an Ombudsman to oversee public administration.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-22",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvilket udvalg i Folketinget behandler spørgsmål om EU?",
+      "options": {
+       "A": "Finansudvalget",
+       "B": "Europaudvalget",
+       "C": "Udenrigspolitisk Nævn alene"
+      },
+      "key": "B",
+      "answer": "Europaudvalget",
+      "explanation_en": "The European Affairs Committee covers questions about the EU.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-23",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvor mange gange er grundloven blevet ændret siden 1849?",
+      "options": {
+       "A": "To gange",
+       "B": "Ti gange",
+       "C": "Fire gange"
+      },
+      "key": "C",
+      "answer": "Fire gange",
+      "explanation_en": "The constitution was changed four times: 1866, 1915, 1920 and 1953.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-24",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvornår blev Den Europæiske Menneskerettighedskonvention gjort til dansk lov?",
+      "options": {
+       "A": "1953",
+       "B": "1992",
+       "C": "2022"
+      },
+      "key": "B",
+      "answer": "1992",
+      "explanation_en": "The ECHR became Danish law in 1992.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-25",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvornår kan staten ifølge grundloven tage en borgers ejendom?",
+      "options": {
+       "A": "Når som helst uden erstatning",
+       "B": "Kun ifølge lov og mod fuldstændig erstatning",
+       "C": "Kun hvis ejeren selv ønsker det"
+      },
+      "key": "B",
+      "answer": "Kun ifølge lov og mod fuldstændig erstatning",
+      "explanation_en": "§ 73: expropriation only by law and with full compensation.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-26",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvad kræves for at have stemmeret til folketingsvalg?",
+      "options": {
+       "A": "Fyldt 16 år og bopæl i Danmark",
+       "B": "Dansk statsborgerskab, fyldt 18 år og fast bopæl i riget",
+       "C": "Fire års ophold i Danmark, uanset hvilket statsborgerskab man har"
+      },
+      "key": "B",
+      "answer": "Dansk statsborgerskab, fyldt 18 år og fast bopæl i riget",
+      "explanation_en": "borger.dk: 18+, Danish citizenship, fixed residence in Denmark, Greenland or the Faroes, not umyndig.",
+      "source": {
+       "title": "borger.dk – Stemmeret til folketingsvalg og folkeafstemninger",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/demokrati-og-valg/folketingsvalg-og-folkeafstemninger/stemmeret-og-valgbarhed-til-folketingsvalg-og-folkeafstemninger",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-27",
+      "section": "study_material",
+      "theme": "kongehus",
+      "type": "mcq3",
+      "stem": "Hvem proklamerede tronskiftet den 14. januar 2024?",
+      "options": {
+       "A": "Folketingets formand",
+       "B": "Københavns biskop",
+       "C": "Statsminister Mette Frederiksen"
+      },
+      "key": "C",
+      "answer": "Statsminister Mette Frederiksen",
+      "explanation_en": "The prime minister gave a speech and proclaimed the change of monarch.",
+      "source": {
+       "title": "kongehuset.dk – Proklamation af H.M. Kong Frederik 10.",
+       "url": "https://kongehuset.dk/foto-video/proklamation-af-h-m-kong-frederik-10-fra-balkonen-paa-christiansborg-slot",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-28",
+      "section": "study_material",
+      "theme": "kongehus",
+      "type": "mcq3",
+      "stem": "Hvad skal regenten skrive under på ved tronbestigelsen?",
+      "options": {
+       "A": "At han eller hun vil lede regeringen",
+       "B": "At han eller hun vil være medlem af Folketinget",
+       "C": "At han eller hun vil overholde grundloven"
+      },
+      "key": "C",
+      "answer": "At han eller hun vil overholde grundloven",
+      "explanation_en": "The monarch must sign a promise to uphold the constitution.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-29",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvor mange medlemslande har NATO efter Sveriges optagelse i 2024?",
+      "options": {
+       "A": "27",
+       "B": "32",
+       "C": "12"
+      },
+      "key": "B",
+      "answer": "32",
+      "explanation_en": "NATO has 32 members after Sweden joined on 7 March 2024.",
+      "source": {
+       "title": "um.dk – NATO: historie",
+       "url": "https://um.dk/danato/om-nato/historie/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-30",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvor mange procent stemte ja ved folkeafstemningen om EF den 2. oktober 1972?",
+      "options": {
+       "A": "63,3 procent",
+       "B": "50,1 procent",
+       "C": "82,5 procent"
+      },
+      "key": "A",
+      "answer": "63,3 procent",
+      "explanation_en": "63.3% voted yes on 2 October 1972.",
+      "source": {
+       "title": "um.dk – Danmarks EU-medlemskab",
+       "url": "https://um.dk/eu/info-om-dk-i-eu/danmarks-eu-medlemsskab/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-31",
+      "section": "study_material",
+      "theme": "rigsfaellesskab",
+      "type": "mcq3",
+      "stem": "Hvordan forholdt Grønland og Færøerne sig til EF-medlemskabet i 1973?",
+      "options": {
+       "A": "Begge kom med i EF på nøjagtig samme vilkår som resten af Danmark",
+       "B": "Begge stod udenfor EF",
+       "C": "Grønland kom med som en del af Danmark, Færøerne stod udenfor"
+      },
+      "key": "C",
+      "answer": "Grønland kom med som en del af Danmark, Færøerne stod udenfor",
+      "explanation_en": "Greenland joined as part of Denmark; the Faroes chose not to join.",
+      "source": {
+       "title": "um.dk – Danmarks EU-medlemskab",
+       "url": "https://um.dk/eu/info-om-dk-i-eu/danmarks-eu-medlemsskab/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-32",
+      "section": "study_material",
+      "theme": "rigsfaellesskab",
+      "type": "mcq3",
+      "stem": "Hvornår blev Grønlands hjemmestyre afløst af selvstyre?",
+      "options": {
+       "A": "2009",
+       "B": "1979",
+       "C": "1985"
+      },
+      "key": "A",
+      "answer": "2009",
+      "explanation_en": "Home rule was replaced by self-government in 2009.",
+      "source": {
+       "title": "um.dk – Selvstyreordningerne på Færøerne og i Grønland",
+       "url": "https://um.dk/udenrigspolitik/lande-og-regioner/rigsfaellesskabet/selvstyreordningerne-paa-faeroeerne-og-i-groenland/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-33",
+      "section": "study_material",
+      "theme": "rigsfaellesskab",
+      "type": "mcq3",
+      "stem": "Hvad viste en folkeafstemning på Færøerne i 1946?",
+      "options": {
+       "A": "Et flertal for EF-medlemskab",
+       "B": "Et flertal for selvstændighed",
+       "C": "Et flertal for at afskaffe hjemmestyret"
+      },
+      "key": "B",
+      "answer": "Et flertal for selvstændighed",
+      "explanation_en": "In 1946 a Faroese referendum produced a majority for independence.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 7.2 Nation state in the shadow of the world wars",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-7-the-world-war-era-1914-1945/2-the-consolidation-of-the-nation-state-in-the-shadow-of-the-world-wars",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-34",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvad fik fædre ret til i 1983?",
+      "options": {
+       "A": "Forældreorlov",
+       "B": "Stemmeret",
+       "C": "Folkepension"
+      },
+      "key": "A",
+      "answer": "Forældreorlov",
+      "explanation_en": "Statistics Denmark: in 1983 fathers gained the right to parental leave.",
+      "source": {
+       "title": "dst.dk – Grundlov og ligestilling (tema)",
+       "url": "https://www.dst.dk/grundlov",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-35",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvornår fik Danmark sin første samlede miljølov?",
+      "options": {
+       "A": "1973",
+       "B": "1915",
+       "C": "2007"
+      },
+      "key": "A",
+      "answer": "1973",
+      "explanation_en": "Denmark gained its first comprehensive environmental law in 1973.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 9.3 Growth and welfare dilemmas",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-9-global-times-after-1973/3-growth-and-welfare-dilemmas",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-36",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvornår tiltrådte regeringen Mette Frederiksen III?",
+      "options": {
+       "A": "24. marts 2026",
+       "B": "14. januar 2024",
+       "C": "3. juni 2026"
+      },
+      "key": "C",
+      "answer": "3. juni 2026",
+      "explanation_en": "stm.dk: the government took office on June 3, 2026.",
+      "source": {
+       "title": "stm.dk – The Government",
+       "url": "https://stm.dk/en/the-government/",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR2-37",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvem er formand for Folketinget (december 2026)?",
+      "options": {
+       "A": "Henrik Frandsen",
+       "B": "Søren Gade",
+       "C": "Leif Lahn Jensen"
+      },
+      "key": "A",
+      "answer": "Henrik Frandsen",
+      "explanation_en": "Henrik Frandsen (M) has been Folketingets formand since the Folketing opened on 6 October 2026; he succeeded Søren Gade (V), who chaired the Folketing until then (lex.dk, Henrik Frandsen).",
+      "source": {
+       "title": "ft.dk – Folketingets Præsidium",
+       "url": "https://www.ft.dk/udvalg/udvalgene/fpr",
+       "class": "listed",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR2-38",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Omtrent hvor mange vælgere var stemmeberettigede ved folketingsvalget i 2026?",
+      "options": {
+       "A": "Ca. 4,3 millioner",
+       "B": "Ca. 2,1 millioner",
+       "C": "Ca. 6,0 millioner"
+      },
+      "key": "A",
+      "answer": "Ca. 4,3 millioner",
+      "explanation_en": "Statistics Denmark: 4,317,926 eligible voters.",
+      "source": {
+       "title": "dst.dk – Folketingsvalg 2026 (tema)",
+       "url": "https://www.dst.dk/da/Statistik/temaer/folketingsvalg2026",
+       "class": "listed",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR2-39",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvem er justitsminister i regeringen Mette Frederiksen III?",
+      "options": {
+       "A": "Morten Bødskov",
+       "B": "Peter Hummelgaard",
+       "C": "Nicolai Wammen"
+      },
+      "key": "C",
+      "answer": "Nicolai Wammen",
+      "explanation_en": "stm.dk list of 3 June 2026: justitsminister Nicolai Wammen.",
+      "source": {
+       "title": "stm.dk – Regeringen Mette Frederiksen III (3. juni 2026)",
+       "url": "https://stm.dk/media/utnhl5on/regeringen-mette-frederiksen-iii.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR2-40",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "I hvilke år er Danmark medlem af FN's Sikkerhedsråd?",
+      "options": {
+       "A": "2023 og 2024",
+       "B": "2027 og 2028",
+       "C": "2025 og 2026"
+      },
+      "key": "C",
+      "answer": "2025 og 2026",
+      "explanation_en": "um.dk: membership runs for 2025 and 2026 – Denmark's fifth term.",
+      "source": {
+       "title": "um.dk – Danmark i FN's Sikkerhedsråd",
+       "url": "https://um.dk/udenrigspolitik/danmark-i-fns-sikkerhedsraad",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR2-41",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Kan en 16-årig blive gift i Danmark?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "borger.dk: you cannot marry if you are under 18.",
+      "source": {
+       "title": "borger.dk – Betingelser for ægteskab",
+       "url": "https://www.borger.dk/familie-og-boern/aegteskab-og-parforhold/betingelser-for-aegteskab",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-42",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Har borgerne ret til at dyrke deres religion i fællesskab med andre?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "A",
+      "answer": "Ja",
+      "explanation_en": "§ 67: citizens may form congregations to worship according to their conviction.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-43",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Skal man have tilladelse fra myndighederne for at stifte en lovlig forening?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "§ 78: citizens may form associations for any lawful purpose without prior permission.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-44",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Skal en dommer i Danmark rette sig efter regeringens ønsker, når han eller hun dømmer?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "§ 64: judges must be guided solely by the law.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR2-45",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Kan en minister blive siddende, efter at Folketinget har udtalt mistillid til ham eller hende?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "§ 15: no minister can stay in office after the Folketing has passed a vote of no confidence.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     }
+    ]
+   },
+   {
+    "id": "IR-M3",
+    "questions": [
+     {
+      "id": "IR3-01",
+      "section": "study_material",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvornår kom Jelling-monumenterne på UNESCO's verdensarvsliste?",
+      "options": {
+       "A": "1994",
+       "B": "1849",
+       "C": "2009"
+      },
+      "key": "A",
+      "answer": "1994",
+      "explanation_en": "The Jelling site was added to the World Heritage List in 1994.",
+      "source": {
+       "title": "danmarkshistorien.dk – Open Online Course: Introduction",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/introduction",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-02",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "I hvilket år gennemførtes reformationen i Danmark?",
+      "options": {
+       "A": "1536",
+       "B": "1660",
+       "C": "1788"
+      },
+      "key": "A",
+      "answer": "1536",
+      "explanation_en": "The Danish Renaissance period begins with the Reformation in 1536.",
+      "source": {
+       "title": "Nationalmuseet – Renaissance 1536–1660",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/renaissance-1536-1660/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-03",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilken by modstod et svensk stormangreb i februar 1659?",
+      "options": {
+       "A": "Odense",
+       "B": "København",
+       "C": "Aalborg"
+      },
+      "key": "B",
+      "answer": "København",
+      "explanation_en": "Copenhagen withstood a Swedish assault in February 1659.",
+      "source": {
+       "title": "Nationalmuseet – Renaissance 1536–1660",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/renaissance-1536-1660/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-04",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad hed den lov fra 1665, der fastlagde kongens enevældige magt?",
+      "options": {
+       "A": "Jyske Lov",
+       "B": "Junigrundloven",
+       "C": "Kongeloven"
+      },
+      "key": "C",
+      "answer": "Kongeloven",
+      "explanation_en": "The King's Code (Kongeloven) was issued in 1665.",
+      "source": {
+       "title": "danmarkshistorien.dk – Module 5: Introduction of absolute monarchy",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/modules/module-5-absolute-monarchy-1660-1814/1-the-introduction-and-consolidation-of-absolute-monarchy",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-05",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilken konge underskrev Danmarks første grundlov den 5. juni 1849?",
+      "options": {
+       "A": "Christian 4.",
+       "B": "Frederik 7.",
+       "C": "Christian 8."
+      },
+      "key": "B",
+      "answer": "Frederik 7.",
+      "explanation_en": "On 5 June 1849 Frederik VII signed Denmark's first constitution.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-06",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår fandt slaget ved Dybbøl sted?",
+      "options": {
+       "A": "25. juli 1850",
+       "B": "9. april 1940",
+       "C": "18. april 1864"
+      },
+      "key": "C",
+      "answer": "18. april 1864",
+      "explanation_en": "The battle of Dybbøl, 18 April 1864, was a devastating Danish defeat.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.2 National conflict, war and neutrality",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/2-national-conflict-war-and-neutrality",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-07",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad kaldes det, da den første Venstre-regering kom til i 1901?",
+      "options": {
+       "A": "Systemskiftet",
+       "B": "Påskekrisen",
+       "C": "Augustoprøret"
+      },
+      "key": "A",
+      "answer": "Systemskiftet",
+      "explanation_en": "The first Venstre government in 1901 is known as the 'System Change' (Systemskiftet).",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.3 Revolution, constitutional struggles",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/3-revolution-constitutional-struggles-and-mass-politics",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-08",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvilket land solgte Danmark Dansk Vestindien til i 1917?",
+      "options": {
+       "A": "USA",
+       "B": "Storbritannien",
+       "C": "Frankrig"
+      },
+      "key": "A",
+      "answer": "USA",
+      "explanation_en": "In 1917 Denmark sold the Danish West Indies to the USA.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 7.2 Nation state in the shadow of the world wars",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-7-the-world-war-era-1914-1945/2-the-consolidation-of-the-nation-state-in-the-shadow-of-the-world-wars",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-09",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvem blev i 1924 som undervisningsminister verdens første kvindelige minister?",
+      "options": {
+       "A": "Nina Bang",
+       "B": "Margrethe 2.",
+       "C": "Karen Blixen"
+      },
+      "key": "A",
+      "answer": "Nina Bang",
+      "explanation_en": "In 1924 Nina Bang became education minister – 'the world's first female minister'.",
+      "source": {
+       "title": "Nationalmuseet – Welfare state 1915–2000",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/welfare-state-1915-2000",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-10",
+      "section": "study_material",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvor mange danske jøder blev i oktober 1943 hjulpet til det neutrale Sverige?",
+      "options": {
+       "A": "Omkring 500",
+       "B": "Mere end 7.000",
+       "C": "Omkring 70.000"
+      },
+      "key": "B",
+      "answer": "Mere end 7.000",
+      "explanation_en": "More than 7,000 Danish Jews were helped to neutral Sweden.",
+      "source": {
+       "title": "Nationalmuseet – German occupation 1940–1945",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-11",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvornår underskrev Danmark FN-pagten i San Francisco?",
+      "options": {
+       "A": "4. april 1949",
+       "B": "26. juni 1945",
+       "C": "1. januar 1973"
+      },
+      "key": "B",
+      "answer": "26. juni 1945",
+      "explanation_en": "Denmark signed the UN Charter in San Francisco on 26 June 1945.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 8.2 Denmark in the Nordic region, Europe and the Western bloc",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-8-the-post-war-era-1945-1973/2-denmark-in-the-nordic-region-europe-and-the-western-bloc",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-12",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvornår blev Danmark medlem af EF?",
+      "options": {
+       "A": "1. januar 1958",
+       "B": "1. januar 1995",
+       "C": "1. januar 1973"
+      },
+      "key": "C",
+      "answer": "1. januar 1973",
+      "explanation_en": "Denmark joined the EC on 1 January 1973.",
+      "source": {
+       "title": "um.dk – Danmarks EU-medlemskab",
+       "url": "https://um.dk/eu/info-om-dk-i-eu/danmarks-eu-medlemsskab/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-13",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvad erstattede amterne ved kommunalreformen i 2007?",
+      "options": {
+       "A": "Tre landsdele",
+       "B": "Ti storkommuner",
+       "C": "Fem regioner"
+      },
+      "key": "C",
+      "answer": "Fem regioner",
+      "explanation_en": "The counties were replaced with five regions in 2007.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 9.3 Growth and welfare dilemmas",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-9-global-times-after-1973/3-growth-and-welfare-dilemmas",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-14",
+      "section": "study_material",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvilken periode kalder vi i dag Danmarks guldalder?",
+      "options": {
+       "A": "Ca. 1660–1700",
+       "B": "Ca. 1800–1850",
+       "C": "Ca. 1900–1950"
+      },
+      "key": "B",
+      "answer": "Ca. 1800–1850",
+      "explanation_en": "The National Museum: 'Perioden 1800-1850 er den, vi i dag kalder Danmarks Guldalder.'",
+      "source": {
+       "title": "Nationalmuseet – Guldalder (undervisningsmateriale)",
+       "url": "https://natmus.dk/fileadmin/user_upload/natmus/undervisning/billeder/UV-mat/Foer_efter_materiale/Guldalder_ungdomsudd.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-15",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hos hvem ligger den lovgivende magt ifølge grundloven?",
+      "options": {
+       "A": "Hos domstolene",
+       "B": "Hos regeringen alene",
+       "C": "Hos kongen og Folketinget i forening"
+      },
+      "key": "C",
+      "answer": "Hos kongen og Folketinget i forening",
+      "explanation_en": "§ 3: the legislative power lies with the King and the Folketing jointly.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-16",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvilken kirke er den danske folkekirke ifølge grundloven?",
+      "options": {
+       "A": "Den romersk-katolske kirke",
+       "B": "Den evangelisk-lutherske kirke",
+       "C": "Den græsk-ortodokse kirke"
+      },
+      "key": "B",
+      "answer": "Den evangelisk-lutherske kirke",
+      "explanation_en": "§ 4: the Evangelical-Lutheran church is the Danish national church.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-17",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvor mange af Folketingets medlemmer vælges på Færøerne?",
+      "options": {
+       "A": "4",
+       "B": "10",
+       "C": "2"
+      },
+      "key": "C",
+      "answer": "2",
+      "explanation_en": "2 members are elected in the Faroe Islands and 2 in Greenland.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-18",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvad betyder negativ parlamentarisme?",
+      "options": {
+       "A": "At en regering altid skal have mindst 90 mandater bag sig i Folketinget",
+       "B": "At kongen frit kan vælge sine ministre",
+       "C": "At en regering ikke må have et flertal imod sig"
+      },
+      "key": "C",
+      "answer": "At en regering ikke må have et flertal imod sig",
+      "explanation_en": "In Denmark a government may not have a majority against it.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-19",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvor stor en del af Folketingets medlemmer kan kræve folkeafstemning om et vedtaget lovforslag?",
+      "options": {
+       "A": "En tredjedel",
+       "B": "Halvdelen",
+       "C": "En fjerdedel"
+      },
+      "key": "A",
+      "answer": "En tredjedel",
+      "explanation_en": "§ 42: one third of the members may demand a referendum.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-20",
+      "section": "study_material",
+      "theme": "kongehus",
+      "type": "mcq3",
+      "stem": "Hvem arver tronen efter de nuværende regler?",
+      "options": {
+       "A": "Den ældste søn",
+       "B": "Den, Folketinget vælger",
+       "C": "Det førstefødte barn, uanset køn"
+      },
+      "key": "C",
+      "answer": "Det førstefødte barn, uanset køn",
+      "explanation_en": "The firstborn inherits regardless of sex.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-21",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvad kaldes et møde, hvor et folketingsudvalg beder en minister besvare spørgsmål?",
+      "options": {
+       "A": "Et statsråd",
+       "B": "Et samråd",
+       "C": "Et byrådsmøde"
+      },
+      "key": "B",
+      "answer": "Et samråd",
+      "explanation_en": "A committee can call a minister to answer questions in a 'samråd'.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-22",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvilke institutioner holder til på Christiansborg?",
+      "options": {
+       "A": "Folketinget, Nationalbanken og Rigsarkivet",
+       "B": "Nationalmuseet, Statsministeriet og Rigsretten",
+       "C": "Folketinget, Statsministeriet og Højesteret"
+      },
+      "key": "C",
+      "answer": "Folketinget, Statsministeriet og Højesteret",
+      "explanation_en": "Christiansborg houses the Folketing, the Prime Minister's Office and the Supreme Court.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-23",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvornår blev Landstinget afskaffet?",
+      "options": {
+       "A": "1915",
+       "B": "1866",
+       "C": "1953"
+      },
+      "key": "C",
+      "answer": "1953",
+      "explanation_en": "In 1953 the Landsting was abolished.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-24",
+      "section": "study_material",
+      "theme": "grundlov",
+      "type": "mcq3",
+      "stem": "Hvordan kan en udlænding få dansk indfødsret ifølge grundloven?",
+      "options": {
+       "A": "Kun ved lov",
+       "B": "Ved at bo i Danmark i fem år",
+       "C": "Ved at blive gift med en dansk statsborger"
+      },
+      "key": "A",
+      "answer": "Kun ved lov",
+      "explanation_en": "§ 44: no foreigner can obtain citizenship except by law.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-25",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Omtrent hvor mange lovforslag fremsættes der hvert år i Folketinget?",
+      "options": {
+       "A": "Omkring 20",
+       "B": "Omkring 220",
+       "C": "Omkring 2.200"
+      },
+      "key": "B",
+      "answer": "Omkring 220",
+      "explanation_en": "About 220 bills are introduced each year.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-26",
+      "section": "study_material",
+      "theme": "folketinget",
+      "type": "mcq3",
+      "stem": "Hvor stor en del af vælgerne plejer at stemme ved folketingsvalg?",
+      "options": {
+       "A": "80–90 procent",
+       "B": "40–50 procent",
+       "C": "Under 30 procent"
+      },
+      "key": "A",
+      "answer": "80–90 procent",
+      "explanation_en": "80–90% of voters turn out on election day.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-27",
+      "section": "study_material",
+      "theme": "kongehus",
+      "type": "mcq3",
+      "stem": "Hvem er ifølge grundloven ansvarlige for regeringsførelsen?",
+      "options": {
+       "A": "Ministrene",
+       "B": "Kongen",
+       "C": "Højesteret"
+      },
+      "key": "A",
+      "answer": "Ministrene",
+      "explanation_en": "Ministers are responsible for the conduct of government; the King is 'ansvarsfri'.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-28",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvor mange lande grundlagde NATO i 1949?",
+      "options": {
+       "A": "12",
+       "B": "32",
+       "C": "51"
+      },
+      "key": "A",
+      "answer": "12",
+      "explanation_en": "Denmark was one of the 12 founding countries.",
+      "source": {
+       "title": "um.dk – NATO: historie",
+       "url": "https://um.dk/danato/om-nato/historie/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-29",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvornår trådte FN-pagten i kraft?",
+      "options": {
+       "A": "24. oktober 1945",
+       "B": "26. juni 1945",
+       "C": "4. april 1949"
+      },
+      "key": "A",
+      "answer": "24. oktober 1945",
+      "explanation_en": "The UN Charter entered into force on 24 October 1945.",
+      "source": {
+       "title": "um.dk – Danmark i FN",
+       "url": "https://um.dk/udenrigspolitik/internationalt-samarbejde/fn-da/danmark-i-fn/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-30",
+      "section": "study_material",
+      "theme": "danmark_og_verden",
+      "type": "mcq3",
+      "stem": "Hvilket EU-forbehold blev afskaffet ved folkeafstemningen den 1. juni 2022?",
+      "options": {
+       "A": "Forsvarsforbeholdet",
+       "B": "Euroforbeholdet",
+       "C": "Retsforbeholdet"
+      },
+      "key": "A",
+      "answer": "Forsvarsforbeholdet",
+      "explanation_en": "The defence opt-out was abolished by the 1 June 2022 referendum.",
+      "source": {
+       "title": "um.dk – Danmarks EU-medlemskab",
+       "url": "https://um.dk/eu/info-om-dk-i-eu/danmarks-eu-medlemsskab/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-31",
+      "section": "study_material",
+      "theme": "rigsfaellesskab",
+      "type": "mcq3",
+      "stem": "Hvornår fik Færøerne hjemmestyre?",
+      "options": {
+       "A": "1948",
+       "B": "1979",
+       "C": "2009"
+      },
+      "key": "A",
+      "answer": "1948",
+      "explanation_en": "Faroese home rule was established in 1948.",
+      "source": {
+       "title": "um.dk – Selvstyreordningerne på Færøerne og i Grønland",
+       "url": "https://um.dk/udenrigspolitik/lande-og-regioner/rigsfaellesskabet/selvstyreordningerne-paa-faeroeerne-og-i-groenland/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-32",
+      "section": "study_material",
+      "theme": "rigsfaellesskab",
+      "type": "mcq3",
+      "stem": "Hvilke sagsområder kan Færøerne og Grønland ikke overtage fra Danmark?",
+      "options": {
+       "A": "Skole- og sundhedsområdet",
+       "B": "Fiskeri og råstoffer",
+       "C": "Udenrigs-, forsvars- og sikkerhedspolitik"
+      },
+      "key": "C",
+      "answer": "Udenrigs-, forsvars- og sikkerhedspolitik",
+      "explanation_en": "Foreign, defence and security policy cannot be transferred.",
+      "source": {
+       "title": "um.dk – Selvstyreordningerne på Færøerne og i Grønland",
+       "url": "https://um.dk/udenrigspolitik/lande-og-regioner/rigsfaellesskabet/selvstyreordningerne-paa-faeroeerne-og-i-groenland/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-33",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvor ofte holdes der kommunal- og regionalvalg i Danmark?",
+      "options": {
+       "A": "Hvert andet år",
+       "B": "Hvert fjerde år",
+       "C": "Hvert femte år"
+      },
+      "key": "B",
+      "answer": "Hvert fjerde år",
+      "explanation_en": "Municipal and regional elections are held every 4 years.",
+      "source": {
+       "title": "borger.dk – Om kommunale og regionale valg",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/demokrati-og-valg/Kommunal--og-regionsvalg/Om-kommunal-og-regionsraadsvalg",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-34",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Hvad fik børn født uden for ægteskab ret til i 1937?",
+      "options": {
+       "A": "Gratis uddannelse på universitetet uden adgangskrav",
+       "B": "Faderens navn og arv efter ham",
+       "C": "Stemmeret som 16-årige"
+      },
+      "key": "B",
+      "answer": "Faderens navn og arv efter ham",
+      "explanation_en": "In 1937 children born outside marriage gained the right to their father's name and inheritance.",
+      "source": {
+       "title": "dst.dk – Grundlov og ligestilling (tema)",
+       "url": "https://www.dst.dk/grundlov",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-35",
+      "section": "study_material",
+      "theme": "samfund",
+      "type": "mcq3",
+      "stem": "Omtrent hvor stor en del af Folketingets medlemmer er kvinder?",
+      "options": {
+       "A": "Omkring 1 ud af 10",
+       "B": "Omkring 4 ud af 10",
+       "C": "Omkring 9 ud af 10"
+      },
+      "key": "B",
+      "answer": "Omkring 4 ud af 10",
+      "explanation_en": "Women hold about 4 in 10 Folketing seats.",
+      "source": {
+       "title": "dst.dk – Grundlov og ligestilling (tema)",
+       "url": "https://www.dst.dk/grundlov",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-36",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvem er udenrigsminister i regeringen Mette Frederiksen III?",
+      "options": {
+       "A": "Peter Hummelgaard",
+       "B": "Morten Bødskov",
+       "C": "Lars Løkke Rasmussen"
+      },
+      "key": "C",
+      "answer": "Lars Løkke Rasmussen",
+      "explanation_en": "stm.dk list of 3 June 2026: udenrigsminister Lars Løkke Rasmussen.",
+      "source": {
+       "title": "stm.dk – Regeringen Mette Frederiksen III (3. juni 2026)",
+       "url": "https://stm.dk/media/utnhl5on/regeringen-mette-frederiksen-iii.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR3-37",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvem er finansminister i regeringen Mette Frederiksen III?",
+      "options": {
+       "A": "Nicolai Wammen",
+       "B": "Peter Hummelgaard",
+       "C": "Jeppe Bruus"
+      },
+      "key": "B",
+      "answer": "Peter Hummelgaard",
+      "explanation_en": "stm.dk list of 3 June 2026: finansminister Peter Hummelgaard.",
+      "source": {
+       "title": "stm.dk – Regeringen Mette Frederiksen III (3. juni 2026)",
+       "url": "https://stm.dk/media/utnhl5on/regeringen-mette-frederiksen-iii.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR3-38",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvor mange ministre var der i regeringen Mette Frederiksen III, da den tiltrådte?",
+      "options": {
+       "A": "13",
+       "B": "21",
+       "C": "35"
+      },
+      "key": "B",
+      "answer": "21",
+      "explanation_en": "The stm.dk list of 3 June 2026 names 21 ministers.",
+      "source": {
+       "title": "stm.dk – Regeringen Mette Frederiksen III (3. juni 2026)",
+       "url": "https://stm.dk/media/utnhl5on/regeringen-mette-frederiksen-iii.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR3-39",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvem er forsvarsminister i regeringen Mette Frederiksen III?",
+      "options": {
+       "A": "Lars Løkke Rasmussen",
+       "B": "Nicolai Wammen",
+       "C": "Jeppe Bruus"
+      },
+      "key": "C",
+      "answer": "Jeppe Bruus",
+      "explanation_en": "stm.dk list of 3 June 2026: forsvarsminister Jeppe Bruus.",
+      "source": {
+       "title": "stm.dk – Regeringen Mette Frederiksen III (3. juni 2026)",
+       "url": "https://stm.dk/media/utnhl5on/regeringen-mette-frederiksen-iii.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR3-40",
+      "section": "current_affairs",
+      "theme": "aktuelt",
+      "type": "mcq3",
+      "stem": "Hvad hedder den nye region, der fra 2027 dækker det østlige Danmark?",
+      "options": {
+       "A": "Region Østdanmark",
+       "B": "Region Hovedstaden og Øerne",
+       "C": "Region Sjælland-Bornholm"
+      },
+      "key": "A",
+      "answer": "Region Østdanmark",
+      "explanation_en": "borger.dk lists Region Østdanmark (47 council seats) from the 2025 election.",
+      "source": {
+       "title": "borger.dk – Om kommunale og regionale valg",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/demokrati-og-valg/Kommunal--og-regionsvalg/Om-kommunal-og-regionsraadsvalg",
+       "class": "listed",
+       "checked": "2026-12-18"
+      },
+      "as_of": "2026-12-18",
+      "refresh_before_each_sitting": true
+     },
+     {
+      "id": "IR3-41",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Har man i Danmark ret til offentligt at give udtryk for sine meninger, også kritik af regeringen?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "A",
+      "answer": "Ja",
+      "explanation_en": "§ 77: everyone may publish their thoughts in print, writing and speech, under responsibility to the courts.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-42",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Kan en person i Danmark miste sine borgerlige rettigheder på grund af sin tro eller afstamning?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "B",
+      "answer": "Nej",
+      "explanation_en": "§ 70: no one may be deprived of full civil and political rights because of creed or descent.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-43",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Har borgerne ret til at samles ubevæbnede uden forudgående tilladelse?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "A",
+      "answer": "Ja",
+      "explanation_en": "§ 79: citizens may assemble unarmed without prior permission.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-44",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Har en person, der bliver anholdt af politiet, krav på at komme for en dommer inden 24 timer?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "A",
+      "answer": "Ja",
+      "explanation_en": "Min grundlov: an arrested person must have a judge decide on the case within 24 hours.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "IR3-45",
+      "section": "values",
+      "theme": "værdier",
+      "type": "yes_no",
+      "stem": "Har alle børn i den undervisningspligtige alder ret til gratis undervisning i folkeskolen?",
+      "options": {
+       "A": "Ja",
+       "B": "Nej"
+      },
+      "key": "A",
+      "answer": "Ja",
+      "explanation_en": "§ 76: all children of compulsory-education age have the right to free teaching in the folkeskole.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "medborgerskabsproven": {
+  "format": {
+   "questions": 25,
+   "time_min": 30,
+   "options": "2–3 per question",
+   "pass_rule": "At least 20 of 25 correct.",
+   "topics": [
+    "demokrati",
+    "hverdagsliv",
+    "kultur",
+    "historie"
+   ]
+  },
+  "mocks": [
+   {
+    "id": "MB-M1",
+    "questions": [
+     {
+      "id": "MB1-01",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor mange feriedage optjener en lønmodtager, der er ansat et helt år?",
+      "options": {
+       "A": "15",
+       "B": "25",
+       "C": "35"
+      },
+      "key": "B",
+      "answer": "25",
+      "explanation_en": "borger.dk: a full year of employment earns 25 days of holiday.",
+      "source": {
+       "title": "borger.dk – Lønmodtager og ferie",
+       "url": "https://www.borger.dk/arbejde-dagpenge-ferie/Oversigt-ferie/Loenmodtager-og-ferie",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-02",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvad koster det som udgangspunkt at blive behandlet hos sin egen læge, når man har bopæl i Danmark?",
+      "options": {
+       "A": "Man betaler halvdelen selv",
+       "B": "Man betaler et fast beløb pr. besøg",
+       "C": "Det er gratis"
+      },
+      "key": "C",
+      "answer": "Det er gratis",
+      "explanation_en": "borger.dk: everyone resident in Denmark has the right to free treatment at their own doctor.",
+      "source": {
+       "title": "borger.dk – Sygesikring og sikringsgrupper",
+       "url": "https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/sygesikring-og-sikringsgrupper",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-03",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvilke klassetrin omfatter folkeskolen ifølge borger.dk's beskrivelse?",
+      "options": {
+       "A": "Børnehaveklasse til 9. klasse",
+       "B": "1. til 6. klasse",
+       "C": "1. klasse til 3.g"
+      },
+      "key": "A",
+      "answer": "Børnehaveklasse til 9. klasse",
+      "explanation_en": "borger.dk describes børnehaveklasse through 9. klasse.",
+      "source": {
+       "title": "borger.dk – Rammer for folkeskolen",
+       "url": "https://www.borger.dk/skole-og-uddannelse/Folkeskolen-privatskoler-efterskoler/folkeskolen/rammer-for-folkeskolen",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-04",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvornår kan en person født i 1971 eller senere efter de vejledende regler gå på folkepension?",
+      "options": {
+       "A": "Som 70-årig",
+       "B": "Som 65-årig",
+       "C": "Som 67-årig"
+      },
+      "key": "A",
+      "answer": "Som 70-årig",
+      "explanation_en": "borger.dk table: born 1 Jan 1971 or later – 70 years (indicative).",
+      "source": {
+       "title": "borger.dk – Før du går på folkepension",
+       "url": "https://www.borger.dk/pension-og-efterloen/folkepension-oversigt/foer-du-gaar-paa-folkepension",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-05",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor mange ugers orlov med barselsdagpenge efter fødslen har hver forælder som udgangspunkt ret til?",
+      "options": {
+       "A": "12 uger",
+       "B": "24 uger",
+       "C": "52 uger"
+      },
+      "key": "B",
+      "answer": "24 uger",
+      "explanation_en": "borger.dk: each parent has as a rule 24 weeks of leave with benefit after birth.",
+      "source": {
+       "title": "borger.dk – Lønmodtager på barsel",
+       "url": "https://www.borger.dk/familie-og-boern/barsel-oversigt/barsel-loenmodtagere-ny-orlovsmodel",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-06",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor mange ugers orlov har den anden forælder (fx faren) ret til lige efter fødslen?",
+      "options": {
+       "A": "6 uger",
+       "B": "24 uger",
+       "C": "2 uger"
+      },
+      "key": "C",
+      "answer": "2 uger",
+      "explanation_en": "borger.dk: the father's/co-parent's 2 weeks are taken after the birth and cannot be transferred.",
+      "source": {
+       "title": "borger.dk – Lønmodtager på barsel",
+       "url": "https://www.borger.dk/familie-og-boern/barsel-oversigt/barsel-loenmodtagere-ny-orlovsmodel",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-07",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvornår kan man skifte læge gratis i forbindelse med en flytning?",
+      "options": {
+       "A": "Når som helst inden for et år",
+       "B": "Kun hvis man flytter til en anden region",
+       "C": "Når man vælger ny læge samtidig med flytteanmeldelsen"
+      },
+      "key": "C",
+      "answer": "Når man vælger ny læge samtidig med flytteanmeldelsen",
+      "explanation_en": "borger.dk: switching doctor is free only if chosen at the same time as the move report.",
+      "source": {
+       "title": "borger.dk – Flytning i Danmark",
+       "url": "https://www.borger.dk/bolig-og-flytning/flytning_oversigt/flytning-i-danmark",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-08",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Siden hvilket år har Danmark haft et centralt register over alle, der bor eller har boet i landet?",
+      "options": {
+       "A": "1968",
+       "B": "1849",
+       "C": "2007"
+      },
+      "key": "A",
+      "answer": "1968",
+      "explanation_en": "borger.dk: since 1968 Denmark has had such a register.",
+      "source": {
+       "title": "borger.dk – Det Centrale Personregister (CPR)",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/folkeregister-og-cpr/det-centrale-personregister-cpr",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-09",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvilke statsborgere kan stemme ved kommunal- og regionalvalg på samme vilkår som danskere, hvis de har fast bopæl i Danmark?",
+      "options": {
+       "A": "Kun borgere fra Tyskland",
+       "B": "Borgere fra andre EU-lande, Island, Norge og Storbritannien",
+       "C": "Alle udenlandske turister"
+      },
+      "key": "B",
+      "answer": "Borgere fra andre EU-lande, Island, Norge og Storbritannien",
+      "explanation_en": "borger.dk: Danish, other EU, Icelandic, Norwegian and UK citizens with fixed address.",
+      "source": {
+       "title": "borger.dk – Stemmeret til kommunale og regionale valg",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/demokrati-og-valg/kommunal--og-regionsvalg/stemmeret-og-valgbarhed-til-kommunalvalg",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-10",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor mange af Folketingets medlemmer vælges i selve Danmark?",
+      "options": {
+       "A": "179",
+       "B": "175",
+       "C": "150"
+      },
+      "key": "B",
+      "answer": "175",
+      "explanation_en": "175 are elected in Denmark, 2 in Greenland and 2 in the Faroes.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-11",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvad betyder aktindsigt?",
+      "options": {
+       "A": "At borgere kan få indsigt i dokumenterne i offentlige sager",
+       "B": "At politiet kan læse borgernes post",
+       "C": "At ministre kan se borgernes skattesager"
+      },
+      "key": "A",
+      "answer": "At borgere kan få indsigt i dokumenterne i offentlige sager",
+      "explanation_en": "Public administration is open: citizens can get access to case files (aktindsigt).",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-12",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor mange folketingsmedlemmer skal mindst stå bag et krav om folkeafstemning om et vedtaget lovforslag?",
+      "options": {
+       "A": "90",
+       "B": "60",
+       "C": "20"
+      },
+      "key": "B",
+      "answer": "60",
+      "explanation_en": "Min grundlov: the minority must consist of at least 60 members.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-13",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvad siger grundloven om boligen?",
+      "options": {
+       "A": "At staten ejer alle boliger",
+       "B": "At boligen er ukrænkelig",
+       "C": "At man skal bo i den kommune, hvor man arbejder"
+      },
+      "key": "B",
+      "answer": "At boligen er ukrænkelig",
+      "explanation_en": "§ 72: 'Boligen er ukrænkelig.'",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-14",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvilken regel gælder ifølge grundloven for kongen?",
+      "options": {
+       "A": "Kongen er ansvarsfri",
+       "B": "Kongen skal stille op til folketingsvalg",
+       "C": "Kongen leder Højesteret"
+      },
+      "key": "A",
+      "answer": "Kongen er ansvarsfri",
+      "explanation_en": "§ 13: the King is not answerable; his person is sacrosanct.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-15",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Omtrent hvor stor en del af pladserne i kommunalbestyrelserne har kvinder?",
+      "options": {
+       "A": "Omkring 1 ud af 10",
+       "B": "Omkring 7 ud af 10",
+       "C": "Omkring 3 ud af 10"
+      },
+      "key": "C",
+      "answer": "Omkring 3 ud af 10",
+      "explanation_en": "Statistics Denmark: women hold about 3 in 10 municipal council seats.",
+      "source": {
+       "title": "dst.dk – Grundlov og ligestilling (tema)",
+       "url": "https://www.dst.dk/grundlov",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-16",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvad var nødvendigt, før Danmark kunne blive medlem af EF i 1973?",
+      "options": {
+       "A": "En ny grundlov",
+       "B": "Et kongeligt dekret uden Folketinget",
+       "C": "En folkeafstemning"
+      },
+      "key": "C",
+      "answer": "En folkeafstemning",
+      "explanation_en": "ft.dk (Derfor grundloven): joining the EC in 1973 required a referendum.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-17",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvad kalder Folketinget den frie valgret?",
+      "options": {
+       "A": "En gave fra kongen",
+       "B": "Et privilegium for jordejere",
+       "C": "Folkestyrets fundament"
+      },
+      "key": "C",
+      "answer": "Folkestyrets fundament",
+      "explanation_en": "Folketinget: 'Den frie valgret er folkestyrets fundament.'",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-18",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår begyndte krigen i 1864?",
+      "options": {
+       "A": "18. april 1864",
+       "B": "1. februar 1864",
+       "C": "30. oktober 1864"
+      },
+      "key": "B",
+      "answer": "1. februar 1864",
+      "explanation_en": "The 1864 war began on 1 February 1864.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.2 National conflict, war and neutrality",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/2-national-conflict-war-and-neutrality",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-19",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvem efterfulgte Christian 8. som konge i januar 1848?",
+      "options": {
+       "A": "Christian 4.",
+       "B": "Frederik 7.",
+       "C": "Frederik 6."
+      },
+      "key": "B",
+      "answer": "Frederik 7.",
+      "explanation_en": "Christian VIII died on 20 Jan 1848 and was succeeded by Frederik VII.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.3 Revolution, constitutional struggles",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/3-revolution-constitutional-struggles-and-mass-politics",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-20",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår erklærede Island sig som republik?",
+      "options": {
+       "A": "1944",
+       "B": "1918",
+       "C": "1864"
+      },
+      "key": "A",
+      "answer": "1944",
+      "explanation_en": "In 1944 the Icelanders declared their country a republic.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 7.2 Nation state in the shadow of the world wars",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-7-the-world-war-era-1914-1945/2-the-consolidation-of-the-nation-state-in-the-shadow-of-the-world-wars",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-21",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvor blev den første Nordatlantiske Traktat underskrevet i 1949?",
+      "options": {
+       "A": "I Washington",
+       "B": "I København",
+       "C": "I Bruxelles"
+      },
+      "key": "A",
+      "answer": "I Washington",
+      "explanation_en": "The treaty was signed on 4 April 1949 in Washington.",
+      "source": {
+       "title": "um.dk – NATO: historie",
+       "url": "https://um.dk/danato/om-nato/historie/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-22",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad oplevede Bornholm i forbindelse med Danmarks befrielse?",
+      "options": {
+       "A": "Kraftige sovjetiske bombardementer",
+       "B": "En folkeafstemning om selvstændighed",
+       "C": "Et britisk flystyrt"
+      },
+      "key": "A",
+      "answer": "Kraftige sovjetiske bombardementer",
+      "explanation_en": "Bornholm was subjected to heavy Soviet bombardment at the time of liberation.",
+      "source": {
+       "title": "Nationalmuseet – German occupation 1940–1945",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-23",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvad var Danmarks største erhvervssektor i år 2000?",
+      "options": {
+       "A": "Landbruget",
+       "B": "Skibsbygningen",
+       "C": "Servicesektoren"
+      },
+      "key": "C",
+      "answer": "Servicesektoren",
+      "explanation_en": "By 2000 services had become the largest employment sector.",
+      "source": {
+       "title": "Nationalmuseet – Welfare state 1915–2000",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/welfare-state-1915-2000",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-24",
+      "section": "medborgerskab",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvad fik kvinder over 25 år ret til med næringsloven i 1857?",
+      "options": {
+       "A": "At drive selvstændig virksomhed",
+       "B": "At stemme til Folketinget",
+       "C": "At blive præster i folkekirken"
+      },
+      "key": "A",
+      "answer": "At drive selvstændig virksomhed",
+      "explanation_en": "The 1857 Freedom of Trade Act gave women over 25 the right to run a business.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.5 Individualisation and national identity",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/5-individualisation-and-national-identity",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB1-25",
+      "section": "medborgerskab",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvad begyndte man omkring 1850 at bruge i hverdagen som en påmindelse om det nationale fællesskab?",
+      "options": {
+       "A": "Kongens segl",
+       "B": "Runeskrift",
+       "C": "Nationalflaget"
+      },
+      "key": "C",
+      "answer": "Nationalflaget",
+      "explanation_en": "The national flag came into daily use as a reminder of national community.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.5 Individualisation and national identity",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/5-individualisation-and-national-identity",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     }
+    ]
+   },
+   {
+    "id": "MB-M2",
+    "questions": [
+     {
+      "id": "MB2-01",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor mange feriedage optjener en lønmodtager pr. måned?",
+      "options": {
+       "A": "2,08",
+       "B": "1,5",
+       "C": "3,0"
+      },
+      "key": "A",
+      "answer": "2,08",
+      "explanation_en": "borger.dk: you earn 2.08 days of holiday per month.",
+      "source": {
+       "title": "borger.dk – Lønmodtager og ferie",
+       "url": "https://www.borger.dk/arbejde-dagpenge-ferie/Oversigt-ferie/Loenmodtager-og-ferie",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-02",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvad kræver det at gå til en fysioterapeut med tilskud, når man er i sikringsgruppe 1?",
+      "options": {
+       "A": "En henvisning fra kommunen",
+       "B": "En henvisning fra egen læge",
+       "C": "Ingen henvisning"
+      },
+      "key": "B",
+      "answer": "En henvisning fra egen læge",
+      "explanation_en": "Group 1 needs a GP referral for physiotherapists, podiatrists and psychologists.",
+      "source": {
+       "title": "borger.dk – Sygesikring og sikringsgrupper",
+       "url": "https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/sygesikring-og-sikringsgrupper",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-03",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvornår får man automatisk en digital postkasse i Digital Post?",
+      "options": {
+       "A": "Når man fylder 18 år",
+       "B": "Når man fylder 15 år",
+       "C": "Når man flytter hjemmefra"
+      },
+      "key": "B",
+      "answer": "Når man fylder 15 år",
+      "explanation_en": "borger.dk: at 15 you automatically get a Digital Post mailbox.",
+      "source": {
+       "title": "borger.dk – Digital Post for dig på 15 år",
+       "url": "https://www.borger.dk/hjaelp-og-vejledning/hvad-har-du-brug-for-hjaelp-til/digital-post/digital-post-for-15-aarige",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-04",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor længe skal man som udgangspunkt mindst have boet i Danmark mellem 15 år og folkepensionsalderen for at kunne få folkepension?",
+      "options": {
+       "A": "Et år",
+       "B": "Tyve år",
+       "C": "Tre år"
+      },
+      "key": "C",
+      "answer": "Tre år",
+      "explanation_en": "borger.dk: at least three years of residence between age 15 and pension age.",
+      "source": {
+       "title": "borger.dk – Før du går på folkepension",
+       "url": "https://www.borger.dk/pension-og-efterloen/folkepension-oversigt/foer-du-gaar-paa-folkepension",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-05",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor mange uger før den forventede fødsel kan moren holde graviditetsorlov?",
+      "options": {
+       "A": "4 uger",
+       "B": "1 uge",
+       "C": "12 uger"
+      },
+      "key": "A",
+      "answer": "4 uger",
+      "explanation_en": "borger.dk: pregnancy leave can be taken 4 weeks before the expected birth.",
+      "source": {
+       "title": "borger.dk – Lønmodtager på barsel",
+       "url": "https://www.borger.dk/familie-og-boern/barsel-oversigt/barsel-loenmodtagere-ny-orlovsmodel",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-06",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvornår skal man senest melde flytning til kommunen?",
+      "options": {
+       "A": "Senest 3 måneder efter flytningen",
+       "B": "Kun hvis man flytter til en anden kommune",
+       "C": "Senest 5 dage efter, at man er flyttet ind"
+      },
+      "key": "C",
+      "answer": "Senest 5 dage efter, at man er flyttet ind",
+      "explanation_en": "borger.dk: report the move no later than 5 days after moving in.",
+      "source": {
+       "title": "borger.dk – Flytning i Danmark",
+       "url": "https://www.borger.dk/bolig-og-flytning/flytning_oversigt/flytning-i-danmark",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-07",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor mange cifre har et dansk CPR-nummer?",
+      "options": {
+       "A": "8",
+       "B": "10",
+       "C": "12"
+      },
+      "key": "B",
+      "answer": "10",
+      "explanation_en": "borger.dk: the CPR number has 10 digits.",
+      "source": {
+       "title": "borger.dk – Det Centrale Personregister (CPR)",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/folkeregister-og-cpr/det-centrale-personregister-cpr",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-08",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvem undersøger, om et par opfylder betingelserne for at blive gift, når de indgiver ægteskabserklæring?",
+      "options": {
+       "A": "Politiet",
+       "B": "Folkekirken alene",
+       "C": "Kommunen"
+      },
+      "key": "C",
+      "answer": "Kommunen",
+      "explanation_en": "borger.dk: the marriage declaration lets the municipality check the conditions.",
+      "source": {
+       "title": "borger.dk – Betingelser for ægteskab",
+       "url": "https://www.borger.dk/familie-og-boern/aegteskab-og-parforhold/betingelser-for-aegteskab",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-09",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor mange kommuner er der i Danmark?",
+      "options": {
+       "A": "271",
+       "B": "5",
+       "C": "98"
+      },
+      "key": "C",
+      "answer": "98",
+      "explanation_en": "borger.dk: Denmark has 98 municipalities.",
+      "source": {
+       "title": "borger.dk – Om kommunale og regionale valg",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/demokrati-og-valg/Kommunal--og-regionsvalg/Om-kommunal-og-regionsraadsvalg",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-10",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvordan er magten i Danmark delt efter grundloven?",
+      "options": {
+       "A": "I en lovgivende, en udøvende og en dømmende magt",
+       "B": "Mellem kongen og kirken",
+       "C": "Mellem staten og kommunerne alene"
+      },
+      "key": "A",
+      "answer": "I en lovgivende, en udøvende og en dømmende magt",
+      "explanation_en": "Power is split into legislative, executive and judicial branches.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-11",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvad kalder man et folketingsmedlem, der fører sit partis ord i en bestemt sag?",
+      "options": {
+       "A": "Ordfører",
+       "B": "Borgmester",
+       "C": "Statsrevisor"
+      },
+      "key": "A",
+      "answer": "Ordfører",
+      "explanation_en": "Each party group appoints an 'ordfører' for a bill.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-12",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor mange dommere kan Rigsretten højst bestå af fra Højesteret?",
+      "options": {
+       "A": "5",
+       "B": "179",
+       "C": "15"
+      },
+      "key": "C",
+      "answer": "15",
+      "explanation_en": "The Rigsret consists of at most 15 Supreme Court judges.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-13",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvad siger grundloven om den personlige frihed?",
+      "options": {
+       "A": "At den er ukrænkelig",
+       "B": "At den kun gælder for danske statsborgere over 30",
+       "C": "At den kan ophæves af kommunen"
+      },
+      "key": "A",
+      "answer": "At den er ukrænkelig",
+      "explanation_en": "§ 71(1): 'Den personlige frihed er ukrænkelig.'",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-14",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor høj var stemmeprocenten ved folkeafstemningen om forsvarsforbeholdet i 2022?",
+      "options": {
+       "A": "Ca. 45 procent",
+       "B": "Ca. 66 procent",
+       "C": "Ca. 90 procent"
+      },
+      "key": "B",
+      "answer": "Ca. 66 procent",
+      "explanation_en": "Statistics Denmark: turnout 65.77% in 2022.",
+      "source": {
+       "title": "dst.dk – Folkeafstemninger",
+       "url": "https://www.dst.dk/da/Statistik/emner/borgere/demokrati/folkeafstemninger",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-15",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvornår havde Danmark senest formandskabet for Rådet for Den Europæiske Union?",
+      "options": {
+       "A": "1. januar–30. juni 2024",
+       "B": "1. juli–31. december 2027",
+       "C": "1. juli–31. december 2025"
+      },
+      "key": "C",
+      "answer": "1. juli–31. december 2025",
+      "explanation_en": "um.dk: Danish presidency 1 July – 31 December 2025, the eighth time.",
+      "source": {
+       "title": "um.dk – Dansk EU-formandskab 1. juli–31. december 2025",
+       "url": "https://um.dk/tyskland/nyheder/eudk2025/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-16",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor stor var valgretsalderen til Folketinget før 1915?",
+      "options": {
+       "A": "25 år",
+       "B": "18 år",
+       "C": "30 år"
+      },
+      "key": "C",
+      "answer": "30 år",
+      "explanation_en": "Before 1915 the voting age was 30; it dropped to 25 in 1915.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-17",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor mange medlemmer havde Folketinget før grundloven af 1953?",
+      "options": {
+       "A": "179",
+       "B": "149",
+       "C": "101"
+      },
+      "key": "B",
+      "answer": "149",
+      "explanation_en": "In 1953 the Folketing grew from 149 to 179 members.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-18",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvor mange indbyggere havde Danmark efter nederlaget i 1864?",
+      "options": {
+       "A": "Ca. 1,5 millioner",
+       "B": "Ca. 6 millioner",
+       "C": "Ca. 150.000"
+      },
+      "key": "A",
+      "answer": "Ca. 1,5 millioner",
+      "explanation_en": "After 1864 Denmark had 1.5 million inhabitants.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.2 National conflict, war and neutrality",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/2-national-conflict-war-and-neutrality",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-19",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvem udstedte en midlertidig (provisorisk) finanslov i 1877?",
+      "options": {
+       "A": "Estrup",
+       "B": "Stauning",
+       "C": "Grundtvig"
+      },
+      "key": "A",
+      "answer": "Estrup",
+      "explanation_en": "In 1877 Estrup issued a provisional Finance Act.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.3 Revolution, constitutional struggles",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/3-revolution-constitutional-struggles-and-mass-politics",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-20",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvordan blev landbruget moderniseret i Danmark fra midten af 1800-tallet?",
+      "options": {
+       "A": "Gennem statsejede godser",
+       "B": "Gennem andelsbevægelsen",
+       "C": "Gennem udenlandske selskaber"
+      },
+      "key": "B",
+      "answer": "Gennem andelsbevægelsen",
+      "explanation_en": "Agricultural modernisation was organised around the co-operative movement.",
+      "source": {
+       "title": "danmarkshistorien.dk – Module 6: 1814–1914",
+       "url": "https://danmarkshistorien.dk/en/open-online-course/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-21",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår blev parlamentarismen indført i Danmark, så regeringen repræsenterede flertallet i Folketinget?",
+      "options": {
+       "A": "1849",
+       "B": "1901",
+       "C": "1953"
+      },
+      "key": "B",
+      "answer": "1901",
+      "explanation_en": "National Museum: 1901 – parliamentarianism was introduced.",
+      "source": {
+       "title": "Nationalmuseet – Welfare state 1915–2000",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/welfare-state-1915-2000",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-22",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvem fik Lauenborg som kompensation for tabet af Norge i 1814?",
+      "options": {
+       "A": "Frederik 6.",
+       "B": "Christian 4.",
+       "C": "Frederik 7."
+      },
+      "key": "A",
+      "answer": "Frederik 6.",
+      "explanation_en": "Frederik VI received the duchy of Lauenburg as compensation.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.2 National conflict, war and neutrality",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/2-national-conflict-war-and-neutrality",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-23",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvor mange af Landstingets 66 medlemmer blev udpeget af kongen efter grundlovsændringen i 1866?",
+      "options": {
+       "A": "33",
+       "B": "12",
+       "C": "66"
+      },
+      "key": "B",
+      "answer": "12",
+      "explanation_en": "In 1866, 12 of the Landsting's 66 members were appointed by the King.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-24",
+      "section": "medborgerskab",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvilken af disse personer var en central forfatter i guldalderen i 1830'erne?",
+      "options": {
+       "A": "Georg Brandes",
+       "B": "Nina Bang",
+       "C": "H.C. Andersen"
+      },
+      "key": "C",
+      "answer": "H.C. Andersen",
+      "explanation_en": "The National Museum's Golden Age material covers H.C. Andersen's life and writing (1830–1840).",
+      "source": {
+       "title": "Nationalmuseet – Guldalder (undervisningsmateriale)",
+       "url": "https://natmus.dk/fileadmin/user_upload/natmus/undervisning/billeder/UV-mat/Foer_efter_materiale/Guldalder_ungdomsudd.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB2-25",
+      "section": "medborgerskab",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvor kommer det meste af vores viden om de nordiske guder og myter fra?",
+      "options": {
+       "A": "Islandske kilder skrevet i 1200-tallet",
+       "B": "Runesten fra 1900-tallet",
+       "C": "Latinske skolebøger fra 1600-tallet"
+      },
+      "key": "A",
+      "answer": "Islandske kilder skrevet i 1200-tallet",
+      "explanation_en": "Icelandic sources written in the 13th century tell us most of what we know.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 1.4 Viking Age culture",
+       "url": "https://cas.au.dk/en/danish-history/modules/translate-to-english-lektion-1-vikingetiden-790-1050/4-culture",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     }
+    ]
+   },
+   {
+    "id": "MB-M3",
+    "questions": [
+     {
+      "id": "MB3-01",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor mange ugers sammenhængende ferie har man som udgangspunkt ret til i perioden 1. maj–30. september?",
+      "options": {
+       "A": "Tre uger",
+       "B": "En uge",
+       "C": "Seks uger"
+      },
+      "key": "A",
+      "answer": "Tre uger",
+      "explanation_en": "borger.dk: three weeks of paid holiday in a row between 1 May and 30 September.",
+      "source": {
+       "title": "borger.dk – Lønmodtager og ferie",
+       "url": "https://www.borger.dk/arbejde-dagpenge-ferie/Oversigt-ferie/Loenmodtager-og-ferie",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-02",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvad koster det som udgangspunkt at gå i folkeskolen?",
+      "options": {
+       "A": "Det er gratis",
+       "B": "Det afhænger af forældrenes indkomst",
+       "C": "Man betaler for bøgerne"
+      },
+      "key": "A",
+      "answer": "Det er gratis",
+      "explanation_en": "borger.dk: as a starting point the folkeskole is free.",
+      "source": {
+       "title": "borger.dk – Rammer for folkeskolen",
+       "url": "https://www.borger.dk/skole-og-uddannelse/Folkeskolen-privatskoler-efterskoler/folkeskolen/rammer-for-folkeskolen",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-03",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvad skal man have for at få adgang til sin Digital Post?",
+      "options": {
+       "A": "MitID",
+       "B": "Et pas",
+       "C": "Et sundhedskort"
+      },
+      "key": "A",
+      "answer": "MitID",
+      "explanation_en": "borger.dk: you need MitID to access Digital Post.",
+      "source": {
+       "title": "borger.dk – Digital Post for dig på 15 år",
+       "url": "https://www.borger.dk/hjaelp-og-vejledning/hvad-har-du-brug-for-hjaelp-til/digital-post/digital-post-for-15-aarige",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-04",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor stor en del af tiden fra 15 år til folkepensionsalderen skal man have boet i Danmark for at få fuld folkepension?",
+      "options": {
+       "A": "Mindst 9/10",
+       "B": "Mindst halvdelen",
+       "C": "Mindst 1/4"
+      },
+      "key": "A",
+      "answer": "Mindst 9/10",
+      "explanation_en": "borger.dk: full pension requires fixed residence for at least 9/10 of the time.",
+      "source": {
+       "title": "borger.dk – Før du går på folkepension",
+       "url": "https://www.borger.dk/pension-og-efterloen/folkepension-oversigt/foer-du-gaar-paa-folkepension",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-05",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvor mange ugers orlov kan hver forælder ikke overføre til den anden forælder?",
+      "options": {
+       "A": "2 uger",
+       "B": "9 uger",
+       "C": "24 uger"
+      },
+      "key": "B",
+      "answer": "9 uger",
+      "explanation_en": "borger.dk: 9 weeks cannot be transferred to the other parent.",
+      "source": {
+       "title": "borger.dk – Lønmodtager på barsel",
+       "url": "https://www.borger.dk/familie-og-boern/barsel-oversigt/barsel-loenmodtagere-ny-orlovsmodel",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-06",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvad kan der ske, hvis man ikke melder flytning til tiden?",
+      "options": {
+       "A": "Man mister sin stemmeret",
+       "B": "Man mister sin bolig",
+       "C": "Man kan få en bøde"
+      },
+      "key": "C",
+      "answer": "Man kan få en bøde",
+      "explanation_en": "borger.dk: if you do not report on time you can be fined.",
+      "source": {
+       "title": "borger.dk – Flytning i Danmark",
+       "url": "https://www.borger.dk/bolig-og-flytning/flytning_oversigt/flytning-i-danmark",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-07",
+      "section": "medborgerskab",
+      "theme": "hverdagsliv",
+      "type": "mcq3",
+      "stem": "Hvad viser de første seks cifre i et CPR-nummer?",
+      "options": {
+       "A": "Personens fødselsdato",
+       "B": "Personens postnummer",
+       "C": "Personens skattekommune"
+      },
+      "key": "A",
+      "answer": "Personens fødselsdato",
+      "explanation_en": "borger.dk: the first 6 digits are the birth date.",
+      "source": {
+       "title": "borger.dk – Det Centrale Personregister (CPR)",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/folkeregister-og-cpr/det-centrale-personregister-cpr",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-08",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor længe skal en borger fra et land uden for EU og Norden som hovedregel have boet i riget uden afbrydelse for at stemme ved kommunalvalg?",
+      "options": {
+       "A": "Mindst 1 år",
+       "B": "Mindst 10 år",
+       "C": "Mindst 4 år"
+      },
+      "key": "C",
+      "answer": "Mindst 4 år",
+      "explanation_en": "borger.dk: other foreigners must have lived in Denmark, Greenland or the Faroes for at least 4 years without interruption.",
+      "source": {
+       "title": "borger.dk – Stemmeret til kommunale og regionale valg",
+       "url": "https://www.borger.dk/samfund-og-rettigheder/demokrati-og-valg/kommunal--og-regionsvalg/stemmeret-og-valgbarhed-til-kommunalvalg",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-09",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor mange medlemmer har Folketinget?",
+      "options": {
+       "A": "101",
+       "B": "179",
+       "C": "349"
+      },
+      "key": "B",
+      "answer": "179",
+      "explanation_en": "Folketinget consists of 179 members.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-10",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvem kan borgere klage til, hvis de mener, at en offentlig myndighed har behandlet dem dårligt?",
+      "options": {
+       "A": "Folketingets Ombudsmand",
+       "B": "Statsministeren personligt",
+       "C": "Folketingets formand"
+      },
+      "key": "A",
+      "answer": "Folketingets Ombudsmand",
+      "explanation_en": "Citizens can complain to the Ombudsman or the courts.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-11",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor offentliggøres nye love, når kongen har underskrevet dem?",
+      "options": {
+       "A": "I Folketingets årsberetning",
+       "B": "Kun i dagbladene",
+       "C": "På lovtidende.dk"
+      },
+      "key": "C",
+      "answer": "På lovtidende.dk",
+      "explanation_en": "Laws are published at lovtidende.dk after royal signature.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece 2025)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-12",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvad siger grundloven om domstolene i forhold til regeringen?",
+      "options": {
+       "A": "At de skal følge ministrenes anvisninger",
+       "B": "At de vælges af Folketinget hvert fjerde år",
+       "C": "At de skal være uafhængige af regeringen og forvaltningen"
+      },
+      "key": "C",
+      "answer": "At de skal være uafhængige af regeringen og forvaltningen",
+      "explanation_en": "§ 62: courts must be independent of the government and administration.",
+      "source": {
+       "title": "ft.dk – Min grundlov (kommenteret udgave)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/min-grundlov.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-13",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvem har ret til at fremsætte lovforslag i Folketinget?",
+      "options": {
+       "A": "Ethvert medlem af Folketinget",
+       "B": "Kun statsministeren",
+       "C": "Kun Folketingets formand"
+      },
+      "key": "A",
+      "answer": "Ethvert medlem af Folketinget",
+      "explanation_en": "§ 41(1): every member may propose bills.",
+      "source": {
+       "title": "ft.dk – Danmarks Riges Grundlov (tekst)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/grundloven.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-14",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvor mange førstegangsvælgere var der ca. ved folketingsvalget i 2026?",
+      "options": {
+       "A": "Ca. 22.500",
+       "B": "Ca. 2,2 millioner",
+       "C": "Ca. 225.000"
+      },
+      "key": "C",
+      "answer": "Ca. 225.000",
+      "explanation_en": "Statistics Denmark: 224,644 first-time voters (5.2%).",
+      "source": {
+       "title": "dst.dk – Folketingsvalg 2026 (tema)",
+       "url": "https://www.dst.dk/da/Statistik/temaer/folketingsvalg2026",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-15",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvornår blev der holdt folkeafstemning om Danmarks medlemskab af EF?",
+      "options": {
+       "A": "1. januar 1973",
+       "B": "2. oktober 1972",
+       "C": "5. juni 1953"
+      },
+      "key": "B",
+      "answer": "2. oktober 1972",
+      "explanation_en": "The EC referendum was held on 2 October 1972.",
+      "source": {
+       "title": "um.dk – Danmarks EU-medlemskab",
+       "url": "https://um.dk/eu/info-om-dk-i-eu/danmarks-eu-medlemsskab/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-16",
+      "section": "medborgerskab",
+      "theme": "demokrati",
+      "type": "mcq3",
+      "stem": "Hvem fik stemmeret til Rigsdagen ved grundlovsændringen i 1915?",
+      "options": {
+       "A": "Kun kvinder over 40",
+       "B": "Kun udenlandske statsborgere",
+       "C": "Kvinder og tjenestefolk"
+      },
+      "key": "C",
+      "answer": "Kvinder og tjenestefolk",
+      "explanation_en": "In 1915 women and servants got the vote.",
+      "source": {
+       "title": "ft.dk – Derfor grundloven (sept. 2025)",
+       "url": "https://www.ft.dk/-/media/sites/ft/pdf/publikationer/derfor-grundloven_september-2025.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-17",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår kunne den endelige grænse mellem Danmark og Tyskland fastlægges i 1920?",
+      "options": {
+       "A": "Efter freden i Kiel",
+       "B": "Efter afstemningen den 14. marts 1920",
+       "C": "Efter befrielsen i 1945"
+      },
+      "key": "B",
+      "answer": "Efter afstemningen den 14. marts 1920",
+      "explanation_en": "Statistics Denmark: the final border could only be set after 14 March 1920.",
+      "source": {
+       "title": "dst.dk – Genforeningen (tema)",
+       "url": "https://www.dst.dk/genforeningen",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-18",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår stod slaget ved Isted?",
+      "options": {
+       "A": "18. april 1864",
+       "B": "25. juli 1850",
+       "C": "2. oktober 1972"
+      },
+      "key": "B",
+      "answer": "25. juli 1850",
+      "explanation_en": "The Battle of Isted was fought on 25 July 1850.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.2 National conflict, war and neutrality",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/2-national-conflict-war-and-neutrality",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-19",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvor mange indbyggere havde Danmark i 1914?",
+      "options": {
+       "A": "2,8 millioner",
+       "B": "1,0 million",
+       "C": "6,0 millioner"
+      },
+      "key": "A",
+      "answer": "2,8 millioner",
+      "explanation_en": "In 1914 Denmark had 2.8 million inhabitants.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 7.2 Nation state in the shadow of the world wars",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-7-the-world-war-era-1914-1945/2-the-consolidation-of-the-nation-state-in-the-shadow-of-the-world-wars",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-20",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvornår vedtog Folketinget at tage imod invitationen til at være med i NATO?",
+      "options": {
+       "A": "9. april 1940",
+       "B": "1. januar 1973",
+       "C": "24. marts 1949"
+      },
+      "key": "C",
+      "answer": "24. marts 1949",
+      "explanation_en": "The Folketing accepted the invitation on 24 March 1949.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 8.2 Denmark in the Nordic region, Europe and the Western bloc",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-8-the-post-war-era-1945-1973/2-denmark-in-the-nordic-region-europe-and-the-western-bloc",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-21",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvor begyndte strejkerne i august 1943?",
+      "options": {
+       "A": "I København og Aarhus",
+       "B": "På Bornholm",
+       "C": "I Odense og Esbjerg"
+      },
+      "key": "C",
+      "answer": "I Odense og Esbjerg",
+      "explanation_en": "In August 1943 strikes began in Odense and Esbjerg.",
+      "source": {
+       "title": "Nationalmuseet – German occupation 1940–1945",
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-22",
+      "section": "medborgerskab",
+      "theme": "historie",
+      "type": "mcq3",
+      "stem": "Hvor mange var arbejdsløse, da Schlüters sidste regering gik af i 1993?",
+      "options": {
+       "A": "Omkring 36.000",
+       "B": "Næsten 360.000",
+       "C": "Omkring 3,6 millioner"
+      },
+      "key": "B",
+      "answer": "Næsten 360.000",
+      "explanation_en": "Nearly 360,000 were unemployed in 1993.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 9.3 Growth and welfare dilemmas",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-9-global-times-after-1973/3-growth-and-welfare-dilemmas",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-23",
+      "section": "medborgerskab",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvor mange folkehøjskoler blev grundlagt i Danmark mellem 1864 og 1890?",
+      "options": {
+       "A": "6",
+       "B": "61",
+       "C": "610"
+      },
+      "key": "B",
+      "answer": "61",
+      "explanation_en": "Between 1864 and 1890 sixty-one folk high schools were founded.",
+      "source": {
+       "title": "danmarkshistorien Open Online Course (AU) – 6.5 Individualisation and national identity",
+       "url": "https://cas.au.dk/en/danish-history/modules/module-6-from-absolutist-composite-state-to-nation-state-1814-1914/5-individualisation-and-national-identity",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-24",
+      "section": "medborgerskab",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvilken filosof hører ifølge Nationalmuseet til guldalderens sidste årti, 1840–1850?",
+      "options": {
+       "A": "N.F.S. Grundtvig",
+       "B": "Søren Kierkegaard",
+       "C": "Georg Brandes"
+      },
+      "key": "B",
+      "answer": "Søren Kierkegaard",
+      "explanation_en": "The material places Søren Kierkegaard's work in the 1840–1850 section.",
+      "source": {
+       "title": "Nationalmuseet – Guldalder (undervisningsmateriale)",
+       "url": "https://natmus.dk/fileadmin/user_upload/natmus/undervisning/billeder/UV-mat/Foer_efter_materiale/Guldalder_ungdomsudd.pdf",
+       "class": "official",
+       "checked": "2026-12-18"
+      }
+     },
+     {
+      "id": "MB3-25",
+      "section": "medborgerskab",
+      "theme": "kultur",
+      "type": "mcq3",
+      "stem": "Hvor gammel er den nuværende Christiansborg-bygning?",
+      "options": {
+       "A": "Den er fra 1906",
+       "B": "Den er fra 1536",
+       "C": "Den er fra 1990"
+      },
+      "key": "A",
+      "answer": "Den er fra 1906",
+      "explanation_en": "The current Christiansborg dates from 1906 and is the third on the site.",
+      "source": {
+       "title": "ft.dk – Folketinget (pjece)",
+       "url": "https://ft.dk/-/media/sites/ft/pdf/publikationer/folketinget.pdf",
+       "class": "listed",
+       "checked": "2026-12-18"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "current_affairs_note_en": "Current-affairs questions are dated 2026-12-18 and must be refreshed before each sitting (May/June and Nov/Dec)."
+}
