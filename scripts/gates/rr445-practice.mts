@@ -130,7 +130,7 @@ function check(w: World): string[] {
   }
   const pd = w.pd3();
   if (!pd.requires.includes(`(${pd.cefr})`)) f.push(`P6 COPY     Prøve i Dansk 3 is labelled "${pd.cefr}" in the registry but the track says "${pd.requires}"`);
-  for (const [p, s] of w.files) if (/Prøve i Dansk 3 \((B2|B1|C1)\)/.test(code(s)) && pd.cefr === "B1–B2") f.push(`P6 COPY     ${p} labels Prøve i Dansk 3 with a different level`);
+  for (const [p, s] of w.files) if (/Prøve i Dansk 3 \((?!B2\b)[ABC][12]/.test(code(s))) f.push(`P6 COPY     ${p} labels Prøve i Dansk 3 with a different level`);
   // P7
   const header = code(w.files.get("src/components/GlobalHeader.tsx") ?? "");
   if (/href=["']\/login["']|label:\s*["']Log in["']/.test(header) || !/<HeaderAuthNav\s*\/>/.test(header)) f.push("P7 HEADER   GlobalHeader has a fixed Log in link instead of the session-aware HeaderAuthNav");
@@ -165,7 +165,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "old-pricing": ["P6", (w) => { const p = "src/app/pricing/page.tsx"; w.files.set(p, before(p)); }],
   "old-home": ["P6", (w) => { const p = "src/app/page.tsx"; w.files.set(p, before(p)); }],
   "untyped-speaking": ["P6", (w) => { const p = "src/lib/seo/content.ts"; w.files.set(p, w.files.get(p)!.replace("Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text).", "Writing and Speaking get AI feedback labelled an estimate.")); }],
-  "pd3-label": ["P6", (w) => { w.pd3 = () => ({ cefr: "B2", requires: pd3().requires }); }],
+  "pd3-label": ["P6", (w) => { w.pd3 = () => ({ cefr: "B1–B2", requires: pd3().requires }); }],
   "old-header": ["P7", (w) => { const p = "src/components/GlobalHeader.tsx"; w.files.set(p, before(p)); }],
   "old-menu": ["P7", (w) => { const p = "src/components/HeaderMobileMenu.tsx"; w.files.set(p, before(p)); }],
   "login-when-in": ["P7", (w) => { w.nav = () => [{ label: "Practice", href: "/practice" }, { label: "Log in", href: "/login" }]; }],

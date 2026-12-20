@@ -11,7 +11,7 @@ export type DanishTrack =
   | "GETTING_STARTED" // → Prøve i Dansk 1
   | "UNIVERSITY"; // → Studieprøven
 
-// The Prøve i Dansk language ladder (four language skills each), delivered under
+// The Prøve i Dansk language ladder (official parts: reading, writing, oral; we add listening drills), delivered under
 // the Ministry of Immigration and Integration.
 export type LanguageExam = "PD1" | "PD2" | "PD3" | "STUDIEPROVEN";
 // Knowledge tests (Danish society / active citizenship) — multiple-choice only,

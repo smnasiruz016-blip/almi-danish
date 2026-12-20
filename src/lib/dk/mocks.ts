@@ -90,7 +90,8 @@ const knowledge = (exam: PackExam, form: "A" | "B"): MockFormMeta =>
         sections: [{ skill: "KNOWLEDGE", labelDa: "Medborgerskabsprøven", label: "Knowledge test", minutes: 30 }],
       };
 const R = (minutes: number): MockSectionMeta => ({ skill: "READING", labelDa: "Læseforståelse", label: "Reading", minutes });
-const L = (minutes: number): MockSectionMeta => ({ skill: "LISTENING", labelDa: "Lytteforståelse", label: "Listening", minutes });
+// RR-489: the official tests have no listening part; this section prepares for the oral test and says so
+const L = (minutes: number): MockSectionMeta => ({ skill: "LISTENING", labelDa: "Lytteøvelse", label: "Listening for the oral test", minutes });
 const W = (minutes: number): MockSectionMeta => ({ skill: "WRITING", labelDa: "Skriftlig fremstilling", label: "Writing", minutes });
 const S = (minutes: number): MockSectionMeta => ({ skill: "SPEAKING", labelDa: "Mundtlig kommunikation", label: "Speaking (typed)", minutes });
 const lang = (exam: DanishExam, slug: string, name: string, sections: MockSectionMeta[]): MockFormMeta => ({

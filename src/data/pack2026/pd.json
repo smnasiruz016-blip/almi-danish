@@ -1,0 +1,3077 @@
+{
+ "product": "AlmiDanish",
+ "pack": "Prøve i Dansk 2 + 3 – original practice mocks",
+ "built": "2026-12-18",
+ "exam_structure_note_en": "Official structure: Reading (læseforståelse), Writing (skriftlig fremstilling), Oral (mundtlig). There is NO listening sub-test in PD1–PD3.",
+ "honesty_note_en": "Original AlmiWorld practice material; not official test items. Reading texts are shorter than the real booklets (PD2 ≈13 pages, PD3 ≈15 pages), so official times are an upper limit.",
+ "PD2": {
+  "level": "B1 skriftligt / B1+ mundtligt",
+  "official_times_min": {
+   "reading_1": 30,
+   "reading_2": 60,
+   "writing": 90
+  },
+  "grading": {
+   "scale": "7-trinsskalaen: -3, 00, 02, 4, 7, 10, 12.",
+   "official_rule_en": "Three grades are given (reading, writing, oral). The oral grade counts double. Pass = weighted average of at least 2.0: (reading + writing + 2 x oral) / 4 >= 2.0.",
+   "worked_examples": [
+    {
+     "reading": "4",
+     "writing": "02",
+     "oral": "4",
+     "average": 3.5,
+     "result": "pass"
+    },
+    {
+     "reading": "02",
+     "writing": "00",
+     "oral": "02",
+     "average": 1.5,
+     "result": "not passed"
+    },
+    {
+     "reading": "7",
+     "writing": "02",
+     "oral": "00",
+     "average": 2.25,
+     "result": "pass"
+    }
+   ],
+   "practice_band_en": "AlmiDanish practice estimate only – NOT the official conversion, which is not published. Reading raw score % -> grade: >=90 → 12, >=80 → 10, >=65 → 7, >=50 → 4, >=40 → 02, >=20 → 00, below → -3. Writing/oral: compare with the 'just pass' (≈02–4) and 'strong' (≈10–12) model answers and the criterion notes.",
+   "source": "BEK 1627/2024 Bilag 1 (read via retsinformation.dk, see DANISH_official_specs_2026-12.md S1); re-check against BEK 1687/2025."
+  },
+  "mocks": [
+   {
+    "id": "PD2-M1",
+    "reading_1": {
+     "official_time_min": 30,
+     "tasks": [
+      {
+       "id": "1.1",
+       "type": "short_answer",
+       "instructions_da": "Læs teksten. Skriv kort svar på spørgsmålene (højst fem ord).",
+       "title": "Solbakken Bibliotek og Kulturhus – praktisk information",
+       "text": "Åbningstider\nBiblioteket har betjent åbent mandag–fredag kl. 10–18 og lørdag kl. 10–14. Med dit sundhedskort og en pinkode kan du komme ind i det selvbetjente bibliotek alle dage kl. 7–22.\n\nLån og aflevering\nDu kan låne op til 30 materialer ad gangen. Bøger lånes i 30 dage, film og spil i 14 dage. Du kan forny dine lån på bibliotekets hjemmeside, hvis ingen andre har reserveret materialet. Afleverer du for sent, sender vi en påmindelse i Digital Post, og efter 7 dage koster det et gebyr på 20 kr.\n\nSprogcafé\nHver tirsdag kl. 16.30–18.00 mødes vi i caféen på 1. sal og øver dansk sammen med frivillige. Det er gratis, og du behøver ikke at tilmelde dig. Tag gerne en ven med.\n\nArrangementer i marts\nLørdag den 8. marts kl. 11: Børneteater for 3–6-årige. Billetter til 25 kr. købes i skranken.\nTorsdag den 20. marts kl. 19: Foredrag om dansk madkultur ved kok Sofie Lund. Gratis adgang, men tilmelding er nødvendig på bibliotekets hjemmeside.\n\nPrint og computere\nDu kan printe op til 10 sider gratis om ugen. Herefter koster det 2 kr. pr. side.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Hvornår kan man bruge det selvbetjente bibliotek?",
+         "answer": "Alle dage kl. 7–22",
+         "accept": [
+          "Alle dage kl. 7–22"
+         ],
+         "reason_en": "The self-service hours are stated directly.",
+         "evidence": "alle dage kl. 7–22"
+        },
+        {
+         "n": 2,
+         "q": "Hvad skal man have med for at komme ind i det selvbetjente bibliotek?",
+         "answer": "Sundhedskort og pinkode",
+         "accept": [
+          "sundhedskort og pinkode",
+          "sundhedskort og en pinkode"
+         ],
+         "reason_en": "Access requires the health card plus a PIN.",
+         "evidence": "Med dit sundhedskort og en pinkode"
+        },
+        {
+         "n": 3,
+         "q": "Hvor længe må man låne en film?",
+         "answer": "14 dage",
+         "accept": [
+          "14 dage"
+         ],
+         "reason_en": "Films and games are lent for 14 days.",
+         "evidence": "film og spil i 14 dage"
+        },
+        {
+         "n": 4,
+         "q": "Hvornår skal man betale gebyr for en for sen aflevering?",
+         "answer": "Efter 7 dage",
+         "accept": [
+          "Efter 7 dage"
+         ],
+         "reason_en": "The fee is charged after 7 days.",
+         "evidence": "efter 7 dage koster det et gebyr på 20 kr."
+        },
+        {
+         "n": 5,
+         "q": "Hvor i huset holdes sprogcaféen?",
+         "answer": "I caféen på 1. sal",
+         "accept": [
+          "I caféen på 1. sal"
+         ],
+         "reason_en": "The language café meets in the café on the first floor.",
+         "evidence": "i caféen på 1. sal"
+        },
+        {
+         "n": 6,
+         "q": "Hvad skal man gøre for at komme til foredraget om madkultur?",
+         "answer": "Tilmelde sig på hjemmesiden",
+         "accept": [
+          "tilmelde sig på hjemmesiden",
+          "tilmelde sig på bibliotekets hjemmeside"
+         ],
+         "reason_en": "Entry is free but registration on the website is required.",
+         "evidence": "tilmelding er nødvendig på bibliotekets hjemmeside"
+        },
+        {
+         "n": 7,
+         "q": "Hvad koster det at printe den 11. side i samme uge?",
+         "answer": "2 kr.",
+         "accept": [
+          "2 kr",
+          "2 kroner"
+         ],
+         "reason_en": "The first 10 pages a week are free, after that 2 kr. per page.",
+         "evidence": "Herefter koster det 2 kr. pr. side."
+        }
+       ]
+      },
+      {
+       "id": "1.2",
+       "type": "matching_ads",
+       "instructions_da": "Læs annoncerne. Find den annonce, der passer til hver person. Der er to annoncer, du ikke skal bruge.",
+       "ads": {
+        "A": "Til salg: Velholdt spisebord i eg med seks stole. Bordet kan forlænges til 12 personer. 2.500 kr.",
+        "B": "Systuen i kælderen holder åbent hver lørdag. Medbring dit tøj, og få hjælp til at lægge op, sy lynlåse i eller lappe huller.",
+        "C": "Lektiehjælp i matematik og fysik for elever i 7.–9. klasse. Jeg er lærerstuderende og har god erfaring. 150 kr. i timen.",
+        "D": "Bortgives: Kattekilling, 10 uger, renlig og vant til børn. Skal hentes inden udgangen af måneden.",
+        "E": "Kor søger nye stemmer! Vi synger alt fra salmer til pop hver onsdag aften i Kulturhuset. Ingen krav om nodekendskab – kun lyst til at synge.",
+        "F": "Lille værelse udlejes til ikkeryger i rolig villa. 18 m², adgang til køkken og vaskemaskine. Husleje 3.200 kr. pr. måned inkl. forbrug.",
+        "G": "Løbeklubben Morgenfriskerne starter nyt begynderhold. Vi løber 3 km tre gange om ugen kl. 6.30 og bygger langsomt op. Alle kan være med.",
+        "H": "Gratis hjælp til årsopgørelsen! Frivillige sidder klar i medborgerhuset de første tre mandage i april kl. 16–19. Husk MitID.",
+        "I": "Søges: Pålidelig studerende, der kan hente to drenge (5 og 8 år) i SFO tirsdag og torsdag og være hos dem til kl. 18. God løn efter aftale.",
+        "J": "Sælges: Pigecykel, 20 tommer, lilla, næsten ny. Støttehjul medfølger. 600 kr. Kan afhentes i Vanløse efter kl. 17."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "Amina vil gerne møde andre og synge, men hun kan ikke læse noder.",
+         "key": "E",
+         "reason_en": "The choir requires no ability to read music.",
+         "evidence": "Ingen krav om nodekendskab"
+        },
+        {
+         "n": 2,
+         "q": "Jonas mangler et billigt sted at bo, og han har ingen vaskemaskine.",
+         "key": "F",
+         "reason_en": "The room includes access to a washing machine.",
+         "evidence": "adgang til køkken og vaskemaskine"
+        },
+        {
+         "n": 3,
+         "q": "Lene og Peter arbejder sent to dage om ugen og mangler en, der kan passe deres sønner om eftermiddagen.",
+         "key": "I",
+         "reason_en": "The ad wants someone to collect two boys from after-school care.",
+         "evidence": "hente to drenge (5 og 8 år) i SFO"
+        },
+        {
+         "n": 4,
+         "q": "Hassan har aldrig dyrket motion, men vil gerne begynde at løbe sammen med andre.",
+         "key": "G",
+         "reason_en": "The running club is starting a beginners' group.",
+         "evidence": "starter nyt begynderhold"
+        },
+        {
+         "n": 5,
+         "q": "Maria får snart besøg af hele familien og mangler et stort bord.",
+         "key": "A",
+         "reason_en": "The table extends to seat 12.",
+         "evidence": "kan forlænges til 12 personer"
+        },
+        {
+         "n": 6,
+         "q": "Yusuf forstår ikke sin årsopgørelse fra Skattestyrelsen og har ikke råd til at betale for hjælp.",
+         "key": "H",
+         "reason_en": "Free help with the annual tax statement.",
+         "evidence": "Gratis hjælp til årsopgørelsen"
+        },
+        {
+         "n": 7,
+         "q": "Sara skal have lagt sine nye bukser op, men hun har ikke selv en symaskine.",
+         "key": "B",
+         "reason_en": "The sewing room helps with taking up hems.",
+         "evidence": "få hjælp til at lægge op"
+        },
+        {
+         "n": 8,
+         "q": "Freja går i 8. klasse og har svært ved ligningerne i matematik.",
+         "key": "C",
+         "reason_en": "Homework help in maths for grades 7–9.",
+         "evidence": "elever i 7.–9. klasse"
+        }
+       ],
+       "unused_options": [
+        "D",
+        "J"
+       ]
+      }
+     ]
+    },
+    "reading_2": {
+     "official_time_min": 60,
+     "tasks": [
+      {
+       "id": "2.1",
+       "type": "gap_bank",
+       "instructions_da": "Læs teksten. Vælg det rigtige ord til hvert hul. Der er fem ord, du ikke skal bruge.",
+       "title": "Danskerne og cyklen",
+       "text": "Cyklen er en [1] del af hverdagen for mange danskere. I de store byer cykler mange både til arbejde og til skole, [2] det ofte er hurtigere end at tage bilen. Der er cykelstier langs de fleste veje, og i København kan man [3] se cyklister i alle aldre, også om vinteren. Mange familier [4] en ladcykel, så de kan transportere børn og indkøb. Cykling er ikke kun praktisk; det er også godt for [5]. Undersøgelser viser, at folk, der cykler dagligt, ofte er mindre syge end folk, der kun [6] sig i bil. Der er dog også [7]: Om vinteren kan det være glat, og man skal huske lys på cyklen, når det er [8]. Politiet kan give en [9], hvis man cykler uden lys. Mange kommuner arbejder derfor på at gøre cykelstierne [10] og bedre oplyste.",
+       "bank": {
+        "A": "sundt",
+        "B": "transporterer",
+        "C": "fordi",
+        "D": "ulemper",
+        "E": "vigtig",
+        "F": "helbredet",
+        "G": "billet",
+        "H": "lyst",
+        "I": "bredere",
+        "J": "selvom",
+        "K": "mørkt",
+        "L": "bøde",
+        "M": "altid",
+        "N": "aldrig",
+        "O": "har"
+       },
+       "items": [
+        {
+         "n": 1,
+         "key": "E",
+         "answer": "vigtig",
+         "reason_en": "An adjective is needed before the noun 'del'.",
+         "evidence": "del af hverdagen for mange danskere"
+        },
+        {
+         "n": 2,
+         "key": "C",
+         "answer": "fordi",
+         "reason_en": "The clause gives the reason (it is faster).",
+         "evidence": "det ofte er hurtigere end at tage bilen"
+        },
+        {
+         "n": 3,
+         "key": "M",
+         "answer": "altid",
+         "reason_en": "Cyclists of all ages are seen 'also in winter' – i.e. always.",
+         "evidence": "se cyklister i alle aldre, også om vinteren"
+        },
+        {
+         "n": 4,
+         "key": "O",
+         "answer": "har",
+         "reason_en": "A verb is needed: families own a cargo bike.",
+         "evidence": "en ladcykel, så de kan transportere børn og indkøb"
+        },
+        {
+         "n": 5,
+         "key": "F",
+         "answer": "helbredet",
+         "reason_en": "'Godt for' takes a noun; health is the topic of the next sentence.",
+         "evidence": "det er også godt for"
+        },
+        {
+         "n": 6,
+         "key": "B",
+         "answer": "transporterer",
+         "reason_en": "Reflexive verb 'transportere sig' fits 'sig i bil'.",
+         "evidence": "sig i bil"
+        },
+        {
+         "n": 7,
+         "key": "D",
+         "answer": "ulemper",
+         "reason_en": "'Dog også' + the list of problems that follows = disadvantages.",
+         "evidence": "Om vinteren kan det være glat"
+        },
+        {
+         "n": 8,
+         "key": "K",
+         "answer": "mørkt",
+         "reason_en": "You need lights when it is dark.",
+         "evidence": "huske lys på cyklen"
+        },
+        {
+         "n": 9,
+         "key": "L",
+         "answer": "bøde",
+         "reason_en": "The police give a fine for riding without lights.",
+         "evidence": "hvis man cykler uden lys"
+        },
+        {
+         "n": 10,
+         "key": "I",
+         "answer": "bredere",
+         "reason_en": "A comparative matches 'bedre oplyste'.",
+         "evidence": "og bedre oplyste"
+        }
+       ],
+       "unused_options": [
+        "A",
+        "G",
+        "H",
+        "J",
+        "N"
+       ]
+      },
+      {
+       "id": "2.2",
+       "type": "missing_sentences",
+       "instructions_da": "Læs teksten. Sæt den rigtige sætning ind i hvert hul. Der er én sætning, du ikke skal bruge.",
+       "title": "Frivillig i Danmark",
+       "text": "Mange danskere laver frivilligt arbejde ved siden af job og familie. [1] Nogle træner et fodboldhold for børn, andre læser højt for ældre på plejehjem eller hjælper i en genbrugsbutik.\n\nHvorfor bruger man sin fritid på at arbejde gratis? [2] Mange fortæller, at de får nye venner, og at det giver mening at gøre noget for andre.\n\nFor nytilflyttede kan frivilligt arbejde være en god vej ind i samfundet. [3] Samtidig lærer man, hvordan en dansk forening fungerer, med bestyrelse, generalforsamling og kontingent.\n\nDet er nemt at komme i gang. [4] Her kan man søge på sin by og på det, man interesserer sig for.\n\nMen man skal også passe på sig selv. [5] Det er helt i orden at sige nej, hvis man ikke har tid.",
+       "sentences": {
+        "A": "Nogle frivillige påtager sig så mange opgaver, at de til sidst bliver trætte og stressede.",
+        "B": "Derfor får de fleste frivillige en fast løn hver måned.",
+        "C": "Svaret er ofte, at man selv får meget igen.",
+        "D": "Det kan være mange forskellige slags opgaver.",
+        "E": "Mange foreninger slår deres opgaver op på hjemmesider for frivillige.",
+        "F": "Man taler dansk med andre og får et netværk, som kan hjælpe, når man søger job."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "key": "D",
+         "reason_en": "The next sentence lists examples of tasks.",
+         "evidence": "Nogle træner et fodboldhold for børn"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "key": "C",
+         "reason_en": "It answers the question and is explained by the next sentence.",
+         "evidence": "Mange fortæller, at de får nye venner"
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "key": "F",
+         "reason_en": "'Samtidig' adds a second benefit after language and network.",
+         "evidence": "Samtidig lærer man"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "key": "E",
+         "reason_en": "'Her' refers back to the websites.",
+         "evidence": "Her kan man søge på sin by"
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "key": "A",
+         "reason_en": "The warning is followed by advice to say no.",
+         "evidence": "Det er helt i orden at sige nej"
+        }
+       ],
+       "unused_options": [
+        "B"
+       ]
+      },
+      {
+       "id": "2.3",
+       "type": "matching_texts",
+       "instructions_da": "Læs de syv korte tekster. Hvilken person passer til hver sætning? To personer skal ikke bruges.",
+       "title": "Hjemmearbejde – hvad synes du?",
+       "texts": {
+        "A": "Karim, studerende: Jeg har prøvet at læse hjemme, men der er for mange forstyrrelser. Jeg tager hellere på biblioteket, hvor der er stille.",
+        "B": "Sanne, sygeplejerske: Min mand arbejder hjemme, og det gør det meget lettere at få hverdagen til at hænge sammen. Han kan hente børnene i børnehaven, når jeg har aftenvagt.",
+        "C": "Ali, lagermedarbejder: For mig er hjemmearbejde slet ikke en mulighed. Varerne skal pakkes på lageret, så jeg møder ind hver dag kl. 6. Jeg er ærlig talt lidt misundelig på mine venner med kontorjob.",
+        "D": "Mette, bogholder: Jeg arbejder hjemme to dage om ugen. Det sparer mig for en times transport hver vej, og den tid bruger jeg på at gå en tur, før jeg tænder computeren.",
+        "E": "Tomasz, it-konsulent: Jeg savner kollegerne. Når jeg sidder alene derhjemme, går der nogle gange en hel dag, uden at jeg taler med et andet menneske.",
+        "F": "Lotte, grafiker: Jeg har indrettet et rigtigt kontor i kælderen med en god stol og en stor skærm. Det var dyrt, men min ryg har det meget bedre nu end ved køkkenbordet.",
+        "G": "Birgitte, afdelingsleder: Som leder er det en udfordring, at medarbejderne sjældent er på kontoret samtidig. Vi har derfor indført en fast mødedag hver onsdag, hvor alle skal være til stede."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "Denne person kan ikke arbejde hjemme på grund af sit job.",
+         "key": "C",
+         "reason_en": "Warehouse work must be done on site.",
+         "evidence": "hjemmearbejde slet ikke en mulighed"
+        },
+        {
+         "n": 2,
+         "q": "Denne person føler sig ensom, når han arbejder hjemme.",
+         "key": "E",
+         "reason_en": "He misses colleagues and can go a whole day without talking to anyone.",
+         "evidence": "Jeg savner kollegerne"
+        },
+        {
+         "n": 3,
+         "q": "Denne persons familie har fordel af, at en anden i familien arbejder hjemme.",
+         "key": "B",
+         "reason_en": "Her husband's home working makes family life easier.",
+         "evidence": "Min mand arbejder hjemme"
+        },
+        {
+         "n": 4,
+         "q": "Denne person har brugt penge på bedre udstyr til hjemmearbejdet.",
+         "key": "F",
+         "reason_en": "She bought a good chair and a big screen.",
+         "evidence": "Det var dyrt"
+        },
+        {
+         "n": 5,
+         "q": "Denne person har fundet en løsning, så kollegerne ses regelmæssigt.",
+         "key": "G",
+         "reason_en": "A fixed weekly meeting day.",
+         "evidence": "en fast mødedag hver onsdag"
+        }
+       ],
+       "unused_options": [
+        "A",
+        "D"
+       ]
+      }
+     ]
+    },
+    "writing": {
+     "official_time_min": 90,
+     "aids": "Ordbog og verballiste er tilladt (jf. testcenterinformation).",
+     "part_1": {
+      "type": "formal_letter",
+      "choose_one": true,
+      "min_words": null,
+      "tasks": {
+       "A": {
+        "prompt_da": "Du bor i en lejlighed i boligforeningen Engparken. Radiatorerne i din stue og dit soveværelse har ikke virket i to uger, selvom du har ringet til viceværten to gange. Skriv et brev til boligforeningens administration. Fortæl om problemet, hvad du allerede har gjort, hvordan det påvirker dig og din familie, og hvad du forventer, at boligforeningen gør.",
+        "content_points": [
+         "problemet",
+         "hvad du har gjort",
+         "konsekvenser for familien",
+         "krav/forventning"
+        ],
+        "model_just_pass": "Kære administration\n\nJeg bor i Engparken nr. 14, 2. th. Jeg skriver, fordi radiatorerne i min stue og mit soveværelse ikke virker. Det har de ikke gjort i to uger.\n\nJeg har ringet til viceværten to gange, men der er ikke sket noget. Det er meget koldt i lejligheden, især om natten. Mine børn sover dårligt, og min søn er blevet forkølet.\n\nJeg vil gerne have, at en VVS-mand kommer og reparerer radiatorerne denne uge. Jeg håber også, at vi kan få lidt penge tilbage i huslejen.\n\nMed venlig hilsen\nAhmad Karimi",
+        "model_strong": "Kære administration i Boligforeningen Engparken\n\nJeg skriver til jer, fordi varmen i min lejlighed, Engparken 14, 2. th., har været ude af drift i to uger. Både radiatorerne i stuen og i soveværelset er helt kolde, selvom termostaterne står på maksimum.\n\nJeg kontaktede viceværten første gang den 3. november og igen den 10. november. Begge gange fik jeg at vide, at sagen ville blive undersøgt, men ingen er kommet for at se på problemet.\n\nSituationen er efterhånden alvorlig. Temperaturen i stuen er nede på 15 grader, og vores to små børn har svært ved at sove. Vi har måttet købe en elradiator, hvilket betyder en ekstra udgift til strøm.\n\nJeg vil derfor bede jer om at sende en håndværker senest fredag i denne uge. Desuden vil jeg gerne høre, om vi kan få et nedslag i huslejen for den periode, hvor varmen ikke har virket.\n\nJeg ser frem til at høre fra jer hurtigst muligt.\n\nMed venlig hilsen\nAhmad Karimi",
+        "criteria_notes_en": {
+         "just_pass": "All four content points are covered, but briefly; short main clauses with 'fordi/men'; correct opening and closing. Limited vocabulary keeps it around the pass level.",
+         "strong": "Precise details (dates, temperature), clear paragraphing, formal but natural register, connectors (efterhånden, derfor, desuden), polite but firm request and a follow-up line."
+        }
+       },
+       "B": {
+        "prompt_da": "Din datter skal begynde i børnehaveklasse efter sommerferien. Du vil gerne søge om plads i skolens SFO, men du har nogle spørgsmål. Skriv et brev til skolens kontor. Præsentér dig selv og din datter, spørg om åbningstider og pris, fortæl om din datters behov, og bed om et møde.",
+        "content_points": [
+         "præsentation",
+         "åbningstider og pris",
+         "datterens behov",
+         "ønske om møde"
+        ],
+        "model_just_pass": "Kære skolekontor\n\nMit navn er Elena Popescu. Min datter Ana skal begynde i børnehaveklasse efter sommerferien, og jeg vil gerne søge om plads i SFO.\n\nJeg har nogle spørgsmål. Hvornår åbner og lukker SFO'en? Og hvad koster det om måneden?\n\nAna er allergisk over for nødder. Derfor er det vigtigt, at personalet ved det.\n\nKan vi få et møde, før hun begynder? Jeg kan komme om eftermiddagen.\n\nMed venlig hilsen\nElena Popescu",
+        "model_strong": "Kære skolekontor på Nørrebro Skole\n\nMit navn er Elena Popescu, og jeg er mor til Ana, der fylder seks år i juni og skal begynde i børnehaveklasse efter sommerferien. Jeg vil gerne søge om plads til hende i skolens SFO fra skolestart.\n\nInden jeg udfylder ansøgningen, har jeg et par spørgsmål. For det første vil jeg gerne vide, hvornår SFO'en åbner om morgenen, da jeg begynder på arbejde kl. 7.30. For det andet vil jeg høre, hvad en plads koster om måneden, og om der er mulighed for søskenderabat.\n\nDet er også vigtigt for mig at fortælle, at Ana har en alvorlig nøddeallergi. Hun har altid en adrenalinpen med, og personalet skal vide, hvordan den bruges.\n\nJeg vil derfor meget gerne have et kort møde med SFO-lederen, før Ana begynder. Jeg kan komme alle hverdage efter kl. 15.\n\nPå forhånd tak for hjælpen.\n\nMed venlig hilsen\nElena Popescu",
+        "criteria_notes_en": {
+         "just_pass": "Covers all points in simple sentences; questions are clear; register acceptable.",
+         "strong": "Ordered argument (For det første / For det andet), relevant detail (work hours, adrenaline pen), polite formal closing ('På forhånd tak')."
+        }
+       }
+      }
+     },
+     "part_2": {
+      "type": "informal_email",
+      "min_words": 100,
+      "prompt_da": "Din veninde Line har skrevet til dig: »Hej! Jeg har hørt, at du har fået nyt arbejde. Hvordan går det? Hvad laver du, og hvordan er dine kolleger? Skal vi ses snart?« Skriv en mail til Line. Svar på hendes spørgsmål, og foreslå et sted og et tidspunkt, hvor I kan mødes. Skriv mindst 100 ord.",
+      "content_points": [
+       "hvordan det går",
+       "arbejdsopgaver",
+       "kolleger",
+       "forslag om sted og tid"
+      ],
+      "model_just_pass": "Hej Line\n\nTak for din mail. Det går godt med mit nye arbejde. Jeg arbejder i et supermarked i Valby. Jeg fylder varer på hylderne, og nogle dage sidder jeg ved kassen. Jeg arbejder fra kl. 8 til kl. 16, så jeg har fri om aftenen.\n\nMine kolleger er søde. Min chef hedder Jens, og han hjælper mig meget. Vi spiser frokost sammen hver dag, og jeg taler meget dansk. Jeg har allerede lært mange nye ord på arbejdet.\n\nJa, vi skal ses snart! Kan du mødes på lørdag kl. 14? Vi kan drikke kaffe på caféen ved stationen. Skriv, om det passer dig.\n\nKærlige hilsner\nNadia",
+      "model_strong": "Hej Line\n\nHvor er det sødt af dig at skrive! Ja, jeg er startet i mit nye job for tre uger siden, og jeg må indrømme, at jeg er rigtig glad for det.\n\nJeg er ansat som lagerassistent i en virksomhed, der sælger køkkenudstyr på nettet. Om morgenen tjekker jeg ordrerne, og bagefter pakker jeg varerne, så de kan blive sendt samme dag. Det er travlt, men tiden går hurtigt, og jeg lærer noget nyt hver dag.\n\nMine kolleger har taget rigtig godt imod mig. Især Birgitte, som har været i firmaet i mange år, har vist mig, hvordan systemet fungerer. Til frokost snakker vi om alt muligt, så mit dansk er også blevet bedre.\n\nSelvfølgelig skal vi ses! Hvad siger du til søndag eftermiddag? Vi kunne gå en tur ved søerne og bagefter få en kop kaffe på den lille café på hjørnet. Sig til, hvis et andet tidspunkt passer dig bedre.\n\nKæmpe knus\nNadia",
+      "criteria_notes_en": {
+       "just_pass": "About 110 words, all four points answered; simple linking (og, så, men); informal greeting and sign-off correct.",
+       "strong": "About 190 words; varied sentence structure, inversion after adverbials, idiomatic phrases (tage godt imod, alt muligt), friendly register and a concrete, flexible suggestion."
+      }
+     }
+    },
+    "oral": {
+     "format": "Mundtlig kommunikation har 2 delprøver (BEK 1627/2024, Bilag 1); lytteforståelse indgår i den mundtlige del. Prøven tages i par (testcenterinformation). Delprøve 1: monolog om et selvvalgt personligt emne (ca. 1½ min) + spørgsmål fra eksaminator (ca. 3½ min); én A4-side med stikord er tilladt. Delprøve 2: samtale om billeder (ca. 6 min pr. deltager) og samtale mellem de to deltagere (ca. 4 min).",
+     "monologue": {
+      "topic_da": "Mit yndlingssted i min by",
+      "keyword_sheet_example": [
+       "parken bag biblioteket",
+       "søen – ænder – bænk",
+       "om morgenen før arbejde",
+       "ro / tænke",
+       "venner – picnic om sommeren",
+       "minder om hjemlandet?"
+      ],
+      "model_answer_da": "Jeg vil gerne fortælle om mit yndlingssted i Odense. Det er en lille park bag biblioteket, ikke langt fra hvor jeg bor. I midten af parken er der en sø med ænder, og ved søen står der en gammel bænk under et stort træ. Jeg går tit derhen om morgenen, før jeg tager på arbejde. Så sidder jeg på bænken i ti minutter og drikker min kaffe. Det er dejligt, fordi der er helt stille, og jeg kan tænke over dagen. Om sommeren mødes jeg med mine venner i parken. Vi tager mad med og holder picnic på græsset, og børnene leger ved søen. Parken minder mig lidt om en park i min hjemby, hvor jeg gik med min bedstemor, da jeg var lille. Måske er det derfor, jeg holder så meget af den.",
+      "examiner_questions": [
+       {
+        "q": "Hvordan fandt du parken første gang?",
+        "model_da": "Det var faktisk et tilfælde. Jeg skulle aflevere bøger på biblioteket og gik en forkert vej ud. Så så jeg søen og tænkte: Her vil jeg komme igen."
+       },
+       {
+        "q": "Er der noget, du ikke kan lide ved stedet?",
+        "model_da": "Ja, om vinteren bliver stierne meget mudrede, og så er der næsten ingen mennesker. Desuden mangler der lys om aftenen."
+       },
+       {
+        "q": "Hvad laver danskerne i parkerne, synes du?",
+        "model_da": "Mange løber eller går tur med hunden. Om sommeren griller man og spiller rundbold. Jeg synes, danskerne bruger naturen meget."
+       },
+       {
+        "q": "Hvis du kunne ændre én ting i din by, hvad skulle det være?",
+        "model_da": "Jeg ville ønske, der var flere bænke og legepladser i de nye boligområder, så familierne havde et sted at mødes."
+       }
+      ]
+     },
+     "picture_conversation": {
+      "pictures_da": [
+       "Billede 1: En familie med to børn bygger sandslot på en strand en solskinsdag.",
+       "Billede 2: En mand ligger i sofaen med en bog og en kop te, mens det regner udenfor.",
+       "Billede 3: En gruppe unge spiller fodbold i en park."
+      ],
+      "task_da": "Beskriv billederne. Hvad har de til fælles, og hvad er forskellen? Hvordan kan du selv bedst lide at holde fri – og hvorfor?",
+      "model_answer_da": "På alle tre billeder ser vi mennesker, der holder fri, men på meget forskellige måder. På det første billede er en familie på stranden. Solen skinner, og børnene bygger et sandslot sammen med deres far. Det andet billede er helt anderledes: En mand ligger alene i sofaen og læser, og man kan se, at det regner udenfor. På det tredje billede spiller nogle unge fodbold i en park; de ser glade og energiske ud. Det, billederne har til fælles, er, at folk slapper af fra hverdagen. Forskellen er, at nogle søger ro, mens andre vil være aktive og sammen med andre. Jeg kan selv bedst lide det første billede, fordi jeg elsker at være ved vandet med min familie. Men efter en lang arbejdsuge forstår jeg også godt manden i sofaen – nogle gange har man brug for at være alene.",
+      "examiner_questions": [
+       {
+        "q": "Hvad lavede du sidst, du havde en fridag?",
+        "model_da": "Sidste søndag tog vi toget til Svendborg og gik en tur ved havnen. Bagefter spiste vi is, selvom det var lidt koldt."
+       },
+       {
+        "q": "Er det vigtigt for børn at være udenfor?",
+        "model_da": "Ja, det synes jeg. Børn får frisk luft og bevæger sig. Mange børn sidder for meget foran skærmen i dag."
+       }
+      ]
+     },
+     "pair_conversation": {
+      "task_da": "I arbejder på samme arbejdsplads. En kollega går på pension om en måned. Planlæg sammen en afskedsfest. I skal blive enige om sted, mad, gave og hvem der holder tale.",
+      "model_dialogue_da": [
+       [
+        "A",
+        "Skal vi ikke holde festen i kantinen? Så skal ingen bruge penge på at leje et lokale."
+       ],
+       [
+        "B",
+        "Det er en god idé, men kantinen er lidt kedelig. Hvad med at pynte den med blomster og lys?"
+       ],
+       [
+        "A",
+        "Jo, det kan vi godt. Og maden? Jeg tænkte på smørrebrød – det kan de fleste lide."
+       ],
+       [
+        "B",
+        "Enig, men vi skal huske nogen, der ikke spiser svinekød. Vi kan bestille noget vegetarisk også."
+       ],
+       [
+        "A",
+        "Godt tænkt. Hvad skal vi give ham? Han elsker jo sin have."
+       ],
+       [
+        "B",
+        "Måske et gavekort til et havecenter? Så kan han selv vælge."
+       ],
+       [
+        "A",
+        "Perfekt. Hvem holder tale? Du har arbejdet sammen med ham længst."
+       ],
+       [
+        "B",
+        "Okay, jeg siger et par ord, hvis du laver en sang. Så er vi enige: kantinen, smørrebrød, gavekort og tale ved mig."
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "id": "PD2-M2",
+    "reading_1": {
+     "official_time_min": 30,
+     "tasks": [
+      {
+       "id": "1.1",
+       "type": "short_answer",
+       "instructions_da": "Læs teksten. Skriv kort svar på spørgsmålene (højst fem ord).",
+       "title": "Nyt affaldssystem i Grønnehave Kommune",
+       "text": "Fra den 1. april får alle husstande i Grønnehave Kommune et nyt affaldssystem. Formålet er at genbruge mere og brænde mindre af.\n\nDine nye beholdere\nDu får to beholdere med hver to rum. Beholder 1 er til madaffald og restaffald. Beholder 2 er til papir og plast. Glas, metal og pap skal du selv aflevere i de store containere ved indkøbscentret.\n\nTømning\nBeholder 1 tømmes hver 14. dag. Beholder 2 tømmes hver 4. uge. Sørg for, at beholderen står ved vejen senest kl. 6 på tømmedagen, og at låget kan lukkes.\n\nMadaffald\nMadaffald skal pakkes i de grønne poser, som du får gratis. Ekstra poser kan hentes på biblioteket og i borgerservice.\n\nStorskrald\nStore ting som møbler og madrasser kan du få hentet ved din bopæl fire gange om året. Bestil afhentning på kommunens hjemmeside senest en uge før.\n\nGenbrugspladsen\nGenbrugspladsen på Industrivej har åbent alle dage kl. 9–19. Husk, at farligt affald som maling og batterier kun må afleveres her.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Hvornår begynder det nye affaldssystem?",
+         "answer": "Den 1. april",
+         "accept": [
+          "Den 1. april"
+         ],
+         "reason_en": "The start date is given in the first line.",
+         "evidence": "Fra den 1. april"
+        },
+        {
+         "n": 2,
+         "q": "Hvad skal man komme i beholder 2?",
+         "answer": "Papir og plast",
+         "accept": [
+          "Papir og plast"
+         ],
+         "reason_en": "Container 2 is for paper and plastic.",
+         "evidence": "Beholder 2 er til papir og plast"
+        },
+        {
+         "n": 3,
+         "q": "Hvor skal man aflevere glas?",
+         "answer": "Ved indkøbscentret",
+         "accept": [
+          "i containerne ved indkøbscentret",
+          "ved indkøbscentret"
+         ],
+         "reason_en": "Glass goes in the large containers at the shopping centre.",
+         "evidence": "i de store containere ved indkøbscentret"
+        },
+        {
+         "n": 4,
+         "q": "Hvor ofte bliver beholder 1 tømt?",
+         "answer": "Hver 14. dag",
+         "accept": [
+          "Hver 14. dag"
+         ],
+         "reason_en": "Container 1 is emptied every 14 days.",
+         "evidence": "Beholder 1 tømmes hver 14. dag"
+        },
+        {
+         "n": 5,
+         "q": "Hvor kan man få flere grønne poser?",
+         "answer": "På biblioteket og i borgerservice",
+         "accept": [
+          "biblioteket",
+          "borgerservice"
+         ],
+         "reason_en": "Extra bags are available at the library and citizen service.",
+         "evidence": "Ekstra poser kan hentes på biblioteket og i borgerservice"
+        },
+        {
+         "n": 6,
+         "q": "Hvornår skal man senest bestille afhentning af storskrald?",
+         "answer": "En uge før",
+         "accept": [
+          "En uge før"
+         ],
+         "reason_en": "Order at least a week before.",
+         "evidence": "senest en uge før"
+        },
+        {
+         "n": 7,
+         "q": "Hvor må man aflevere gamle batterier?",
+         "answer": "På genbrugspladsen",
+         "accept": [
+          "genbrugspladsen",
+          "genbrugspladsen på Industrivej"
+         ],
+         "reason_en": "Hazardous waste such as batteries only at the recycling centre.",
+         "evidence": "farligt affald som maling og batterier kun må afleveres her"
+        }
+       ]
+      },
+      {
+       "id": "1.2",
+       "type": "matching_ads",
+       "instructions_da": "Læs annoncerne. Find den annonce, der passer til hver person. Der er to annoncer, du ikke skal bruge.",
+       "ads": {
+        "A": "Kører dagligt fra Roskilde til Høje Taastrup kl. 7.15 og hjem kl. 16. Har to ledige pladser i bilen. Vi deler benzinudgifterne.",
+        "B": "Travl familie søger hundelufter til vores glade labrador hverdage kl. 12–13. Gerne en, der bor i nærheden af Søndermarken.",
+        "C": "Skakklubben Springeren søger nye medlemmer i alle aldre. Vi spiller torsdag aften og har et særligt hold for begyndere.",
+        "D": "Køreskolen Grøn Bølge: Teoriundervisning også på engelsk og arabisk. Ring og hør om næste hold.",
+        "E": "Bærbar computer sælges. 3 år gammel, nyt batteri. Perfekt til studerende. 1.800 kr.",
+        "F": "Kolonihave i Brønshøj sælges. Lille hus med køkken og have med frugttræer. Kun for medlemmer af haveforeningen.",
+        "G": "Byttemarked for børnetøj! Kom med det tøj, dine børn er vokset fra, og tag andet med hjem. Søndag kl. 10–13 i medborgerhuset.",
+        "H": "Yoga for gravide – blide øvelser og vejrtrækning. Tirsdage kl. 17 i Sundhedshuset. Max 10 deltagere. Første gang er gratis.",
+        "I": "Brugt klaver gives væk mod afhentning. Det skal stemmes, men lyden er god. Vi bor på 3. sal uden elevator.",
+        "J": "Repair Café: Har du en ødelagt brødrister eller en cykel med punktering? Frivillige hjælper dig med at reparere den – gratis. Første lørdag i måneden."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "Fatima venter sit første barn og vil gerne holde sig i form på en rolig måde.",
+         "key": "H",
+         "reason_en": "Gentle yoga for pregnant women.",
+         "evidence": "Yoga for gravide"
+        },
+        {
+         "n": 2,
+         "q": "Ole og Kirsten har tre børn, og børnetøjet bliver hurtigt for lille.",
+         "key": "G",
+         "reason_en": "A swap market for children's clothes.",
+         "evidence": "det tøj, dine børn er vokset fra"
+        },
+        {
+         "n": 3,
+         "q": "Ahmed vil tage kørekort, men hans dansk er endnu ikke godt nok til teorien.",
+         "key": "D",
+         "reason_en": "Theory lessons also in English and Arabic.",
+         "evidence": "Teoriundervisning også på engelsk og arabisk"
+        },
+        {
+         "n": 4,
+         "q": "Birthe bor i Roskilde og skal starte på et nyt job i Høje Taastrup. Hun har ingen bil.",
+         "key": "A",
+         "reason_en": "A daily car share on exactly that route.",
+         "evidence": "Kører dagligt fra Roskilde til Høje Taastrup"
+        },
+        {
+         "n": 5,
+         "q": "Viktor er pensionist, bor ved Søndermarken og vil gerne gå tur hver dag.",
+         "key": "B",
+         "reason_en": "A family needs a dog walker near Søndermarken.",
+         "evidence": "i nærheden af Søndermarken"
+        },
+        {
+         "n": 6,
+         "q": "Jakob har aldrig spillet skak, men hans søn vil gerne lære det.",
+         "key": "C",
+         "reason_en": "The club has a beginners' group for all ages.",
+         "evidence": "et særligt hold for begyndere"
+        },
+        {
+         "n": 7,
+         "q": "Mona har en lampe, der ikke virker, og hun vil ikke købe en ny.",
+         "key": "J",
+         "reason_en": "Volunteers help repair broken items for free.",
+         "evidence": "Frivillige hjælper dig med at reparere den"
+        },
+        {
+         "n": 8,
+         "q": "Daniel skal begynde at studere og mangler en billig computer.",
+         "key": "E",
+         "reason_en": "A used laptop, 'perfect for students'.",
+         "evidence": "Perfekt til studerende"
+        }
+       ],
+       "unused_options": [
+        "F",
+        "I"
+       ]
+      }
+     ]
+    },
+    "reading_2": {
+     "official_time_min": 60,
+     "tasks": [
+      {
+       "id": "2.1",
+       "type": "gap_bank",
+       "instructions_da": "Læs teksten. Vælg det rigtige ord til hvert hul. Der er fem ord, du ikke skal bruge.",
+       "title": "Madpakken – en dansk tradition",
+       "text": "I mange andre lande spiser børn [1] mad i skolen, men i Danmark har de fleste elever en madpakke med hjemmefra. Madpakken består ofte af rugbrød med pålæg, [2] leverpostej, ost eller æg. Mange forældre smører madpakken om morgenen, mens andre [3] den aftenen før. Det kan være svært at finde på noget nyt hver dag, og mange børn [4] over, at maden er den samme. Derfor er nogle kommuner begyndt at tilbyde skolemad. Eleverne kan [5] et varmt måltid, som forældrene betaler for. Tilhængerne siger, at varm mad giver mere [6] i timerne. Modstanderne mener, at det er for [7], og at madpakken lærer børnene at tage ansvar. [8] er der enighed om én ting: Børn skal have sund mad, hvis de skal [9] noget i skolen. Debatten om skolemad vil [10] fortsætte i mange år endnu.",
+       "bank": {
+        "A": "sikkert",
+        "B": "varm",
+        "C": "Derfor",
+        "D": "billigt",
+        "E": "klager",
+        "F": "spise",
+        "G": "energi",
+        "H": "kold",
+        "I": "fx",
+        "J": "glæder",
+        "K": "Dog",
+        "L": "lære",
+        "M": "dyrt",
+        "N": "laver",
+        "O": "bestille"
+       },
+       "items": [
+        {
+         "n": 1,
+         "key": "B",
+         "answer": "varm",
+         "reason_en": "Contrast with the Danish packed lunch: other countries serve warm food.",
+         "evidence": "mad i skolen, men i Danmark"
+        },
+        {
+         "n": 2,
+         "key": "I",
+         "answer": "fx",
+         "reason_en": "Examples of toppings follow.",
+         "evidence": "leverpostej, ost eller æg"
+        },
+        {
+         "n": 3,
+         "key": "N",
+         "answer": "laver",
+         "reason_en": "Parallel to 'smører' – others make it the evening before.",
+         "evidence": "den aftenen før"
+        },
+        {
+         "n": 4,
+         "key": "E",
+         "answer": "klager",
+         "reason_en": "'Klage over' + the complaint that food is always the same.",
+         "evidence": "over, at maden er den samme"
+        },
+        {
+         "n": 5,
+         "key": "O",
+         "answer": "bestille",
+         "reason_en": "Pupils can order a meal the parents pay for.",
+         "evidence": "et varmt måltid, som forældrene betaler for"
+        },
+        {
+         "n": 6,
+         "key": "G",
+         "answer": "energi",
+         "reason_en": "Warm food gives more energy in class.",
+         "evidence": "i timerne"
+        },
+        {
+         "n": 7,
+         "key": "M",
+         "answer": "dyrt",
+         "reason_en": "Opponents' cost argument; 'for' + adjective (neuter after 'det').",
+         "evidence": "Modstanderne mener, at det er for"
+        },
+        {
+         "n": 8,
+         "key": "K",
+         "answer": "Dog",
+         "reason_en": "Contrast after two opposing views; verb inversion follows ('er der').",
+         "evidence": "er der enighed om én ting"
+        },
+        {
+         "n": 9,
+         "key": "L",
+         "answer": "lære",
+         "reason_en": "Children must learn something at school.",
+         "evidence": "noget i skolen"
+        },
+        {
+         "n": 10,
+         "key": "A",
+         "answer": "sikkert",
+         "reason_en": "Adverb of probability before main verb.",
+         "evidence": "fortsætte i mange år endnu"
+        }
+       ],
+       "unused_options": [
+        "C",
+        "D",
+        "F",
+        "H",
+        "J"
+       ]
+      },
+      {
+       "id": "2.2",
+       "type": "missing_sentences",
+       "instructions_da": "Læs teksten. Sæt den rigtige sætning ind i hvert hul. Der er én sætning, du ikke skal bruge.",
+       "title": "Sådan får du en læge",
+       "text": "Når du får bopæl i Danmark og bliver registreret i CPR, skal du vælge en praktiserende læge. [1] Lægen er normalt det første sted, du henvender dig, når du bliver syg.\n\nDu vælger læge, når du melder din adresse. [2] Hvis lægen tæt på dig ikke har plads, kan du vælge en læge længere væk.\n\nNår du skal til lægen, ringer du og bestiller tid. [3] Mange læger har også en e-konsultation, hvor du kan skrive et kort spørgsmål.\n\nHar du brug for en specialist, fx en hudlæge, skal du normalt have en henvisning. [4] Det gælder dog ikke for øjenlæge og ørelæge.\n\nOm aftenen og i weekenden har din egen læge lukket. [5] Ved livstruende sygdom eller ulykker skal du altid ringe 112.",
+       "sentences": {
+        "A": "Derfor skal du altid betale kontant, når du kommer til lægen.",
+        "B": "Lægen hjælper dig med det meste og sender dig videre, hvis det er nødvendigt.",
+        "C": "Henvisningen får du hos din egen læge.",
+        "D": "På listen kan du se, hvilke læger der tager imod nye patienter.",
+        "E": "Så kan du kontakte lægevagten i din region.",
+        "F": "Hos de fleste læger er telefonen åben om morgenen, så ring tidligt."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "key": "B",
+         "reason_en": "Introduces the GP's role before 'first place you go'.",
+         "evidence": "Lægen er normalt det første sted"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "key": "D",
+         "reason_en": "Explains the list of doctors with room before the next sentence about no space.",
+         "evidence": "Hvis lægen tæt på dig ikke har plads"
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "key": "F",
+         "reason_en": "Practical advice about phoning to book.",
+         "evidence": "ringer du og bestiller tid"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "key": "C",
+         "reason_en": "Says where the referral comes from; next sentence gives exceptions.",
+         "evidence": "Det gælder dog ikke for øjenlæge og ørelæge"
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "key": "E",
+         "reason_en": "Out-of-hours alternative to your own doctor.",
+         "evidence": "Om aftenen og i weekenden har din egen læge lukket"
+        }
+       ],
+       "unused_options": [
+        "A"
+       ]
+      },
+      {
+       "id": "2.3",
+       "type": "matching_texts",
+       "instructions_da": "Læs de syv korte tekster. Hvilken person passer til hver sætning? To personer skal ikke bruges.",
+       "title": "Hvordan kommer du på arbejde?",
+       "texts": {
+        "A": "Omar, 23: Jeg har lige fået kørekort, men benzin er for dyrt for mig. Indtil videre låner jeg min brors scooter.",
+        "B": "Kasper, 27: Jeg bor kun 500 meter fra mit arbejde, så jeg går. Det er det bedste ved min lejlighed, selvom den er lille.",
+        "C": "Henrik, 52: Jeg har kørt i bil i 30 år, men sidste år købte jeg en elcykel. Nu cykler jeg de 15 kilometer på 40 minutter, og jeg har tabt fem kilo.",
+        "D": "Rita, 45: Jeg bor på landet, og bussen kører kun hver anden time. Uden bil ville jeg ikke kunne passe mit job på sygehuset.",
+        "E": "Ingrid, 61: Jeg kører sammen med to kolleger. Vi skiftes til at køre, og turen er blevet meget hyggeligere.",
+        "F": "Simon, 39: Vi har solgt familiens anden bil. Nu deler min kone og jeg én bil, og jeg tager bussen to dage om ugen. Vi sparer mange penge.",
+        "G": "Amal, 34: Jeg tager toget hver dag. Det er dyrt, men jeg kan læse eller arbejde undervejs. Desværre er toget tit forsinket om vinteren."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "Denne person har fået en bedre form efter at have skiftet transportmiddel.",
+         "key": "C",
+         "reason_en": "He lost five kilos after switching to an e-bike.",
+         "evidence": "jeg har tabt fem kilo"
+        },
+        {
+         "n": 2,
+         "q": "Denne person bruger rejsetiden til andre ting.",
+         "key": "G",
+         "reason_en": "She reads or works on the train.",
+         "evidence": "jeg kan læse eller arbejde undervejs"
+        },
+        {
+         "n": 3,
+         "q": "Denne person er afhængig af bil, fordi der er dårlig offentlig transport.",
+         "key": "D",
+         "reason_en": "The bus only runs every two hours.",
+         "evidence": "bussen kører kun hver anden time"
+        },
+        {
+         "n": 4,
+         "q": "Denne person har valgt sin bolig på grund af afstanden til arbejdet.",
+         "key": "B",
+         "reason_en": "The short walk is the best thing about the flat.",
+         "evidence": "Det er det bedste ved min lejlighed"
+        },
+        {
+         "n": 5,
+         "q": "Denne person deler kørslen med andre fra arbejdet.",
+         "key": "E",
+         "reason_en": "She car-pools with two colleagues.",
+         "evidence": "Jeg kører sammen med to kolleger"
+        }
+       ],
+       "unused_options": [
+        "A",
+        "F"
+       ]
+      }
+     ]
+    },
+    "writing": {
+     "official_time_min": 90,
+     "aids": "Ordbog og verballiste er tilladt (jf. testcenterinformation).",
+     "part_1": {
+      "type": "formal_letter",
+      "choose_one": true,
+      "min_words": null,
+      "tasks": {
+       "A": {
+        "prompt_da": "Du har købt en støvsuger i webshoppen HjemmeHjælp.dk. Den virkede kun i tre dage. Du har skrevet til kundeservice, men ikke fået svar. Skriv en klage til firmaet. Fortæl, hvad du har købt og hvornår, hvad problemet er, hvad du allerede har gjort, og hvad du vil have firmaet til at gøre.",
+        "content_points": [
+         "køb og dato",
+         "problemet",
+         "hvad du har gjort",
+         "krav"
+        ],
+        "model_just_pass": "Kære HjemmeHjælp.dk\n\nDen 2. september købte jeg en støvsuger hos jer. Ordrenummeret er 45781. Den kostede 1.299 kr.\n\nStøvsugeren virkede kun i tre dage. Nu kan den ikke starte, selvom den er opladet.\n\nJeg skrev til jeres kundeservice den 9. september, men jeg har ikke fået svar.\n\nJeg vil gerne have en ny støvsuger eller mine penge tilbage. Jeg håber, I svarer hurtigt.\n\nMed venlig hilsen\nTariq Hussain",
+        "model_strong": "Kære kundeservice hos HjemmeHjælp.dk\n\nJeg skriver for at klage over en ledningsfri støvsuger, model CleanMax 300, som jeg købte i jeres webshop den 2. september (ordrenummer 45781) til 1.299 kr.\n\nAllerede efter tre dages brug holdt støvsugeren op med at virke. Den lader ikke længere op, og den kan ikke tændes, selvom jeg har fulgt brugsanvisningen nøje.\n\nDen 9. september skrev jeg til jer via kontaktformularen og vedhæftede en kopi af kvitteringen. Jeg har dog endnu ikke modtaget noget svar, hvilket jeg finder meget utilfredsstillende.\n\nDa varen tydeligvis var defekt fra starten, forventer jeg, at I enten sender mig en ny støvsuger eller refunderer hele beløbet. Jeg beder jer også om at sende en returlabel, så jeg ikke selv skal betale for forsendelsen.\n\nJeg ser frem til jeres svar inden for en uge.\n\nMed venlig hilsen\nTariq Hussain",
+        "criteria_notes_en": {
+         "just_pass": "All points present; facts are clear; short sentences, little variation; correct formal frame.",
+         "strong": "Precise product data, formal phrases (holdt op med at virke, utilfredsstillende, refunderer), logical paragraphs, deadline and practical request."
+        }
+       },
+       "B": {
+        "prompt_da": "Den lokale forening Grøn Gård søger frivillige til at passe byhaven om sommeren. Skriv en ansøgning til foreningens bestyrelse. Fortæl om dig selv, hvorfor du gerne vil være frivillig, hvad du kan bidrage med, og hvornår du har tid.",
+        "content_points": [
+         "om dig selv",
+         "motivation",
+         "hvad du kan",
+         "tid"
+        ],
+        "model_just_pass": "Kære bestyrelse i Grøn Gård\n\nJeg hedder Mai Nguyen og er 38 år. Jeg bor i nærheden af byhaven og har boet i Danmark i fire år.\n\nJeg vil gerne være frivillig, fordi jeg elsker planter. Jeg vil også gerne lære nye mennesker at kende og tale mere dansk.\n\nI mit hjemland havde vi en stor have, så jeg kan så frø, vande og luge.\n\nJeg har tid mandag og onsdag eftermiddag og nogle weekender.\n\nMed venlig hilsen\nMai Nguyen",
+        "model_strong": "Kære bestyrelse i Grøn Gård\n\nJeg har med stor interesse læst, at I søger frivillige til byhaven i sommer, og jeg vil gerne søge.\n\nMit navn er Mai Nguyen, jeg er 38 år og bor sammen med min mand og vores to børn i en lejlighed kun fem minutters gang fra haven. Til daglig arbejder jeg deltid i et bageri.\n\nJeg er vokset op på en grøntsagsgård i Vietnam, og haven har altid været en vigtig del af mit liv. Da vi flyttede til Danmark, savnede jeg at have jord under neglene. Som frivillig kan jeg både bruge min erfaring og lære af andre – og samtidig få øvet mit dansk.\n\nJeg har erfaring med at så, plante om, vande og luge, og jeg ved meget om krydderurter. Jeg vil også gerne vise børn i området, hvordan man dyrker grøntsager.\n\nJeg har tid mandag og onsdag efter kl. 14 samt hver anden weekend.\n\nJeg håber at høre fra jer.\n\nMed venlig hilsen\nMai Nguyen",
+        "criteria_notes_en": {
+         "just_pass": "Clear, simple answers to each point; adequate register.",
+         "strong": "Personal story linked to motivation, idiom (jord under neglene), specific offer to the community, precise availability."
+        }
+       }
+      }
+     },
+     "part_2": {
+      "type": "informal_email",
+      "min_words": 100,
+      "prompt_da": "Din ven Mikkel bor i Aarhus. Inviter ham til at besøge dig en weekend. Fortæl, hvad I kan lave sammen, hvor han kan sove, og hvordan han kommer hen til dig. Skriv mindst 100 ord.",
+      "content_points": [
+       "invitation og tidspunkt",
+       "aktiviteter",
+       "overnatning",
+       "transport"
+      ],
+      "model_just_pass": "Hej Mikkel\n\nHvordan går det i Aarhus? Jeg vil gerne invitere dig til at besøge mig i weekenden den 14. og 15. juni.\n\nOm lørdagen kan vi cykle til stranden og bade, hvis vejret er godt. Om aftenen laver jeg mad til os, og så kan vi se fodbold.\n\nDu kan sove på min sofa i stuen. Den er stor og god, og jeg har en ekstra dyne til dig.\n\nDu kan tage toget til Køge. Fra stationen kan du tage bus 101, og så går du to minutter til mit hus. Jeg kan også hente dig.\n\nSkriv, om du kan komme! Jeg glæder mig meget til at se dig.\n\nHilsen\nRavi",
+      "model_strong": "Hej Mikkel\n\nDet er alt for længe siden, vi har set hinanden! Har du lyst til at komme og besøge mig i Køge weekenden den 14.–15. juni?\n\nJeg har lagt en lille plan: Lørdag formiddag kan vi cykle ud til Køge Strand – hvis vejret er med os, kan vi tage en dukkert. Om eftermiddagen viser jeg dig den gamle bydel, som er virkelig hyggelig, og om aftenen laver jeg min berømte linsegryde. Søndag kan vi sove længe og spise brunch.\n\nDu kan sove i min lille arbejdsstue, hvor der står en sovesofa. Jeg sørger for dyne og håndklæder, så du skal kun tage tandbørste med.\n\nDen nemmeste vej er toget fra Aarhus til København og derfra videre til Køge. Når du står af på stationen, kan du ringe til mig, så henter jeg dig i bil.\n\nGlæder mig til at høre fra dig!\n\nKnus\nRavi",
+      "criteria_notes_en": {
+       "just_pass": "About 110 words; every point answered plainly; informal tone.",
+       "strong": "About 185 words; vivid plan, idioms (vejret er med os, tage en dukkert), time sequencing, friendly close."
+      }
+     }
+    },
+    "oral": {
+     "format": "Mundtlig kommunikation har 2 delprøver (BEK 1627/2024, Bilag 1); lytteforståelse indgår i den mundtlige del. Prøven tages i par (testcenterinformation). Delprøve 1: monolog om et selvvalgt personligt emne (ca. 1½ min) + spørgsmål fra eksaminator (ca. 3½ min); én A4-side med stikord er tilladt. Delprøve 2: samtale om billeder (ca. 6 min pr. deltager) og samtale mellem de to deltagere (ca. 4 min).",
+     "monologue": {
+      "topic_da": "En person, der har betydet meget for mig",
+      "keyword_sheet_example": [
+       "min moster Leila",
+       "lærer – tålmodig",
+       "hjalp med lektier",
+       "rejse til Danmark – råd",
+       "lærte mig at lave mad",
+       "taler i telefon hver søndag"
+      ],
+      "model_answer_da": "Jeg vil fortælle om min moster Leila, som har betydet meget for mig. Hun er lærer og en meget tålmodig person. Da jeg var barn, boede vi i samme by, og hver eftermiddag hjalp hun mig med mine lektier, især matematik, som jeg havde svært ved. Da jeg besluttede at flytte til Danmark, var hun den første, jeg talte med. Hun sagde, at jeg skulle lære sproget hurtigt og ikke være bange for at lave fejl. Det råd har jeg brugt mange gange. Min moster lærte mig også at lave mad. Når jeg i dag laver hendes ris med safran, tænker jeg altid på hende. Nu bor vi langt fra hinanden, men vi taler i telefon hver søndag. Jeg håber, hun kan komme og besøge mig næste sommer.",
+      "examiner_questions": [
+       {
+        "q": "Hvad var det sværeste ved at flytte langt fra din familie?",
+        "model_da": "Det sværeste var at være alene til højtiderne. Det første år græd jeg lidt, da vi fejrede vores store fest uden familien."
+       },
+       {
+        "q": "Hvordan holder I kontakten?",
+        "model_da": "Vi ringer med video, og vi har en familiegruppe på telefonen, hvor vi sender billeder af børnene."
+       },
+       {
+        "q": "Hvad tror du, din moster vil synes om Danmark?",
+        "model_da": "Jeg tror, hun vil kunne lide, at alt er så velorganiseret. Men hun vil nok synes, at aftensmaden er alt for tidlig!"
+       }
+      ]
+     },
+     "picture_conversation": {
+      "pictures_da": [
+       "Billede 1: En kvinde handler i et stort supermarked med en fyldt indkøbsvogn.",
+       "Billede 2: En ældre mand køber grøntsager på et torv.",
+       "Billede 3: En ung person sidder i sofaen og bestiller varer på mobilen."
+      ],
+      "task_da": "Beskriv billederne. Sammenlign de forskellige måder at handle på. Hvordan handler du selv, og hvad er fordele og ulemper?",
+      "model_answer_da": "Billederne handler om indkøb. På det første billede er en kvinde i et stort supermarked, og hendes indkøbsvogn er helt fyldt – måske handler hun ind for hele ugen. På det andet billede køber en ældre mand grøntsager på et torv; det ser hyggeligt ud, og han taler med sælgeren. Det sidste billede viser en ung person, der sidder i sofaen og bestiller varer på mobilen. Fordelen ved supermarkedet er, at man kan få alt på én gang, og det er ofte billigt. Torvet er dyrere, men grøntsagerne er friske, og man møder mennesker. Netbutikker sparer tid, men man kan ikke se varerne, før man køber dem. Selv handler jeg mest i supermarkedet, fordi jeg har tre børn og ikke meget tid. Men om lørdagen går jeg gerne på torvet.",
+      "examiner_questions": [
+       {
+        "q": "Tror du, at vi handler mere på nettet om ti år?",
+        "model_da": "Ja, helt sikkert. Allerede nu køber mange mad på nettet. Men jeg tror, at folk stadig vil handle i små butikker for at få en snak."
+       },
+       {
+        "q": "Hvordan prøver du at spare penge, når du handler?",
+        "model_da": "Jeg skriver en indkøbsliste og kigger efter tilbud i appen. Og jeg handler aldrig, når jeg er sulten!"
+       }
+      ]
+     },
+     "pair_conversation": {
+      "task_da": "I vil gerne tage et aftenkursus sammen. Der er tre muligheder: madlavning, fotografering og svømning. Diskutér fordele og ulemper, og bliv enige om ét kursus og en ugedag.",
+      "model_dialogue_da": [
+       [
+        "A",
+        "Jeg synes, madlavning lyder sjovt. Så lærer vi nye retter og kan spise sammen bagefter."
+       ],
+       [
+        "B",
+        "Ja, men det er det dyreste kursus. Svømning er billigere, og vi får motion."
+       ],
+       [
+        "A",
+        "Det er rigtigt, men jeg kan ikke svømme særlig godt. Jeg er lidt nervøs for det."
+       ],
+       [
+        "B",
+        "Men så er det jo en god chance for at lære det! Hvad med fotografering?"
+       ],
+       [
+        "A",
+        "Det kræver et godt kamera, og det har jeg ikke. Kan vi ikke prøve svømning, hvis der er et begynderhold?"
+       ],
+       [
+        "B",
+        "Jo, der står i programmet, at der er et hold for begyndere om torsdagen."
+       ],
+       [
+        "A",
+        "Torsdag passer mig fint, for jeg har fri kl. 16."
+       ],
+       [
+        "B",
+        "Så er vi enige: svømning for begyndere om torsdagen. Jeg melder os til i aften."
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "id": "PD2-M3",
+    "reading_1": {
+     "official_time_min": 30,
+     "tasks": [
+      {
+       "id": "1.1",
+       "type": "short_answer",
+       "instructions_da": "Læs teksten. Skriv kort svar på spørgsmålene (højst fem ord).",
+       "title": "Bølgen Svømmehal – information til gæster",
+       "text": "Åbningstider\nMandag–fredag kl. 6–21, lørdag og søndag kl. 8–17. I skolernes ferier åbner vi kl. 8 på hverdage.\n\nPriser\nVoksne: 50 kr. Børn under 16 år: 25 kr. Børn under 3 år svømmer gratis. Et klippekort med 10 klip koster 400 kr. for voksne.\n\nRegler\nAlle skal tage brusebad uden badetøj, før de går i bassinet. Børn under 10 år skal være sammen med en voksen, der selv er i badetøj. Det er ikke tilladt at tage billeder i omklædningsrummene.\n\nHold\nVi tilbyder svømmeundervisning for børn og voksne. Holdet »Tryg i vandet« er for voksne, der aldrig har lært at svømme. Holdet mødes søndag kl. 9 og har plads til 8 deltagere. Tilmelding i receptionen.\n\nKvindesvømning\nHver onsdag kl. 19–21 er hallen kun for kvinder. Personalet er kvinder, og vinduerne er dækket til.\n\nGlemte ting\nTing, der er glemt i hallen, opbevares i receptionen i 30 dage.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Hvornår åbner svømmehallen om lørdagen?",
+         "answer": "Kl. 8",
+         "accept": [
+          "kl. 8",
+          "klokken 8"
+         ],
+         "reason_en": "Weekend opening time is 8.",
+         "evidence": "lørdag og søndag kl. 8–17"
+        },
+        {
+         "n": 2,
+         "q": "Hvad koster det for et barn på 2 år at svømme?",
+         "answer": "Ingenting",
+         "accept": [
+          "ingenting",
+          "gratis",
+          "det er gratis"
+         ],
+         "reason_en": "Children under 3 swim free.",
+         "evidence": "Børn under 3 år svømmer gratis"
+        },
+        {
+         "n": 3,
+         "q": "Hvad skal alle gøre, før de går i bassinet?",
+         "answer": "Tage brusebad uden badetøj",
+         "accept": [
+          "tage bad uden badetøj",
+          "tage brusebad"
+         ],
+         "reason_en": "Everyone must shower without swimwear first.",
+         "evidence": "Alle skal tage brusebad uden badetøj"
+        },
+        {
+         "n": 4,
+         "q": "Hvad må man ikke i omklædningsrummene?",
+         "answer": "Tage billeder",
+         "accept": [
+          "Tage billeder"
+         ],
+         "reason_en": "Photography is not allowed in the changing rooms.",
+         "evidence": "ikke tilladt at tage billeder i omklædningsrummene"
+        },
+        {
+         "n": 5,
+         "q": "Hvem er holdet »Tryg i vandet« for?",
+         "answer": "Voksne, der ikke kan svømme",
+         "accept": [
+          "voksne, der aldrig har lært at svømme",
+          "voksne som ikke kan svømme"
+         ],
+         "reason_en": "The course is for adults who never learned to swim.",
+         "evidence": "for voksne, der aldrig har lært at svømme"
+        },
+        {
+         "n": 6,
+         "q": "Hvor tilmelder man sig svømmeholdene?",
+         "answer": "I receptionen",
+         "accept": [
+          "I receptionen"
+         ],
+         "reason_en": "Registration at the reception.",
+         "evidence": "Tilmelding i receptionen"
+        },
+        {
+         "n": 7,
+         "q": "Hvor længe gemmer svømmehallen glemte ting?",
+         "answer": "30 dage",
+         "accept": [
+          "30 dage"
+         ],
+         "reason_en": "Lost property is kept for 30 days.",
+         "evidence": "opbevares i receptionen i 30 dage"
+        }
+       ]
+      },
+      {
+       "id": "1.2",
+       "type": "matching_ads",
+       "instructions_da": "Læs jobannoncerne. Find den annonce, der passer til hver person. Der er to annoncer, du ikke skal bruge.",
+       "ads": {
+        "A": "Bageri søger morgenfrisk medhjælper fra kl. 5–9 på hverdage. Ingen erfaring nødvendig – vi lærer dig op.",
+        "B": "Restaurant søger erfaren kok til frokostkøkkenet. Du har stor viden om det nordiske køkken.",
+        "C": "Plejehjemmet Lindely søger social- og sundhedsassistent til aftenvagter. Krav: dansk autorisation.",
+        "D": "Flyttefirma søger chauffør med kørekort til lastbil (kategori C). Fast arbejde, god løn.",
+        "E": "Tøjbutik på Strøget søger weekendhjælp. Du skal tale engelsk og gerne et andet fremmedsprog.",
+        "F": "Børnehaven Mælkebøtten søger pædagogmedhjælper 25 timer om ugen. Du er glad for at være udenfor og elsker at synge.",
+        "G": "Gartneri søger sæsonmedarbejdere fra april til september. Arbejdet foregår udendørs i al slags vejr.",
+        "H": "Lille it-firma søger studentermedhjælper til support 10–15 timer om ugen. Fleksible timer, som passer til dit studie.",
+        "I": "Tolkebureau søger tolke i arabisk og tigrinya til sundhedsvæsenet. Fleksible opgaver, også telefontolkning.",
+        "J": "Rengøringsfirma søger medarbejdere til kontorrengøring om aftenen. Gode muligheder for at lære dansk på vores sprogkursus."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "Rashid er uddannet sygeplejerske i sit hjemland, men hans papirer er endnu ikke godkendt i Danmark. Han taler arabisk.",
+         "key": "I",
+         "reason_en": "Interpreting in Arabic for the health sector – no Danish authorisation needed.",
+         "evidence": "tolke i arabisk og tigrinya til sundhedsvæsenet"
+        },
+        {
+         "n": 2,
+         "q": "Emma læser datalogi og kan kun arbejde lidt ved siden af studiet.",
+         "key": "H",
+         "reason_en": "Student IT-support job with flexible hours.",
+         "evidence": "Fleksible timer, som passer til dit studie"
+        },
+        {
+         "n": 3,
+         "q": "Ibrahim har kørt lastbil i mange år og vil gerne have et fast job.",
+         "key": "D",
+         "reason_en": "Requires a lorry licence; permanent job.",
+         "evidence": "kørekort til lastbil (kategori C)"
+        },
+        {
+         "n": 4,
+         "q": "Sofie står tidligt op og vil gerne arbejde, før hendes børn skal i skole. Hun har ingen erfaring.",
+         "key": "A",
+         "reason_en": "Early-morning job, no experience needed.",
+         "evidence": "Ingen erfaring nødvendig"
+        },
+        {
+         "n": 5,
+         "q": "Ayan er god med børn og bruger gerne sin fritid i naturen.",
+         "key": "F",
+         "reason_en": "Kindergarten assistant who likes being outdoors.",
+         "evidence": "glad for at være udenfor"
+        },
+        {
+         "n": 6,
+         "q": "Pavel vil gerne arbejde om aftenen og samtidig forbedre sit dansk.",
+         "key": "J",
+         "reason_en": "Evening work with a Danish course.",
+         "evidence": "lære dansk på vores sprogkursus"
+        },
+        {
+         "n": 7,
+         "q": "Ana taler spansk og engelsk og har kun tid lørdag og søndag.",
+         "key": "E",
+         "reason_en": "Weekend job requiring English plus another language.",
+         "evidence": "søger weekendhjælp"
+        },
+        {
+         "n": 8,
+         "q": "Lars er kok og har arbejdet med nordisk mad i mange år.",
+         "key": "B",
+         "reason_en": "Experienced chef with Nordic cuisine.",
+         "evidence": "det nordiske køkken"
+        }
+       ],
+       "unused_options": [
+        "C",
+        "G"
+       ]
+      }
+     ]
+    },
+    "reading_2": {
+     "official_time_min": 60,
+     "tasks": [
+      {
+       "id": "2.1",
+       "type": "gap_bank",
+       "instructions_da": "Læs teksten. Vælg det rigtige ord til hvert hul. Der er fem ord, du ikke skal bruge.",
+       "title": "Skole-hjem-samarbejde",
+       "text": "I Danmark forventer skolen, at forældrene [1] aktivt i deres børns skolegang. To gange om året holder de fleste skoler skole-hjem-samtaler, hvor forældre og lærere [2] om, hvordan barnet trives og lærer. Mange skoler bruger også en digital platform, hvor lærerne skriver beskeder og lægger [3] ud. Det er en god idé at læse beskederne [4], så man ikke går glip af vigtige informationer. Desuden er der forældremøder i klassen, hvor man kan [5] de andre forældre at kende. For nogle nye forældre kan det være [6] at forstå, hvad der forventes. Hvis man er i [7], er det altid i orden at spørge læreren. Skolen kan også [8] en tolk til samtalerne. Et godt samarbejde mellem skole og hjem [9] barnet tryghed, og det har stor [10] for, hvordan det klarer sig.",
+       "bank": {
+        "A": "deltog",
+        "B": "ugeplaner",
+        "C": "tager",
+        "D": "svært",
+        "E": "giver",
+        "F": "taler",
+        "G": "deltager",
+        "H": "tvivl",
+        "I": "betydning",
+        "J": "sjældent",
+        "K": "lære",
+        "L": "kende",
+        "M": "jævnligt",
+        "N": "bestille",
+        "O": "let"
+       },
+       "items": [
+        {
+         "n": 1,
+         "key": "G",
+         "answer": "deltager",
+         "reason_en": "Present tense verb after 'at forældrene' + 'aktivt i'.",
+         "evidence": "aktivt i deres børns skolegang"
+        },
+        {
+         "n": 2,
+         "key": "F",
+         "answer": "taler",
+         "reason_en": "'Tale om' – parents and teachers talk about the child.",
+         "evidence": "om, hvordan barnet trives og lærer"
+        },
+        {
+         "n": 3,
+         "key": "B",
+         "answer": "ugeplaner",
+         "reason_en": "Noun for documents teachers post on the platform.",
+         "evidence": "lærerne skriver beskeder og lægger"
+        },
+        {
+         "n": 4,
+         "key": "M",
+         "answer": "jævnligt",
+         "reason_en": "Advice to read regularly so as not to miss information.",
+         "evidence": "så man ikke går glip af vigtige informationer"
+        },
+        {
+         "n": 5,
+         "key": "K",
+         "answer": "lære",
+         "reason_en": "'Lære ... at kende' = get to know.",
+         "evidence": "de andre forældre at kende"
+        },
+        {
+         "n": 6,
+         "key": "D",
+         "answer": "svært",
+         "reason_en": "It can be difficult for new parents to understand expectations.",
+         "evidence": "at forstå, hvad der forventes"
+        },
+        {
+         "n": 7,
+         "key": "H",
+         "answer": "tvivl",
+         "reason_en": "'Være i tvivl' = be unsure.",
+         "evidence": "er det altid i orden at spørge læreren"
+        },
+        {
+         "n": 8,
+         "key": "N",
+         "answer": "bestille",
+         "reason_en": "The school can book an interpreter.",
+         "evidence": "en tolk til samtalerne"
+        },
+        {
+         "n": 9,
+         "key": "E",
+         "answer": "giver",
+         "reason_en": "A good cooperation gives the child security.",
+         "evidence": "barnet tryghed"
+        },
+        {
+         "n": 10,
+         "key": "I",
+         "answer": "betydning",
+         "reason_en": "'Have stor betydning for' = matter greatly for.",
+         "evidence": "for, hvordan det klarer sig"
+        }
+       ],
+       "unused_options": [
+        "A",
+        "C",
+        "J",
+        "L",
+        "O"
+       ]
+      },
+      {
+       "id": "2.2",
+       "type": "missing_sentences",
+       "instructions_da": "Læs teksten. Sæt den rigtige sætning ind i hvert hul. Der er én sætning, du ikke skal bruge.",
+       "title": "Foreningslivet i Danmark",
+       "text": "Danmark er kendt for sine mange foreninger. [1] Der er foreninger for sport, musik, natur, politik og meget mere.\n\nEn forening ledes af en bestyrelse, som medlemmerne vælger. [2] Her kan alle medlemmer stemme og komme med forslag.\n\nMedlemmerne betaler et kontingent, som er en fast pris for at være med. [3] Mange foreninger får også tilskud fra kommunen.\n\nForeningerne er især vigtige for børn og unge. [4] Mange voksne fortæller, at deres bedste venner er dem, de spillede håndbold eller spejder med som børn.\n\nI dag er det dog sværere at finde frivillige trænere og ledere. [5] Derfor prøver mange klubber at gøre det nemmere at hjælpe en gang imellem.",
+       "sentences": {
+        "A": "Her lærer de at samarbejde og får venskaber, der kan holde hele livet.",
+        "B": "Derfor er det staten, der bestemmer, hvem der sidder i bestyrelsen.",
+        "C": "Bestyrelsen vælges på en generalforsamling, som normalt holdes én gang om året.",
+        "D": "Næsten alle danskere er eller har været medlem af mindst én forening.",
+        "E": "Pengene bruges blandt andet til leje af lokaler og udstyr.",
+        "F": "Mange forældre har travlt og har svært ved at love at komme hver uge."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "key": "D",
+         "reason_en": "A general statement before the list of types of associations.",
+         "evidence": "Der er foreninger for sport, musik, natur, politik"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "key": "C",
+         "reason_en": "'Her' refers to the general assembly where members vote.",
+         "evidence": "Her kan alle medlemmer stemme"
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "key": "E",
+         "reason_en": "Explains what the membership fee is used for.",
+         "evidence": "Medlemmerne betaler et kontingent"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "key": "A",
+         "reason_en": "Lifelong friendships are illustrated in the next sentence.",
+         "evidence": "deres bedste venner"
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "key": "F",
+         "reason_en": "Gives the reason volunteers are hard to find; 'Derfor' follows.",
+         "evidence": "Derfor prøver mange klubber at gøre det nemmere"
+        }
+       ],
+       "unused_options": [
+        "B"
+       ]
+      },
+      {
+       "id": "2.3",
+       "type": "matching_texts",
+       "instructions_da": "Læs de syv korte tekster. Hvilken person passer til hver sætning? To personer skal ikke bruges.",
+       "title": "Skal børn have mobiltelefon?",
+       "texts": {
+        "A": "Jette, mor til to: Min datter fik mobil, da hun begyndte at cykle alene til skole i 4. klasse. Det giver mig ro, at hun kan ringe, hvis der sker noget.",
+        "B": "Morten, lærer: I vores skole skal mobilerne ligge i et skab hele dagen. Efter vi indførte reglen, leger eleverne meget mere i frikvartererne.",
+        "C": "Poul, farfar: Jeg forstår ikke, at børn skal have en telefon til flere tusinde kroner. Da jeg var dreng, legede vi i skoven til aftensmaden.",
+        "D": "Hiba, 13 år: Alle i min klasse har en smartphone. Hvis man ikke har en, ved man ikke, hvad de andre snakker om.",
+        "E": "Erik, far til tre: Vi har lavet en aftale med de andre forældre i klassen om, at børnene først får smartphone i 7. klasse. Så føler ingen sig udenfor.",
+        "F": "Nadia, psykolog: Problemet er ikke telefonen i sig selv, men at mange børn sover for lidt, fordi de bruger den i sengen. Telefonen bør blive i køkkenet om natten.",
+        "G": "Lise, 16 år: Jeg bruger min telefon til lektier, musik og til at tale med min familie i udlandet. Jeg ville ikke kunne undvære den."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "Denne person mener, at telefonen skal ud af soveværelset.",
+         "key": "F",
+         "reason_en": "She says the phone should stay in the kitchen at night.",
+         "evidence": "Telefonen bør blive i køkkenet om natten"
+        },
+        {
+         "n": 2,
+         "q": "Denne person har oplevet en positiv ændring efter et forbud.",
+         "key": "B",
+         "reason_en": "Pupils play more since phones were locked away.",
+         "evidence": "leger eleverne meget mere i frikvartererne"
+        },
+        {
+         "n": 3,
+         "q": "Denne person har samarbejdet med andre forældre om en fælles regel.",
+         "key": "E",
+         "reason_en": "Agreement among the class parents.",
+         "evidence": "en aftale med de andre forældre i klassen"
+        },
+        {
+         "n": 4,
+         "q": "Denne person er bange for at blive holdt udenfor uden en telefon.",
+         "key": "D",
+         "reason_en": "Without one you don't know what the others talk about.",
+         "evidence": "Hvis man ikke har en, ved man ikke"
+        },
+        {
+         "n": 5,
+         "q": "Denne person ser telefonen som en sikkerhed for barnet.",
+         "key": "A",
+         "reason_en": "The phone lets her daughter call if something happens.",
+         "evidence": "Det giver mig ro"
+        }
+       ],
+       "unused_options": [
+        "C",
+        "G"
+       ]
+      }
+     ]
+    },
+    "writing": {
+     "official_time_min": 90,
+     "aids": "Ordbog og verballiste er tilladt (jf. testcenterinformation).",
+     "part_1": {
+      "type": "formal_letter",
+      "choose_one": true,
+      "min_words": null,
+      "tasks": {
+       "A": {
+        "prompt_da": "Din søn går i 3. klasse. I den seneste måned er han flere gange kommet ked af det hjem, fordi nogle større elever driller ham i frikvartererne. Skriv et brev til skolens leder. Beskriv situationen, fortæl hvordan det påvirker din søn, spørg hvad skolen gør mod mobning, og foreslå et møde.",
+        "content_points": [
+         "situationen",
+         "konsekvenser for sønnen",
+         "spørgsmål om skolens indsats",
+         "forslag om møde"
+        ],
+        "model_just_pass": "Kære skoleleder\n\nMin søn hedder Amir og går i 3.b. Jeg skriver, fordi nogle store elever driller ham i frikvartererne. Det er sket mange gange den sidste måned.\n\nAmir er ked af det, når han kommer hjem. Han siger, at han ikke vil i skole, og han sover dårligt.\n\nHvad gør skolen, når elever bliver mobbet? Er der voksne i skolegården i frikvartererne?\n\nJeg vil gerne have et møde med dig og Amirs lærer. Jeg kan komme alle dage efter kl. 15.\n\nMed venlig hilsen\nSamira Haddad",
+        "model_strong": "Kære skoleleder\n\nJeg skriver til dig, fordi jeg er bekymret for min søn, Amir, der går i 3.b. I løbet af den seneste måned er han adskillige gange kommet grædende hjem fra skole. Han fortæller, at en gruppe ældre elever driller ham i frikvartererne, tager hans bold og kalder ham grimme ting.\n\nSituationen påvirker ham meget. Amir, som før var glad for at gå i skole, siger nu om morgenen, at han har ondt i maven, og han har svært ved at falde i søvn om aftenen.\n\nJeg vil derfor gerne vide, hvordan skolen arbejder med at forebygge mobning, og om der er voksne til stede i skolegården i alle frikvarterer. Jeg vil også høre, om de ældre elevers forældre vil blive kontaktet.\n\nJeg foreslår, at vi holder et møde med Amirs klasselærer så hurtigt som muligt. Jeg kan komme alle hverdage efter kl. 15.\n\nJeg ser frem til at høre fra dig.\n\nMed venlig hilsen\nSamira Haddad",
+        "criteria_notes_en": {
+         "just_pass": "Each point addressed with simple, clear sentences; tone polite.",
+         "strong": "Concrete examples, cause–effect (Situationen påvirker ham meget), precise vocabulary (forebygge mobning, adskillige gange), constructive proposal."
+        }
+       },
+       "B": {
+        "prompt_da": "Boligforeningen Kildevang har fået fem nye kolonihavelodder, som beboerne kan søge. Skriv en ansøgning til boligforeningens bestyrelse. Fortæl om dig og din husstand, hvorfor I gerne vil have en have, hvad I vil bruge den til, og hvordan I vil passe den.",
+        "content_points": [
+         "husstanden",
+         "motivation",
+         "planer for haven",
+         "pasning"
+        ],
+        "model_just_pass": "Kære bestyrelse\n\nJeg hedder Jonas Berg og bor i Kildevang 7 med min kone og vores to børn på 4 og 7 år.\n\nVi vil gerne søge om en kolonihave, fordi vi bor i en lejlighed uden altan. Børnene har ikke noget sted at lege udenfor tæt på.\n\nVi vil dyrke kartofler, gulerødder og jordbær, og børnene skal have en lille sandkasse.\n\nVi vil passe haven i weekenden, og om sommeren kommer vi også om aftenen.\n\nMed venlig hilsen\nJonas Berg",
+        "model_strong": "Kære bestyrelse i Boligforeningen Kildevang\n\nJeg har læst opslaget om de nye kolonihavelodder med stor glæde og vil gerne søge om et af dem.\n\nVi er en familie på fire, der har boet i Kildevang 7, st. tv., siden 2019. Min kone arbejder som sygeplejerske, og jeg er elektriker. Vores børn er fire og syv år gamle.\n\nVores lejlighed har hverken have eller altan, og vi savner et sted, hvor børnene kan lege og få jord mellem fingrene. Desuden vil vi gerne lære dem, hvor maden kommer fra.\n\nVi har planer om at anlægge nogle små bede med kartofler, gulerødder og krydderurter og plante et par buske med solbær. Et hjørne skal være til en sandkasse.\n\nVi er klar over, at en have kræver arbejde. Vi vil derfor bruge mindst et par timer hver weekend og nogle hverdagsaftener i sommerhalvåret. Vi deltager også gerne i fælles arbejdsdage.\n\nVi håber, at vores ansøgning vil blive taget i betragtning.\n\nMed venlig hilsen\nJonas Berg",
+        "criteria_notes_en": {
+         "just_pass": "Answers each point; simple vocabulary; appropriate frame.",
+         "strong": "Persuasive structure, varied connectors (hverken … eller, desuden, derfor), commitment to shared duties, formal close."
+        }
+       }
+      }
+     },
+     "part_2": {
+      "type": "informal_email",
+      "min_words": 100,
+      "prompt_da": "Du er lige kommet hjem fra ferie. Skriv en mail til din veninde Sara. Fortæl, hvor du var, hvad du oplevede, hvad der var bedst, og om der var noget, der gik galt. Skriv mindst 100 ord.",
+      "content_points": [
+       "hvor",
+       "oplevelser",
+       "det bedste",
+       "noget der gik galt"
+      ],
+      "model_just_pass": "Hej Sara\n\nNu er jeg hjemme igen efter min ferie. Vi var en uge på Bornholm med hele familien. Vi boede i et lille sommerhus tæt på stranden.\n\nVi badede hver dag, og vi cyklede rundt på øen. Vi så også Hammershus, som er en gammel borg. Det var meget flot, og vi tog mange billeder.\n\nDet bedste var den røgede fisk i Gudhjem. Den var lækker!\n\nMen den sidste dag gik noget galt. Min søn tabte sin mobil i vandet, og den virker ikke mere. Han var meget ked af det.\n\nHvordan har du det, og hvad lavede du i sommerferien? Skal vi ses snart?\n\nKnus\nHelena",
+      "model_strong": "Kære Sara\n\nSå er vi landet i hverdagen igen – desværre! Vi har tilbragt en uge på Bornholm, og jeg må sige, at øen levede op til alle forventninger.\n\nVi havde lejet et lille, gult sommerhus i Allinge, kun et stenkast fra vandet. De fleste dage startede med en morgendukkert, og bagefter cyklede vi rundt på de små veje. Vi besøgte både borgruinen Hammershus og en af de runde kirker, som børnene syntes var helt magiske.\n\nHøjdepunktet var nu en aften i Gudhjem, hvor vi spiste røget sild på havnen, mens solen gik ned. Det glemmer jeg aldrig.\n\nHelt uden uheld gik det dog ikke. På vej hjem blev færgen aflyst på grund af storm, så vi måtte vente seks timer på havnen i Rønne med tre trætte børn. Men vi overlevede!\n\nNu vil jeg høre alt om din sommer. Skal vi ikke spise frokost sammen i næste uge?\n\nKærlig hilsen\nHelena",
+      "criteria_notes_en": {
+       "just_pass": "About 120 words; past tense mostly correct; all four points answered simply.",
+       "strong": "About 190 words; idioms (et stenkast fra, levede op til), varied past forms, narrative contrast (Helt uden uheld gik det dog ikke), engaging close."
+      }
+     }
+    },
+    "oral": {
+     "format": "Mundtlig kommunikation har 2 delprøver (BEK 1627/2024, Bilag 1); lytteforståelse indgår i den mundtlige del. Prøven tages i par (testcenterinformation). Delprøve 1: monolog om et selvvalgt personligt emne (ca. 1½ min) + spørgsmål fra eksaminator (ca. 3½ min); én A4-side med stikord er tilladt. Delprøve 2: samtale om billeder (ca. 6 min pr. deltager) og samtale mellem de to deltagere (ca. 4 min).",
+     "monologue": {
+      "topic_da": "Mit arbejde",
+      "keyword_sheet_example": [
+       "buschauffør – 3 år",
+       "linje 5A",
+       "tidlige vagter",
+       "passagerer – smil",
+       "dansk i bussen",
+       "fremtid: kørelærer?"
+      ],
+      "model_answer_da": "Jeg vil fortælle om mit arbejde. Jeg har været buschauffør i København i tre år, og jeg kører mest på linje 5A, som er en af de travleste linjer i byen. Tit har jeg tidlige vagter, så jeg står op kl. 4.30. Det er hårdt om vinteren, men til gengæld har jeg fri tidligt om eftermiddagen og kan hente mine børn. Det bedste ved jobbet er passagererne. Mange siger godmorgen og smiler, og nogle faste passagerer kender mig efterhånden. Jeg har lært meget dansk i bussen, fordi folk tit spørger om vej. Det sværeste er trafikken og de passagerer, der bliver sure, når bussen er forsinket. I fremtiden vil jeg gerne uddanne mig til kørelærer, fordi jeg godt kan lide at forklare ting og hjælpe andre.",
+      "examiner_questions": [
+       {
+        "q": "Hvordan blev du buschauffør?",
+        "model_da": "Jeg tog et kursus gennem jobcentret og fik kørekort til bus. Det tog cirka et halvt år."
+       },
+       {
+        "q": "Hvad gør du, hvis en passager er utilfreds?",
+        "model_da": "Jeg prøver at være rolig og venlig og forklare, hvorfor vi er forsinket. Som regel hjælper det."
+       },
+       {
+        "q": "Er der noget, du ville ændre ved dit arbejde?",
+        "model_da": "Jeg ville ønske, der var flere pauser på de lange vagter, og bedre toiletter ved endestationerne."
+       }
+      ]
+     },
+     "picture_conversation": {
+      "pictures_da": [
+       "Billede 1: En stor familie spiser julemiddag sammen ved et pyntet bord.",
+       "Billede 2: To venner spiser pizza foran fjernsynet.",
+       "Billede 3: En kvinde spiser frokost alene ved sit skrivebord."
+      ],
+      "task_da": "Beskriv billederne. Hvad fortæller de om måltider og samvær? Hvilken rolle spiller måltiderne i dit liv?",
+      "model_answer_da": "Alle tre billeder viser mennesker, der spiser, men situationerne er meget forskellige. Det første billede viser en stor familie til julemiddag. Bordet er pyntet med lys og gran, og det ser ud til, at flere generationer er samlet. På det andet billede sidder to venner i sofaen og spiser pizza, mens de ser fjernsyn – det er uformelt og afslappet. Det tredje billede er lidt trist: En kvinde spiser frokost alene ved computeren, sikkert fordi hun har travlt. Billederne viser, at måltider ikke kun handler om mad, men også om fællesskab. For mig er aftensmaden det vigtigste måltid. Vi spiser altid sammen hele familien, og telefonerne må ikke være ved bordet. Det er der, vi fortæller hinanden om dagen.",
+      "examiner_questions": [
+       {
+        "q": "Hvilke danske madtraditioner kender du?",
+        "model_da": "Jeg kender risalamande til jul og æbleskiver. Og så har jeg lært, at mange danskere spiser rugbrød hver dag."
+       },
+       {
+        "q": "Hvorfor spiser mange alene ved skrivebordet?",
+        "model_da": "Jeg tror, det er fordi de har for meget arbejde. Men det er ikke sundt; man har brug for en pause."
+       }
+      ]
+     },
+     "pair_conversation": {
+      "task_da": "Jeres opgang vil gerne lave en fælles aktivitet for beboerne. I skal sammen vælge mellem en loppemarkedsdag, en grillaften og en oprydningsdag i gården. Bliv enige om aktivitet, dato og hvordan I informerer naboerne.",
+      "model_dialogue_da": [
+       [
+        "A",
+        "Hvad tænker du? Jeg kunne godt tænke mig en grillaften. Så kan vi lære hinanden at kende."
+       ],
+       [
+        "B",
+        "Det lyder hyggeligt, men gården ser rodet ud. Måske skulle vi starte med en oprydningsdag?"
+       ],
+       [
+        "A",
+        "Hvorfor ikke kombinere det? Vi rydder op om eftermiddagen, og bagefter griller vi."
+       ],
+       [
+        "B",
+        "God idé! Så har folk også en grund til at komme. Hvornår passer det?"
+       ],
+       [
+        "A",
+        "Lørdag den 7. juni? Der er ingen ferie, så de fleste er hjemme."
+       ],
+       [
+        "B",
+        "Fint. Vi kan hænge en seddel op i opgangen og skrive i beboernes Facebook-gruppe."
+       ],
+       [
+        "A",
+        "Og vi skal huske at skrive det på flere sprog, så alle forstår det."
+       ],
+       [
+        "B",
+        "Aftalt: oprydning og grill lørdag den 7. juni, sedler i opgangen og opslag på nettet."
+       ]
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "PD3": {
+  "level": "B2 i alle delprøver",
+  "official_times_min": {
+   "reading_1": 25,
+   "reading_2_and_3": 65,
+   "writing": 150
+  },
+  "grading": {
+   "scale": "7-trinsskalaen: -3, 00, 02, 4, 7, 10, 12.",
+   "official_rule_en": "Three grades are given (reading, writing, oral). The oral grade counts double. Pass = weighted average of at least 2.0: (reading + writing + 2 x oral) / 4 >= 2.0.",
+   "worked_examples": [
+    {
+     "reading": "4",
+     "writing": "02",
+     "oral": "4",
+     "average": 3.5,
+     "result": "pass"
+    },
+    {
+     "reading": "02",
+     "writing": "00",
+     "oral": "02",
+     "average": 1.5,
+     "result": "not passed"
+    },
+    {
+     "reading": "7",
+     "writing": "02",
+     "oral": "00",
+     "average": 2.25,
+     "result": "pass"
+    }
+   ],
+   "practice_band_en": "AlmiDanish practice estimate only – NOT the official conversion, which is not published. Reading raw score % -> grade: >=90 → 12, >=80 → 10, >=65 → 7, >=50 → 4, >=40 → 02, >=20 → 00, below → -3. Writing/oral: compare with the 'just pass' (≈02–4) and 'strong' (≈10–12) model answers and the criterion notes.",
+   "source": "BEK 1627/2024 Bilag 1 (read via retsinformation.dk, see DANISH_official_specs_2026-12.md S1); re-check against BEK 1687/2025.",
+   "extra_rule_en": "Writing part 2 (min. 200 words) must be passed to obtain 02 or more in writing."
+  },
+  "mocks": [
+   {
+    "id": "PD3-M1",
+    "reading_1": {
+     "official_time_min": 25,
+     "type": "scan_match",
+     "instructions_da": "Læs spørgsmålene, og find hurtigt den tekst (A–F), hvor svaret står. Den samme tekst kan bruges flere gange.",
+     "title": "Bæredygtig mad – seks perspektiver",
+     "texts": {
+      "A": "Kantineleder: Da vi for to år siden besluttede at halvere mængden af kød i kantinen, var jeg forberedt på protester. Der kom også enkelte klager i begyndelsen, men i dag er det især bælgfrugtretterne, medarbejderne roser. Vi har samtidig fået styr på madspildet: Ved at veje resterne hver dag kunne vi se, at vi lavede alt for meget mad om fredagen, hvor mange arbejder hjemme. Den viden har sparet os for omkring 15 procent af vores indkøb. Mit bedste råd til andre kantiner er at inddrage gæsterne – når folk selv har været med til at vælge retterne, er de langt mere åbne over for noget nyt.",
+      "B": "Kommunikationschef i en supermarkedskæde: Vi har fjernet de traditionelle mængderabatter på frisk frugt og grønt, fordi de fik kunderne til at købe mere, end de kunne nå at spise. I stedet sænker vi prisen på varer, der nærmer sig sidste salgsdato. Vi er også begyndt at sælge »grimme« grøntsager med skønhedsfejl til nedsat pris. De sælger overraskende godt, især blandt studerende og børnefamilier.",
+      "C": "Lærer i folkeskolen: Hos os har eleverne i 6. klasse ansvaret for en skolehave. De sår, luger og høster, og om efteråret laver de suppe af det, de har dyrket. Det mest overraskende er, at børn, der normalt nægter at spise grøntsager, gerne smager på dem, når de selv har dyrket dem. Haven bruges også i matematik, hvor eleverne måler bedene op og beregner udbyttet.",
+      "D": "Ernæringsforsker: Det er en udbredt misforståelse, at plantebaseret kost giver for lidt protein. En varieret kost med bønner, linser, fuldkorn og nødder dækker fint behovet for de fleste voksne. Til gengæld skal man være opmærksom på vitamin B12, som næsten kun findes i animalske fødevarer, og som derfor bør tages som tilskud, hvis man helt dropper kød og mejeriprodukter. Ældre og gravide bør søge råd hos egen læge, før de lægger kosten om.",
+      "E": "Økologisk mælkeproducent: Mange forbrugere tror, at økologi automatisk betyder et lavere klimaaftryk, men sådan er det ikke nødvendigvis. Vores køer går på græs om sommeren, hvilket er godt for dyrevelfærden, men økologisk produktion kræver ofte mere jord pr. liter mælk. Jeg mener, at vi landmænd skal være ærlige om de dilemmaer. Vi har selv investeret i et biogasanlæg, der omdanner gylle til energi, og det har reduceret gårdens udledning mere end noget andet tiltag.",
+      "F": "Køkkenchef: Vi skriver ikke længere ordet vegetarisk på menukortet. Erfaringen viser, at nogle gæster fravælger en ret, så snart de ser det ord, selv om de ville elske retten. Nu beskriver vi bare, hvad der er på tallerkenen. Vi køber så vidt muligt råvarer fra gårde inden for 50 kilometer, og menuen skifter derfor med årstiderne. Om vinteren betyder det mange rodfrugter, og det er en kreativ udfordring, vi nyder."
+     },
+     "items": [
+      {
+       "n": 1,
+       "q": "I hvilken tekst nævnes et vitamin, som nogle kan få brug for som kosttilskud?",
+       "key": "D",
+       "reason_en": "B12 should be taken as a supplement if you drop all animal products.",
+       "evidence": "vitamin B12"
+      },
+      {
+       "n": 2,
+       "q": "I hvilken tekst opdagede man, at der blev lavet for meget mad på en bestemt ugedag?",
+       "key": "A",
+       "reason_en": "Weighing leftovers revealed overproduction on Fridays.",
+       "evidence": "alt for meget mad om fredagen"
+      },
+      {
+       "n": 3,
+       "q": "I hvilken tekst har en virksomhed fjernet en bestemt slags tilbud?",
+       "key": "B",
+       "reason_en": "Volume discounts on fresh produce were removed.",
+       "evidence": "Vi har fjernet de traditionelle mængderabatter"
+      },
+      {
+       "n": 4,
+       "q": "I hvilken tekst ændrer børn holdning til grøntsager?",
+       "key": "C",
+       "reason_en": "Children taste vegetables they grew themselves.",
+       "evidence": "gerne smager på dem, når de selv har dyrket dem"
+      },
+      {
+       "n": 5,
+       "q": "I hvilken tekst siges det, at økologi ikke altid er bedst for klimaet?",
+       "key": "E",
+       "reason_en": "Organic does not necessarily mean a lower climate footprint.",
+       "evidence": "men sådan er det ikke nødvendigvis"
+      },
+      {
+       "n": 6,
+       "q": "I hvilken tekst har man fjernet et bestemt ord fra menuen?",
+       "key": "F",
+       "reason_en": "They no longer write 'vegetarisk'.",
+       "evidence": "Vi skriver ikke længere ordet vegetarisk"
+      },
+      {
+       "n": 7,
+       "q": "I hvilken tekst sælges varer med skønhedsfejl billigere?",
+       "key": "B",
+       "reason_en": "'Ugly' vegetables at reduced price.",
+       "evidence": "grøntsager med skønhedsfejl"
+      },
+      {
+       "n": 8,
+       "q": "I hvilken tekst er afstand et kriterium ved indkøb?",
+       "key": "F",
+       "reason_en": "Ingredients from farms within 50 km.",
+       "evidence": "inden for 50 kilometer"
+      },
+      {
+       "n": 9,
+       "q": "I hvilken tekst anbefales det at lade brugerne være med til at bestemme?",
+       "key": "A",
+       "reason_en": "Advice: involve the guests in choosing dishes.",
+       "evidence": "inddrage gæsterne"
+      },
+      {
+       "n": 10,
+       "q": "I hvilken tekst produceres der energi på stedet?",
+       "key": "E",
+       "reason_en": "A biogas plant turns slurry into energy.",
+       "evidence": "biogasanlæg"
+      },
+      {
+       "n": 11,
+       "q": "I hvilken tekst rådes visse grupper til at tale med lægen?",
+       "key": "D",
+       "reason_en": "Older and pregnant people should ask their doctor.",
+       "evidence": "søge råd hos egen læge"
+      },
+      {
+       "n": 12,
+       "q": "I hvilken tekst bruges emnet i et andet skolefag?",
+       "key": "C",
+       "reason_en": "The garden is used in maths.",
+       "evidence": "Haven bruges også i matematik"
+      },
+      {
+       "n": 13,
+       "q": "I hvilken tekst nævnes en økonomisk besparelse i procent?",
+       "key": "A",
+       "reason_en": "About 15% of purchases saved.",
+       "evidence": "omkring 15 procent af vores indkøb"
+      },
+      {
+       "n": 14,
+       "q": "I hvilken tekst nævnes bestemte kundegrupper?",
+       "key": "B",
+       "reason_en": "Students and families with children buy them.",
+       "evidence": "især blandt studerende og børnefamilier"
+      },
+      {
+       "n": 15,
+       "q": "I hvilken tekst omtales dyrenes trivsel?",
+       "key": "E",
+       "reason_en": "Grazing is good for animal welfare.",
+       "evidence": "godt for dyrevelfærden"
+      }
+     ],
+     "unused_options": []
+    },
+    "reading_2_and_3": {
+     "official_time_min": 65,
+     "note": "Læseforståelse 2 og 3 har samlet 65 minutter.",
+     "tasks": [
+      {
+       "id": "2",
+       "type": "mcq3",
+       "instructions_da": "Læs artiklen, og vælg det rigtige svar.",
+       "title": "Fire-dages arbejdsuge – fremtid eller luftkastel?",
+       "text": "I de senere år er flere danske virksomheder og enkelte kommuner begyndt at eksperimentere med en arbejdsuge på fire dage. Ideen er enkel: Medarbejderne arbejder færre dage, men beholder deres løn, mod at de til gengæld løser de samme opgaver. Tilhængerne peger på, at medarbejderne bliver mere udhvilede og motiverede, og at sygefraværet falder.\n\nEn mellemstor softwarevirksomhed i Aarhus indførte ordningen for tre år siden. Ifølge direktøren var det ikke udtryk for gavmildhed, men for nødvendighed: »Vi havde svært ved at tiltrække udviklere, og den korte uge blev vores stærkeste argument i jobopslagene,« forklarer hun. Antallet af ansøgere blev mere end fordoblet, men overgangen var ikke gnidningsfri. Mødekulturen måtte laves om, og flere medarbejdere oplevede de første måneder, at de fire dage blev længere og mere intense end før.\n\nKritikerne advarer mod at se ordningen som en universalløsning. I fag, hvor arbejdet er bundet til tid og sted – eksempelvis i ældreplejen eller i detailhandlen – kan man ikke uden videre nå det samme på kortere tid. Her vil en fire-dages uge i praksis kræve flere ansatte, og dem er der i forvejen mangel på. Nogle økonomer frygter desuden, at en generel nedsættelse af arbejdstiden vil svække samfundets samlede arbejdsudbud.\n\nForskningen på området er stadig sparsom, og mange af de positive resultater stammer fra virksomheder, der selv har valgt at deltage. Det gør det vanskeligt at vide, om erfaringerne kan overføres til hele arbejdsmarkedet. Meget tyder derfor på, at fremtiden snarere byder på større fleksibilitet end på én fast model for alle.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Hvorfor indførte softwarevirksomheden ifølge direktøren den korte arbejdsuge?",
+         "options": {
+          "A": "For at belønne et godt regnskabsår",
+          "B": "Fordi sygefraværet var meget højt",
+          "C": "For lettere at kunne rekruttere"
+         },
+         "key": "C",
+         "answer": "For lettere at kunne rekruttere",
+         "reason_en": "The director says it was necessary to attract developers.",
+         "evidence": "Vi havde svært ved at tiltrække udviklere"
+        },
+        {
+         "n": 2,
+         "q": "Hvad oplevede nogle medarbejdere i begyndelsen?",
+         "options": {
+          "A": "De fik en lavere løn end før",
+          "B": "Arbejdsdagene blev mere krævende",
+          "C": "De mistede kontakten til kunderne"
+         },
+         "key": "B",
+         "answer": "Arbejdsdagene blev mere krævende",
+         "reason_en": "The four days became longer and more intense.",
+         "evidence": "de fire dage blev længere og mere intense end før"
+        },
+        {
+         "n": 3,
+         "q": "Hvilken konklusion drager skribenten?",
+         "options": {
+          "A": "Næppe én model for alle",
+          "B": "Ordningen bør indføres i hele den offentlige sektor",
+          "C": "Forskningen har bevist, at ordningen virker"
+         },
+         "key": "A",
+         "answer": "Næppe én model for alle",
+         "reason_en": "The text ends by predicting flexibility rather than one fixed model.",
+         "evidence": "snarere byder på større fleksibilitet end på én fast model for alle"
+        }
+       ]
+      },
+      {
+       "id": "2b",
+       "type": "missing_paragraphs",
+       "instructions_da": "Læs teksten. Sæt det rigtige afsnit ind i hvert hul. To afsnit skal ikke bruges.",
+       "title": "Grønne tage i byen",
+       "text": "Når man flyver ind over en dansk storby en sommerdag, kan man se, at flere tage er ved at skifte farve. Hvor der før kun var tagpap og tegl, breder der sig nu grønne flader af sedum, græs og urter. Hvorfor bruger bygherrer penge på at plante på tagene?\n\n[1]\n\nMen vandet er ikke den eneste gevinst. Planterne på taget har også en mærkbar effekt på temperaturen – både i og omkring bygningen.\n\n[2]\n\nBiologer peger desuden på, at taget kan blive et levested for liv, der ellers har svært ved at finde plads i byen.\n\n[3]\n\nAlligevel er der også kritiske røster.\n\n[4]\n\n[5]\n\nSpørgsmålet er derfor ikke, om grønne tage er en god idé, men hvordan man sikrer, at de bliver passet i mange år, efter at håndværkerne er gået hjem.",
+       "paragraphs": {
+        "A": "Forklaringen er først og fremmest praktisk. Et grønt tag fungerer som en svamp, der kan opsuge en stor del af regnen og afgive den langsomt igen. Ved kraftige skybrud aflaster det kloakkerne, som ellers risikerer at løbe over.",
+        "B": "En af de hyppigste indvendinger er prisen. Et grønt tag er dyrere at anlægge end et traditionelt, og bygningens konstruktion skal kunne bære den ekstra vægt, især når jorden er mættet med vand.",
+        "C": "Mange beboere bruger i stedet altanen til at dyrke tomater og krydderurter i store krukker.",
+        "D": "Til sammenligning har solceller på taget den fordel, at de producerer strøm, som kan bruges i bygningen.",
+        "E": "Om sommeren kan et sort tag blive meget varmt, mens et beplantet tag holder sig langt køligere. Det betyder, at der skal bruges mindre energi på at køle lejlighederne på øverste etage ned.",
+        "F": "Hertil kommer vedligeholdelsen, som ofte bliver overset. Uden jævnlig pleje kan taget gro til med ukrudt eller tørre ud, og så forsvinder mange af fordelene.",
+        "G": "Særligt vilde bier og sommerfugle har gavn af de blomstrende urter. Nogle grønne tage fungerer som små trædesten, der binder parker og grønne områder sammen, så insekterne kan bevæge sig gennem byen."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "key": "A",
+         "reason_en": "Answers the 'why' question; the next paragraph says water is not the only gain.",
+         "evidence": "Hvorfor bruger bygherrer penge på at plante på tagene?"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "key": "E",
+         "reason_en": "Develops the temperature effect just announced.",
+         "evidence": "effekt på temperaturen"
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "key": "G",
+         "reason_en": "Examples of the urban wildlife habitat.",
+         "evidence": "et levested for liv"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "key": "B",
+         "reason_en": "First criticism after 'kritiske røster'.",
+         "evidence": "Alligevel er der også kritiske røster."
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "key": "F",
+         "reason_en": "'Hertil kommer' adds a second criticism, linking to the closing point about care.",
+         "evidence": "hvordan man sikrer, at de bliver passet"
+        }
+       ],
+       "unused_options": [
+        "C",
+        "D"
+       ]
+      },
+      {
+       "id": "3",
+       "type": "cloze4",
+       "instructions_da": "Læs teksten. Vælg det ord, der passer bedst i hvert hul.",
+       "title": "Låneord i dansk",
+       "text": "Dansk har gennem hele sin historie [1] ord fra andre sprog. I middelalderen kom mange ord fra nedertysk, fordi de tyske hansekøbmænd [2] handlen i Østersøen. Ord som købmand, betale og arbejde stammer fra den periode. Senere fik fransk stor [3] blandt de dannede klasser, og vi fik ord som trottoir og fauteuil, der i dag lyder lidt gammeldags.\n\nI dag er det især engelsk, der [4] sproget. Nogle ser det som en trussel og frygter, at dansk på sigt vil miste [5] inden for fx forskning og erhvervsliv. Andre påpeger, at sproget altid har [6] sig til nye forhold, og at låneordene ofte bliver tilpasset dansk udtale og bøjning – vi siger jo mailen og downloadede.\n\nSprogforskere [7] imidlertid, at det afgørende ikke er antallet af låneord, men om dansk fortsat bruges i alle sammenhænge. [8] det sker, er der næppe grund til bekymring.",
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "options": {
+          "A": "udelukket",
+          "B": "afvist",
+          "C": "opgivet",
+          "D": "optaget"
+         },
+         "key": "D",
+         "answer": "optaget",
+         "reason_en": "'Optage ord fra' = absorb words from.",
+         "evidence": "ord fra andre sprog"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "options": {
+          "A": "forbød",
+          "B": "dominerede",
+          "C": "undgik",
+          "D": "ignorerede"
+         },
+         "key": "B",
+         "answer": "dominerede",
+         "reason_en": "The Hanseatic merchants dominated Baltic trade – hence the loanwords.",
+         "evidence": "handlen i Østersøen"
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "options": {
+          "A": "indflydelse",
+          "B": "påvirkning",
+          "C": "indvirkning",
+          "D": "virkning"
+         },
+         "key": "A",
+         "answer": "indflydelse",
+         "reason_en": "Idiom: 'få stor indflydelse'.",
+         "evidence": "blandt de dannede klasser"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "options": {
+          "A": "prøver",
+          "B": "presser",
+          "C": "præger",
+          "D": "påstår"
+         },
+         "key": "C",
+         "answer": "præger",
+         "reason_en": "'Præge sproget' = leave its mark on the language.",
+         "evidence": "I dag er det især engelsk"
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "options": {
+          "A": "terrasse",
+          "B": "terræn",
+          "C": "tilstand",
+          "D": "tidsrum"
+         },
+         "key": "B",
+         "answer": "terræn",
+         "reason_en": "Idiom: 'miste terræn' = lose ground.",
+         "evidence": "inden for fx forskning og erhvervsliv"
+        },
+        {
+         "n": 6,
+         "q": "[6]",
+         "options": {
+          "A": "tilladt",
+          "B": "tilføjet",
+          "C": "tilbudt",
+          "D": "tilpasset"
+         },
+         "key": "D",
+         "answer": "tilpasset",
+         "reason_en": "Reflexive 'tilpasse sig' = adapt.",
+         "evidence": "sig til nye forhold"
+        },
+        {
+         "n": 7,
+         "q": "[7]",
+         "options": {
+          "A": "undertrykker",
+          "B": "underskriver",
+          "C": "understreger",
+          "D": "undersøger"
+         },
+         "key": "C",
+         "answer": "understreger",
+         "reason_en": "Verb of saying with an 'at'-clause: stress that.",
+         "evidence": "det afgørende ikke er antallet af låneord"
+        },
+        {
+         "n": 8,
+         "q": "[8]",
+         "options": {
+          "A": "Så længe",
+          "B": "Selv om",
+          "C": "Inden",
+          "D": "Medmindre"
+         },
+         "key": "A",
+         "answer": "Så længe",
+         "reason_en": "Condition lasting in time: as long as Danish is used everywhere.",
+         "evidence": "er der næppe grund til bekymring"
+        }
+       ]
+      }
+     ]
+    },
+    "writing": {
+     "official_time_min": 150,
+     "part_1": {
+      "type": "informal_email",
+      "min_words": null,
+      "prompt_da": "Din ven Jakob har skrevet: »Jeg overvejer at søge ind på en kandidatuddannelse i Danmark, men jeg er i tvivl. Hvordan er det at studere her? Hvad med bolig og økonomi? Og kan man få et studiejob?« Skriv en mail til Jakob, hvor du svarer på hans spørgsmål, fortæller om dine egne erfaringer og giver ham gode råd.",
+      "content_points": [
+       "studieformen",
+       "bolig og økonomi",
+       "studiejob",
+       "egne erfaringer og råd"
+      ],
+      "model_just_pass": "Hej Jakob\n\nTak for din mail. Det er en god idé at studere i Danmark, synes jeg. Undervisningen er anderledes end i mange andre lande. Man arbejder meget i grupper, og man skal selv tage ansvar for at læse. Lærerne er venlige, og man siger du til dem.\n\nDet er svært at finde en bolig, især i København og Aarhus. Du skal begynde at søge tidligt og skrive dig op til kollegier. Det er også dyrt at bo her, så du skal lave et budget.\n\nMange studerende har et studiejob, fx i en butik eller på et kontor. Det er godt for økonomien, og man lærer dansk.\n\nDa jeg startede, var jeg alene i starten, men jeg meldte mig til en studenterforening og fik venner. Det kan jeg anbefale.\n\nHilsen\nMaria",
+      "model_strong": "Kære Jakob\n\nHvor er det spændende, at du overvejer at læse videre her! Jeg kan godt forstå, at du er i tvivl, så jeg vil prøve at give dig et ærligt billede.\n\nStudieformen kræver nok lidt tilvænning. Der er færre forelæsninger, end du måske er vant til, og til gengæld forventes det, at man forbereder sig grundigt og deltager aktivt i diskussionerne. Meget af arbejdet foregår i studiegrupper, hvilket i starten føltes uvant for mig, men i dag er det dér, jeg lærer mest. Tonen er uformel – vi kalder underviserne ved fornavn – men kravene er bestemt ikke lave.\n\nDen største udfordring er nok boligen. Hvis du vil bo i en af de store studiebyer, bør du skrive dig op til kollegier og ungdomsboliger, så snart du har søgt optagelse. Regn også med, at leveomkostningerne er høje, så det er en god idé at lægge et realistisk budget, før du flytter.\n\nStudiejob er der heldigvis mange af, særligt hvis du har it- eller sprogkompetencer. Mit råd er at kigge på universitetets jobportal fra første semester. Et studiejob giver ikke kun penge, men også et netværk og øvelse i dansk.\n\nSkriv endelig, hvis du har flere spørgsmål – og sig til, hvis du kommer forbi og vil se campus!\n\nKærlig hilsen\nMaria",
+      "criteria_notes_en": {
+       "just_pass": "Answers every question with relevant, mostly simple sentences; informal register; personal experience included. Limited nuance keeps it near 02/4.",
+       "strong": "Fluent B2 register: hedging (nok, bestemt ikke), contrastive connectors (til gengæld, heldigvis), concrete advice, natural informal close."
+      }
+     },
+     "part_2": {
+      "type": "coherent_text",
+      "min_words": 200,
+      "choose_one": true,
+      "gate_note_en": "Part 2 must be passed to get 02 or more in writing (official rule).",
+      "tasks": {
+       "A": {
+        "prompt_da": "Figuren viser, hvordan beboerne i Lunde Kommune kom på arbejde i 2016 og 2026 (fiktive tal). Skriv en sammenhængende tekst, hvor du beskriver udviklingen, giver mulige forklaringer og vurderer, om udviklingen er positiv. Skriv mindst 200 ord.",
+        "chart": {
+         "title": "Transport til arbejde, Lunde Kommune (fiktive tal, %)",
+         "categories": [
+          "Bil",
+          "Cykel",
+          "Bus/tog",
+          "Gang"
+         ],
+         "series": {
+          "2016": [
+           52,
+           24,
+           18,
+           6
+          ],
+          "2026": [
+           41,
+           31,
+           20,
+           8
+          ]
+         }
+        },
+        "model_just_pass": "Figuren viser, hvordan beboerne i Lunde Kommune kom på arbejde i 2016 og i 2026. Tallene er i procent.\n\nI 2016 kørte 52 procent i bil. I 2026 var det kun 41 procent. Det er et fald på 11 procentpoint. Til gengæld cyklede flere. Cyklen steg fra 24 til 31 procent. Bus og tog steg lidt, fra 18 til 20 procent, og flere gik også på arbejde, nemlig 8 procent mod 6 procent før.\n\nDer kan være flere forklaringer. Måske har kommunen bygget nye cykelstier. Mange har også købt en elcykel, og så kan man cykle længere. Det er desuden blevet dyrere at køre bil, fordi benzin og parkering koster mange penge. Nogle tænker måske også mere på klimaet nu.\n\nJeg synes, at udviklingen er positiv. Når færre kører i bil, bliver der mindre forurening og mindre kø. Det er også sundt at cykle og gå, og man kommer i bedre humør. Men det er ikke alle, der kan undvære bilen. Folk, der bor langt ude på landet, har brug for bil, hvis bussen ikke kører tit. Derfor skal kommunen også forbedre den kollektive trafik. Man kunne fx indsætte flere busser om morgenen og lave billigere billetter til dem, der pendler hver dag.\n\nAlt i alt er det godt, at flere vælger cyklen, men der er stadig meget at gøre.",
+        "model_strong": "Figuren sammenligner, hvilke transportmidler beboerne i Lunde Kommune brugte til og fra arbejde i henholdsvis 2016 og 2026. Det mest iøjnefaldende er, at bilens andel er faldet markant – fra 52 til 41 procent – mens cyklen er gået frem fra 24 til 31 procent. Bus og tog samt gang er også steget, om end mere beskedent: fra 18 til 20 procent og fra 6 til 8 procent.\n\nUdviklingen har formentlig flere årsager. For det første er elcyklen for alvor slået igennem i perioden, hvilket gør det realistisk at cykle 10–15 kilometer uden at komme svedig frem. For det andet kan man forestille sig, at kommunen har investeret i supercykelstier og bedre forbindelser til stationen. Endelig spiller økonomien sandsynligvis en rolle: Stigende brændstofpriser og betalingsparkering i bymidten gør bilen mindre attraktiv, og samtidig er klimabevidstheden steget, særligt blandt yngre pendlere.\n\nEfter min vurdering er udviklingen overvejende positiv. Færre biler betyder mindre CO2-udledning, mindre støj og færre trafikpropper, og den daglige motion på cyklen kan på sigt mindske presset på sundhedsvæsenet. Jeg vil dog advare mod at tolke tallene som en succes for alle. Bilen er stadig det mest anvendte transportmiddel, og for borgere i yderområderne, hvor bussen måske kun kører hver anden time, er den fortsat en nødvendighed. Hvis kommunen vil fastholde udviklingen, bør den derfor ikke blot satse på cykelstier, men også styrke den kollektive trafik uden for byerne.\n\nSamlet set peger figuren i en grønnere retning, men forandringen er kun halvvejs.",
+        "criteria_notes_en": {
+         "just_pass": "Describes the main changes with correct figures, offers simple causes and an opinion; paragraphing present; ~230 words; vocabulary is plain and the assessment is short.",
+         "strong": "Precise comparison language (henholdsvis, om end, markant), ordered causes (For det første … Endelig), balanced assessment with a counter-argument and a recommendation; ~310 words."
+        }
+       },
+       "B": {
+        "prompt_da": "Læs de to udsagn: 1) »Skærme bør forbydes i folkeskolens undervisning.« 2) »Digitale færdigheder er i dag lige så vigtige som at kunne læse og skrive.« Skriv en sammenhængende tekst, hvor du kort beskriver debatten om skærme i skolen, kommenterer et eller begge udsagn og giver din egen vurdering. Vurderingen skal fylde mindst halvdelen af teksten. Skriv mindst 200 ord.",
+        "model_just_pass": "I de senere år har der været en stor debat om skærme i skolen. Mange børn bruger computer og tablet i næsten alle fag, og nogle forældre og lærere synes, at det er for meget.\n\nDet første udsagn siger, at skærme bør forbydes i undervisningen. Jeg forstår godt tanken. Når eleverne har en skærm foran sig, bliver de let forstyrret af spil og sociale medier, og de læser ikke så grundigt som i en bog. Det har jeg selv set hos min nevø, som altid vil spille på sin tablet.\n\nMen jeg er mere enig i det andet udsagn. I dag skal man bruge computer i næsten alle job, og man skal kunne finde information på nettet og se, om den er rigtig. Det skal børnene lære i skolen.\n\nMin vurdering er derfor, at skærme ikke skal forbydes, men bruges mindre og bedre. Børnene i de små klasser skal lære at læse og skrive i hånden og læse rigtige bøger. Når de bliver ældre, kan de bruge computeren til opgaver og projekter. Læreren skal bestemme, hvornår skærmen er tændt, og mobiltelefonerne skal ligge i tasken.\n\nJeg tror, at det er den bedste løsning, fordi børnene både får ro til at koncentrere sig og lærer de digitale færdigheder, de får brug for senere i livet.",
+        "model_strong": "Debatten om skærme i folkeskolen er blusset op i de senere år. Hvor tablets og bærbare computere for ti år siden blev præsenteret som fremtidens undervisning, oplever mange forældre og lærere nu, at skærmene stjæler elevernes koncentration og fortrænger både fysiske bøger og leg i frikvartererne.\n\nDet første udsagn, som vil forbyde skærme i undervisningen, rammer en reel bekymring, men løsningen forekommer mig for firkantet. Det andet udsagn har til gengæld en pointe: Uden digitale færdigheder står man svagt på arbejdsmarkedet og som borger i et samfund, hvor kontakten med det offentlige stort set foregår digitalt.\n\nMin egen vurdering er, at spørgsmålet ikke bør være for eller imod skærme, men hvornår og hvordan de bruges. I indskolingen mener jeg, at den grundlæggende læsning og skrivning bør foregå på papir og med blyant, da meget tyder på, at børn husker bedre, når de skriver i hånden. Senere i skoleforløbet giver det derimod god mening at arbejde digitalt – fx med kildekritik, programmering eller fælles skriveprojekter. Det afgørende er, at skærmen er et redskab, som læreren aktivt vælger til, og ikke en standardindstilling.\n\nSamtidig må man erkende, at skolen ikke kan løse problemet alene. Hvis børnene bruger mange timer på mobilen derhjemme, nytter det kun lidt, at skolen skruer ned. Derfor bør skolen og forældrene i fællesskab aftale klare rammer.\n\nKonklusionen er altså, at et totalforbud vil være en overreaktion, mens en mere bevidst brug kan forene det bedste fra begge verdener.",
+        "criteria_notes_en": {
+         "just_pass": "Brief description, comment on both statements, clear opinion forming more than half of the text; ~240 words; simple but coherent.",
+         "strong": "Nuanced position (ikke for eller imod, men hvornår og hvordan), hedging (meget tyder på), concession (Samtidig må man erkende), strong conclusion; ~320 words."
+        }
+       }
+      }
+     }
+    },
+    "oral": {
+     "format": "Mundtlig kommunikation, 2 delprøver; lytteforståelse indgår i den mundtlige del (BEK 1627/2024). Individuel prøve, ca. 15 min. Delprøve 1: oplæg om et emne, man får 5 hverdage før (ca. 2 min) + samtale (ca. 2½ min). Delprøve 2: samtale om et uforberedt emne med billeder (ca. 10 sek. til at se billederne), ca. 5 min.",
+     "part_1_prepared": {
+      "topic_da": "Digitalisering i hverdagen – fordele og ulemper",
+      "model_presentation_da": "Mit emne er digitalisering i hverdagen. Jeg vil først fortælle om, hvordan digitaliseringen påvirker mit eget liv, derefter se på fordele og ulemper, og til sidst give min vurdering.\n\nNår jeg tænker over det, er der næsten ingen dele af min hverdag, der ikke er digitale. Jeg modtager breve fra kommunen i min digitale postkasse, jeg betaler med telefonen, og jeg bestiller tid hos lægen via en app.\n\nFordelene er indlysende. Det sparer tid, og man kan ordne mange ting om aftenen, når kontorerne har lukket. For mig, der har dansk som andetsprog, er det også en fordel, at jeg kan læse et brev flere gange og slå ord op i ro og mag.\n\nDer er dog også ulemper. Ikke alle kan følge med – især mange ældre har svært ved at bruge de digitale løsninger, og de risikerer at blive afhængige af hjælp fra andre. Desuden er der en risiko for svindel, når mere og mere foregår på nettet.\n\nMin vurdering er, at digitaliseringen overordnet har gjort hverdagen lettere, men at samfundet har et ansvar for at sikre, at ingen bliver ladt i stikken. Der bør altid være en mulighed for personlig betjening.",
+      "examiner_questions": [
+       {
+        "q": "Hvordan kan man hjælpe ældre, der har svært ved det digitale?",
+        "model_da": "Biblioteker og frivillige foreninger tilbyder kurser, og jeg synes, det er vigtigt, at kommunen fortsat har en borgerservice, hvor man kan tale med et menneske."
+       },
+       {
+        "q": "Har du selv oplevet forsøg på svindel?",
+        "model_da": "Ja, jeg har fået en sms, der så ud, som om den kom fra en pakkeleverandør. Heldigvis opdagede jeg, at linket var falsk, fordi adressen var mærkelig."
+       },
+       {
+        "q": "Tror du, at digitaliseringen vil gå endnu længere?",
+        "model_da": "Helt sikkert. Kunstig intelligens vil formentlig overtage mange rutineopgaver, men jeg håber, man bevarer den menneskelige kontakt i fx sundhedsvæsenet."
+       }
+      ]
+     },
+     "part_2_unprepared": {
+      "topic_da": "Rejser og turisme",
+      "pictures_da": [
+       "Billede 1: En overfyldt badestrand med parasoller og hoteller i baggrunden.",
+       "Billede 2: En vandrer alene på en sti i bjergene.",
+       "Billede 3: En familie, der rejser med tog gennem Europa og kigger ud ad vinduet."
+      ],
+      "model_answer_da": "Billederne viser tre meget forskellige måder at rejse på. Det første billede viser masseturisme – en overfyldt strand med hoteller lige bag sandet. Det andet viser det modsatte: en vandrer, der er helt alene i bjergene. På det tredje billede rejser en familie med tog, og man fornemmer, at selve turen er en del af oplevelsen.\n\nJeg tror, billederne siger noget om, hvordan vores rejsevaner ændrer sig. Mange søger stadig sol og strand, og det har en positiv betydning for økonomien i de lande, man besøger. Men masseturisme kan også slide på naturen og presse de lokales boligpriser op.\n\nPersonligt foretrækker jeg den type rejse, man ser på det tredje billede. Sidste sommer tog vi toget til Berlin, og selvom det tog længere tid end at flyve, var det mere afslappende, og børnene syntes, det var et eventyr. Samtidig er det bedre for klimaet.\n\nJeg kan dog godt forstå dem, der vælger flyet – hvis man kun har en uges ferie, vil man ikke bruge to dage på transport.",
+      "examiner_questions": [
+       {
+        "q": "Bør flyrejser være dyrere af hensyn til klimaet?",
+        "model_da": "Det er et svært spørgsmål. En afgift kan måske ændre vaner, men den rammer dem med lave indkomster hårdest. Hvis man indfører den, bør pengene bruges på bedre togforbindelser."
+       },
+       {
+        "q": "Hvad tiltrækker turister til Danmark, tror du?",
+        "model_da": "Jeg tror, mange kommer for den danske kystnatur, for cykelkulturen og for byer som København, der har et godt ry for design og mad."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "PD3-M2",
+    "reading_1": {
+     "official_time_min": 25,
+     "type": "scan_match",
+     "instructions_da": "Læs spørgsmålene, og find hurtigt den tekst (A–F), hvor svaret står. Den samme tekst kan bruges flere gange.",
+     "title": "Hvordan vil vi bo? Seks stemmer",
+     "texts": {
+      "A": "Byplanlægger: Vi skal bygge tættere, men ikke nødvendigvis højere. Erfaringer viser, at fire–seks etager med grønne gårdrum giver bedre fællesskab end isolerede højhuse. Vi stiller nu krav om, at en del af boligerne i nye kvarterer skal være almene, så også sygeplejersker og buschauffører har råd til at bo i byen. Uden en blandet beboersammensætning risikerer vi, at byerne bliver forbeholdt de velhavende.",
+      "B": "Formand for en andelsboligforening: Som andelshaver ejer man ikke selv sin lejlighed, men en andel af foreningen. Det betyder, at beslutninger om fx nye vinduer træffes i fællesskab på generalforsamlingen. Det kræver tålmodighed, for der er mange meninger. Til gengæld holder vi udgifterne nede ved selv at stå for havearbejde og trappevask på faste arbejdsdage.",
+      "C": "Ejendomsmægler: Efterspørgslen efter boliger i de store byer er stadig større end udbuddet, og det presser priserne op. Til gengæld oplever vi en stigende interesse for huse i mindre byer inden for en times kørsel fra arbejdspladserne. Mange købere vægter nu et ekstra værelse til hjemmekontor højere end beliggenheden tæt på centrum. Mit råd til førstegangskøbere er at få styr på finansieringen, før de går på husjagt.",
+      "D": "Beboer i en landsby: Vi flyttede fra lejligheden i byen til en gammel skole på landet. For prisen af en toværelses fik vi 200 kvadratmeter og en stor have. Pendlingen er det største minus – jeg bruger tre timer om dagen i bil, når jeg ikke arbejder hjemme. Men om aftenen kan vi se stjernerne, og børnene kan gå alene til fodboldtræning.",
+      "E": "Pensioneret par, 71 og 74 år: Da børnene var flyttet hjemmefra, blev huset alt for stort. Vi solgte det og flyttede ind i et seniorbofællesskab med 20 boliger. Vi har hver vores lejlighed, men deler et fælleshus med værksted og gæsteværelse. To gange om ugen spiser vi sammen. Det bedste er trygheden: Hvis man bliver syg, er der altid nogen, der kigger forbi med en gryde suppe.",
+      "F": "Studerende, 23 år: Jeg bor på et kollegieværelse på 14 kvadratmeter med fælleskøkken. Det lyder ikke af meget, men jeg har aldrig haft så mange venner. Vi laver mad sammen om søndagen og hjælper hinanden op til eksamen. Ulempen er, at der aldrig er helt stille, og at køkkenet ikke altid er så rent, som jeg kunne ønske. Jeg står på venteliste til en etværelseslejlighed, men har fået at vide, at der kan gå mere end et år."
+     },
+     "items": [
+      {
+       "n": 1,
+       "q": "I hvilken tekst nævnes en ventetid på en anden bolig?",
+       "key": "F",
+       "reason_en": "Waiting list for a one-room flat, more than a year.",
+       "evidence": "der kan gå mere end et år"
+      },
+      {
+       "n": 2,
+       "q": "I hvilken tekst fremhæves følelsen af tryghed?",
+       "key": "E",
+       "reason_en": "Neighbours look in when someone is ill.",
+       "evidence": "Det bedste er trygheden"
+      },
+      {
+       "n": 3,
+       "q": "I hvilken tekst gives et råd til dem, der skal købe bolig første gang?",
+       "key": "C",
+       "reason_en": "Advice to first-time buyers about financing.",
+       "evidence": "Mit råd til førstegangskøbere"
+      },
+      {
+       "n": 4,
+       "q": "I hvilken tekst omtales et krav til nybyggeri?",
+       "key": "A",
+       "reason_en": "Requirement that some new homes be social housing.",
+       "evidence": "Vi stiller nu krav om"
+      },
+      {
+       "n": 5,
+       "q": "I hvilken tekst er lang transporttid et problem?",
+       "key": "D",
+       "reason_en": "Three hours a day in the car.",
+       "evidence": "tre timer om dagen i bil"
+      },
+      {
+       "n": 6,
+       "q": "I hvilken tekst ejer man ikke selv sin bolig?",
+       "key": "B",
+       "reason_en": "A cooperative member owns a share, not the flat.",
+       "evidence": "ejer man ikke selv sin lejlighed"
+      },
+      {
+       "n": 7,
+       "q": "I hvilken tekst klager man over manglende rengøring?",
+       "key": "F",
+       "reason_en": "The shared kitchen is not always clean.",
+       "evidence": "køkkenet ikke altid er så rent"
+      },
+      {
+       "n": 8,
+       "q": "I hvilken tekst fortælles om en tidligere offentlig bygning, der nu er bolig?",
+       "key": "D",
+       "reason_en": "They live in an old school.",
+       "evidence": "en gammel skole på landet"
+      },
+      {
+       "n": 9,
+       "q": "I hvilken tekst prioriterer folk plads til at arbejde hjemme?",
+       "key": "C",
+       "reason_en": "Buyers value an extra room for a home office.",
+       "evidence": "et ekstra værelse til hjemmekontor"
+      },
+      {
+       "n": 10,
+       "q": "I hvilken tekst advares der mod, at byen kun bliver for de rige?",
+       "key": "A",
+       "reason_en": "Risk that cities become reserved for the wealthy.",
+       "evidence": "forbeholdt de velhavende"
+      },
+      {
+       "n": 11,
+       "q": "I hvilken tekst deler beboerne et sted til overnattende gæster?",
+       "key": "E",
+       "reason_en": "Shared guest room in the common house.",
+       "evidence": "gæsteværelse"
+      },
+      {
+       "n": 12,
+       "q": "I hvilken tekst sparer beboerne penge ved selv at udføre opgaver?",
+       "key": "B",
+       "reason_en": "Residents do gardening and stair cleaning themselves.",
+       "evidence": "holder vi udgifterne nede"
+      },
+      {
+       "n": 13,
+       "q": "I hvilken tekst foretrækkes en bestemt bygningshøjde?",
+       "key": "A",
+       "reason_en": "Four to six storeys rather than high-rises.",
+       "evidence": "fire–seks etager"
+      },
+      {
+       "n": 14,
+       "q": "I hvilken tekst kan børnene klare sig selv på vej til en fritidsaktivitet?",
+       "key": "D",
+       "reason_en": "Children can walk alone to football.",
+       "evidence": "børnene kan gå alene til fodboldtræning"
+      },
+      {
+       "n": 15,
+       "q": "I hvilken tekst nævnes der flere købere til huse uden for storbyerne?",
+       "key": "C",
+       "reason_en": "Growing interest in houses in smaller towns.",
+       "evidence": "en stigende interesse for huse i mindre byer"
+      }
+     ],
+     "unused_options": []
+    },
+    "reading_2_and_3": {
+     "official_time_min": 65,
+     "note": "Læseforståelse 2 og 3 har samlet 65 minutter.",
+     "tasks": [
+      {
+       "id": "2",
+       "type": "mcq3",
+       "instructions_da": "Læs artiklen, og vælg det rigtige svar.",
+       "title": "Alene blandt mange",
+       "text": "Man skulle tro, at unge, der er vokset op med konstant forbindelse til hinanden via telefonen, ville være den mindst ensomme generation nogensinde. Alligevel fortæller mange unge, at de ofte føler sig alene. Forskere peger på, at det ikke er antallet af kontakter, men kvaliteten af dem, der afgør, om man føler sig forbundet med andre.\n\nEn gymnasielærer, som vi har talt med, har bemærket en ændring i frikvartererne: »Før sad eleverne i grupper og snakkede. Nu sidder mange med hver deres skærm, selv når de sidder ved siden af hinanden.« Hun understreger dog, at telefonen ikke er den eneste forklaring. Presset for at præstere – både i skolen og på de sociale medier – får ifølge hende nogle unge til at trække sig, fordi de frygter ikke at være gode nok.\n\nFlere kommuner har derfor sat initiativer i gang. Et af dem er såkaldte fællesskabsgrupper, hvor unge mødes om en konkret aktivitet, fx madlavning eller klatring. Pointen er, at samtalen opstår lettere, når man laver noget sammen, end når man skal »være sociale« uden et fælles fokus.\n\nErfaringerne er foreløbig gode, men initiativerne når især de unge, der selv opsøger dem. Den største udfordring er at finde de unge, der har isoleret sig så meget, at de ikke længere deltager i noget. Her spiller forældre, lærere og trænere en vigtig rolle, fordi de ofte er de første, der opdager, at noget er galt.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Hvad er ifølge forskerne afgørende for, om unge føler sig forbundet med andre?",
+         "options": {
+          "A": "Antallet af venner på nettet",
+          "B": "Hvor meget tid de bruger på mobilen",
+          "C": "Kontakternes kvalitet"
+         },
+         "key": "C",
+         "answer": "Kontakternes kvalitet",
+         "reason_en": "Quality, not number, of contacts matters.",
+         "evidence": "ikke er antallet af kontakter, men kvaliteten af dem"
+        },
+        {
+         "n": 2,
+         "q": "Hvilken yderligere forklaring giver gymnasielæreren på ensomheden?",
+         "options": {
+          "A": "For mange fritidsaktiviteter",
+          "B": "Et pres for at præstere",
+          "C": "For lidt undervisning i grupper"
+         },
+         "key": "B",
+         "answer": "Et pres for at præstere",
+         "reason_en": "Pressure to perform makes some young people withdraw.",
+         "evidence": "Presset for at præstere"
+        },
+        {
+         "n": 3,
+         "q": "Hvad er den største udfordring for kommunernes initiativer?",
+         "options": {
+          "A": "At nå de mest isolerede unge",
+          "B": "At finde frivillige til at lede grupperne",
+          "C": "At skaffe penge til aktiviteterne"
+         },
+         "key": "A",
+         "answer": "At nå de mest isolerede unge",
+         "reason_en": "The hardest part is reaching those who no longer take part in anything.",
+         "evidence": "at finde de unge, der har isoleret sig"
+        }
+       ]
+      },
+      {
+       "id": "2b",
+       "type": "missing_paragraphs",
+       "instructions_da": "Læs teksten. Sæt det rigtige afsnit ind i hvert hul. To afsnit skal ikke bruges.",
+       "title": "Biblioteket – byens dagligstue",
+       "text": "Mange troede, at bibliotekerne ville forsvinde, da bøgerne blev digitale. I stedet er de fleste biblioteker i dag fyldt med mennesker – blot ikke altid med folk, der vil låne bøger.\n\n[1]\n\nUdviklingen har fået nogle til at stille spørgsmålet, om biblioteket har glemt sin kerneopgave.\n\n[2]\n\nFor andre handler biblioteket først og fremmest om lighed.\n\n[3]\n\nDet åbne bibliotek har dog også skabt nye problemer.\n\n[4]\n\nHvad bringer fremtiden så?\n\n[5]",
+       "paragraphs": {
+        "A": "Flere steder har personalet måttet håndtere uro om aftenen, når de selvbetjente åbningstider gør, at der ikke er ansatte til stede. Nogle biblioteker har derfor indført kameraovervågning.",
+        "B": "Kritikerne mener, at arrangementer og caféer tager plads og ressourcer fra det, der burde være vigtigst: at give alle adgang til litteratur og viden. De frygter, at biblioteket bliver et forsamlingshus med bøger som dekoration.",
+        "C": "En tirsdag eftermiddag sidder studerende og læser til eksamen ved de lange borde, en gruppe ældre spiller skak, og i børneafdelingen er der højtlæsning. Biblioteket er blevet et sted, man bruger, ikke kun et sted, man låner.",
+        "D": "Her kan man bruge en computer, få hjælp til digitale ansøgninger og læse aviser uden at betale. For mennesker med få penge eller et lille hjem kan biblioteket være det eneste rolige sted at være.",
+        "E": "Sandsynligvis vil bibliotekerne fortsætte med at være begge dele: et sted for fordybelse og et sted for fællesskab. Udfordringen bliver at finde en balance, så stilheden og samtalen kan eksistere side om side.",
+        "F": "De første folkebiblioteker blev oprettet for at oplyse befolkningen og styrke demokratiet.",
+        "G": "E-bøger kan i dag lånes gennem en app, og mange foretrækker at lytte til lydbøger, mens de cykler eller laver mad."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "key": "C",
+         "reason_en": "Illustrates the people who come for other reasons than borrowing.",
+         "evidence": "blot ikke altid med folk, der vil låne bøger"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "key": "B",
+         "reason_en": "Elaborates the question whether the core task is forgotten.",
+         "evidence": "har glemt sin kerneopgave"
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "key": "D",
+         "reason_en": "'Her' + free access illustrates equality.",
+         "evidence": "først og fremmest om lighed"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "key": "A",
+         "reason_en": "Describes the new problems (unrest during unstaffed hours).",
+         "evidence": "Det åbne bibliotek har dog også skabt nye problemer."
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "key": "E",
+         "reason_en": "Answers the question about the future.",
+         "evidence": "Hvad bringer fremtiden så?"
+        }
+       ],
+       "unused_options": [
+        "F",
+        "G"
+       ]
+      },
+      {
+       "id": "3",
+       "type": "cloze4",
+       "instructions_da": "Læs teksten. Vælg det ord, der passer bedst i hvert hul.",
+       "title": "Ud i naturen",
+       "text": "Friluftsliv har i de senere år fået en [1] i Danmark. Flere end før overnatter i shelter, går lange ture eller bader i havet om vinteren. Mange forklarer, at de søger naturen for at [2] af fra en travl og digital hverdag.\n\nOgså sundhedsvæsenet har fået øjnene op for naturens [3]. Nogle kommuner tilbyder forløb, hvor mennesker med stress mødes i skoven og arbejder med enkle opgaver under [4] af en terapeut. Deltagerne [5] ofte, at de sover bedre og har mere overskud.\n\nDen stigende interesse har dog en bagside. I populære områder bliver stierne slidt, og affald efterlades i naturen. Derfor [6] myndighederne de besøgende til at følge reglerne og tage hensyn til dyr og planter. Man må fx ikke tænde bål uden for de anviste pladser, og hunde skal [7] i snor i mange skove.\n\nNaturen er en fælles ressource, og den skal kunne [8] af de kommende generationer.",
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "options": {
+          "A": "revision",
+          "B": "resignation",
+          "C": "reservation",
+          "D": "renæssance"
+         },
+         "key": "D",
+         "answer": "renæssance",
+         "reason_en": "'Få en renæssance' = enjoy a revival.",
+         "evidence": "Flere end før overnatter i shelter"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "options": {
+          "A": "holde",
+          "B": "tage",
+          "C": "falde",
+          "D": "koble"
+         },
+         "key": "D",
+         "answer": "koble",
+         "reason_en": "Idiom 'koble af' = unwind (from).",
+         "evidence": "af fra en travl og digital hverdag"
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "options": {
+          "A": "beliggenhed",
+          "B": "betydning",
+          "C": "bevidsthed",
+          "D": "befolkning"
+         },
+         "key": "B",
+         "answer": "betydning",
+         "reason_en": "The health effect/importance of nature.",
+         "evidence": "Også sundhedsvæsenet har fået øjnene op"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "options": {
+          "A": "vejledning",
+          "B": "vedligeholdelse",
+          "C": "vedtægt",
+          "D": "verdenskrig"
+         },
+         "key": "A",
+         "answer": "vejledning",
+         "reason_en": "'Under vejledning af' = guided by.",
+         "evidence": "af en terapeut"
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "options": {
+          "A": "forbyder",
+          "B": "forlanger",
+          "C": "fortæller",
+          "D": "forhindrer"
+         },
+         "key": "C",
+         "answer": "fortæller",
+         "reason_en": "Verb of reporting with an 'at'-clause.",
+         "evidence": "at de sover bedre"
+        },
+        {
+         "n": 6,
+         "q": "[6]",
+         "options": {
+          "A": "oplyser",
+          "B": "opdager",
+          "C": "opfordrer",
+          "D": "opfinder"
+         },
+         "key": "C",
+         "answer": "opfordrer",
+         "reason_en": "'Opfordre nogen til at' = urge someone to.",
+         "evidence": "de besøgende til at følge reglerne"
+        },
+        {
+         "n": 7,
+         "q": "[7]",
+         "options": {
+          "A": "fodres",
+          "B": "føres",
+          "C": "fanges",
+          "D": "fældes"
+         },
+         "key": "B",
+         "answer": "føres",
+         "reason_en": "'Hunde skal føres i snor' = dogs must be kept on a leash.",
+         "evidence": "i snor i mange skove"
+        },
+        {
+         "n": 8,
+         "q": "[8]",
+         "options": {
+          "A": "nydes",
+          "B": "nedlægges",
+          "C": "nægtes",
+          "D": "nævnes"
+         },
+         "key": "A",
+         "answer": "nydes",
+         "reason_en": "Passive 'kunne nydes af' = be enjoyed by.",
+         "evidence": "af de kommende generationer"
+        }
+       ]
+      }
+     ]
+    },
+    "writing": {
+     "official_time_min": 150,
+     "part_1": {
+      "type": "informal_email",
+      "min_words": null,
+      "prompt_da": "Din veninde Sofia har fået sit første job på en dansk arbejdsplads. Hun skriver: »Jeg er lidt nervøs. Hvordan er tonen på en dansk arbejdsplads? Hvad skal jeg være opmærksom på de første uger?« Skriv en mail til Sofia, hvor du lykønsker hende, fortæller om dine egne erfaringer og giver hende gode råd.",
+      "content_points": [
+       "lykønskning",
+       "tonen på arbejdspladsen",
+       "egne erfaringer",
+       "råd til de første uger"
+      ],
+      "model_just_pass": "Kære Sofia\n\nTillykke med det nye job! Det er rigtig flot.\n\nDu skal ikke være nervøs. På de fleste danske arbejdspladser er tonen ret uformel. Man siger du til alle, også til chefen, og folk laver tit sjov med hinanden.\n\nDa jeg startede på mit arbejde, var jeg meget stille de første uger. Jeg turde ikke spørge om noget. Det var en fejl, for mine kolleger ville gerne hjælpe.\n\nMit råd er, at du spørger, når du er i tvivl. Det er også en god idé at spise frokost sammen med kollegerne og være med til fredagsbar, hvis der er en. Og husk at komme til tiden – det er vigtigt i Danmark.\n\nHeld og lykke! Ring, hvis du vil snakke.\n\nKnus\nAmira",
+      "model_strong": "Kære Sofia\n\nKæmpe tillykke med jobbet – det har du virkelig fortjent efter alle de ansøgninger!\n\nJeg kan godt forstå, at du er nervøs, men du skal nok klare dig. Tonen på danske arbejdspladser er typisk uformel og flad: Man siger du til direktøren, og der bliver ofte joket i frokostpausen. Lad dig dog ikke snyde af den afslappede stemning – der forventes stadig, at man overholder aftaler og selv tager initiativ.\n\nDa jeg startede i mit første job, holdt jeg mig meget for mig selv, fordi jeg var bange for at sige noget forkert. Bagefter fandt jeg ud af, at kollegerne havde opfattet mig som lidt reserveret. Det lærte mig, at man skal vise lidt af sig selv for at blive en del af fællesskabet.\n\nSå mine råd er: Stil spørgsmål, også dem, du synes er dumme. Spis frokost med de andre, og tag med til de sociale arrangementer, selvom du er træt. Og vær ikke bange for at sige din mening på møderne – det bliver ofte værdsat.\n\nSkal vi ikke tage en kop kaffe efter din første uge, så du kan fortælle, hvordan det går?\n\nKærlig hilsen\nAmira",
+      "criteria_notes_en": {
+       "just_pass": "All points addressed in clear, simple language; appropriate informal register.",
+       "strong": "Idiomatic (Lad dig ikke snyde af, holdt mig for mig selv), reflective anecdote, nuanced advice; natural informal close."
+      }
+     },
+     "part_2": {
+      "type": "coherent_text",
+      "min_words": 200,
+      "choose_one": true,
+      "gate_note_en": "Part 2 must be passed to get 02 or more in writing (official rule).",
+      "tasks": {
+       "A": {
+        "prompt_da": "Figuren viser, hvordan medarbejderne i virksomheden Nordlys holdt sommerferie i 2019 og 2025 (fiktive tal). Skriv en sammenhængende tekst, hvor du beskriver udviklingen, giver mulige forklaringer og vurderer udviklingen. Skriv mindst 200 ord.",
+        "chart": {
+         "title": "Sommerferie blandt medarbejdere i Nordlys (fiktive tal, %)",
+         "categories": [
+          "Flyrejse til udlandet",
+          "Ferie i Danmark",
+          "Bil/tog til nabolande",
+          "Ingen rejse"
+         ],
+         "series": {
+          "2019": [
+           48,
+           27,
+           15,
+           10
+          ],
+          "2025": [
+           36,
+           34,
+           20,
+           10
+          ]
+         }
+        },
+        "model_just_pass": "Figuren viser, hvordan medarbejderne i virksomheden Nordlys holdt sommerferie i 2019 og i 2025. Tallene er fiktive og i procent.\n\nI 2019 rejste 48 procent med fly til udlandet. I 2025 var det kun 36 procent. Ferie i Danmark steg fra 27 til 34 procent, og flere tog også bil eller tog til nabolandene, nemlig 20 procent mod 15 procent. Andelen, der ikke rejste, var den samme, 10 procent.\n\nDer kan være flere grunde til udviklingen. Flyrejser er måske blevet dyrere. Mange tænker også mere på klimaet og vil ikke flyve så meget. Desuden har mange fundet ud af, at Danmark har gode strande og hyggelige byer, og at man ikke behøver at rejse langt for at få en god ferie. Måske har nogle også købt et sommerhus eller en campingvogn, som de bruger hvert år.\n\nJeg synes, udviklingen er god. Når færre flyver, bliver der mindre CO2. Det er også godt for de danske turiststeder, at flere holder ferie her. Men vejret i Danmark er usikkert, og nogle familier vil gerne have sol og varme. Derfor tror jeg ikke, at flyrejserne forsvinder. Desuden er det vigtigt at huske, at tallene kun kommer fra én virksomhed.\n\nAlt i alt viser figuren, at ferievanerne ændrer sig, og jeg synes, det er positivt.",
+        "model_strong": "Figuren sammenligner medarbejdernes sommerferievaner i virksomheden Nordlys i 2019 og 2025. Den tydeligste tendens er, at flyrejser til udlandet er gået markant tilbage – fra 48 til 36 procent – mens ferie i Danmark er steget fra 27 til 34 procent. Også rejser med bil eller tog til nabolandene er blevet mere udbredte (fra 15 til 20 procent), hvorimod andelen, der slet ikke rejser, er uændret på 10 procent.\n\nDer kan være flere forklaringer på forskydningen. Klimadebatten har givet mange en dårlig samvittighed over at flyve, og en del har formentlig valgt at holde ferie tættere på hjemmet af den grund. Økonomiske forhold kan også have spillet ind, idet stigende priser gør en udlandsrejse dyr for en børnefamilie. Endelig kan man forestille sig, at erfaringerne fra perioder med rejserestriktioner fik nogle til at opdage, hvad Danmark og nabolandene har at byde på.\n\nEfter min mening er udviklingen overvejende positiv. Kortere rejser belaster klimaet mindre, og turismen i Danmark skaber arbejdspladser i yderområderne. Man skal dog være varsom med at drage for vidtrækkende konklusioner: Tallene stammer fra én virksomhed og siger ikke nødvendigvis noget om befolkningen som helhed. Desuden er det bemærkelsesværdigt, at hver tiende medarbejder ikke rejser overhovedet – det kunne tyde på, at ferie for nogle er et spørgsmål om økonomi snarere end om valg.\n\nSamlet set peger figuren på en mere lokal og klimabevidst feriekultur, men billedet er mere nuanceret, end det ser ud ved første øjekast.",
+        "criteria_notes_en": {
+         "just_pass": "Accurate description, simple causes, short opinion; ~240 words.",
+         "strong": "Comparative precision (hvorimod, uændret), causal hedging (formentlig, idet), source criticism (only one company), nuanced conclusion; ~320 words."
+        }
+       },
+       "B": {
+        "prompt_da": "Læs de to udsagn: 1) »Alle unge bør tage et sabbatår, før de begynder at studere.« 2) »Et sabbatår er spild af tid – de unge bør komme hurtigt i gang med uddannelse.« Skriv en sammenhængende tekst, hvor du kort beskriver, hvad et sabbatår er, kommenterer udsagnene og giver din egen vurdering. Vurderingen skal fylde mindst halvdelen af teksten. Skriv mindst 200 ord.",
+        "model_just_pass": "Et sabbatår er et år, hvor unge holder pause fra uddannelse, ofte efter gymnasiet. Mange arbejder og sparer penge sammen, og bagefter rejser de måske eller laver frivilligt arbejde.\n\nDet første udsagn siger, at alle unge bør tage et sabbatår. Det andet siger, at det er spild af tid. Jeg er ikke helt enig i nogen af dem.\n\nEfter min mening er et sabbatår godt for nogle unge, men ikke for alle. Hvis man er træt efter mange år i skolen, eller hvis man ikke ved, hvad man vil studere, kan et år med arbejde give ro og nye erfaringer. Man lærer at tage ansvar og at klare sig selv, og man kommer måske til at vælge den rigtige uddannelse. Man kan også bruge året på at tjene penge til studiet, så man ikke skal arbejde så meget ved siden af.\n\nMen hvis man allerede ved, hvad man vil, er der ingen grund til at vente. Nogle unge mister også lysten til at læse, hvis de har været væk fra skolen for længe. Desuden bliver man ældre, før man er færdig og kan få et job.\n\nDerfor mener jeg, at det skal være de unges eget valg. Forældre og lærere kan give råd, men man skal ikke tvinge alle til det samme.",
+        "model_strong": "Et sabbatår betegner en periode – typisk et år – hvor unge efter en ungdomsuddannelse holder pause, inden de søger videre. Mange bruger tiden på at arbejde, rejse eller lave frivilligt arbejde, og ifølge debattørerne er det enten en værdifuld modningsproces eller en unødig forsinkelse.\n\nBegge udsagn er efter min opfattelse for kategoriske. Det første forudsætter, at alle unge har samme behov, mens det andet overser, at modenhed og motivation ikke kan måles i antal år på skolebænken.\n\nMin egen vurdering er, at et sabbatår kan være en god investering, men kun hvis det bruges aktivt. For den unge, der er i tvivl om sit uddannelsesvalg, kan et år på arbejdsmarkedet give et realistisk billede af forskellige fag og dermed mindske risikoen for at falde fra studiet senere. Erfaring fra et job eller et ophold i udlandet styrker desuden selvstændigheden og evnen til at samarbejde, hvilket universiteterne og arbejdsgiverne efterspørger.\n\nOmvendt kan et sabbatår uden mål let udvikle sig til to eller tre, og nogle unge har svært ved at finde tilbage til studierytmen. For dem, der allerede brænder for et bestemt fag, er der heller ingen grund til at udskyde drømmen.\n\nKonklusionen må derfor være, at sabbatåret hverken er en ret eller en pligt, men et redskab. Samfundet bør ikke presse de unge i den ene eller den anden retning, men hjælpe dem til at træffe et velovervejet valg.",
+        "criteria_notes_en": {
+         "just_pass": "Defines the term, comments on both statements, balanced personal view > half; ~230 words.",
+         "strong": "Critical stance on both claims (for kategoriske), conditional reasoning, counter-argument (Omvendt), memorable conclusion; ~300 words."
+        }
+       }
+      }
+     }
+    },
+    "oral": {
+     "format": "Mundtlig kommunikation, 2 delprøver; lytteforståelse indgår i den mundtlige del (BEK 1627/2024). Individuel prøve, ca. 15 min. Delprøve 1: oplæg om et emne, man får 5 hverdage før (ca. 2 min) + samtale (ca. 2½ min). Delprøve 2: samtale om et uforberedt emne med billeder (ca. 10 sek. til at se billederne), ca. 5 min.",
+     "part_1_prepared": {
+      "topic_da": "Balance mellem arbejdsliv og fritid",
+      "model_presentation_da": "Mit emne er balancen mellem arbejdsliv og fritid. Jeg vil først forklare, hvorfor emnet er aktuelt, derefter fortælle om mine egne erfaringer og til sidst komme med nogle forslag.\n\nMange taler i dag om stress, og flere og flere oplever, at grænsen mellem arbejde og fritid er blevet utydelig. Når man kan læse arbejdsmails på telefonen om aftenen, er det svært at holde fri.\n\nJeg har selv oplevet det. Da jeg begyndte i mit nuværende job, svarede jeg på mails, til jeg gik i seng, fordi jeg gerne ville vise, at jeg var engageret. Efter et halvt år var jeg udmattet. Min leder foreslog, at jeg slukkede for notifikationerne efter kl. 17, og det har gjort en stor forskel.\n\nJeg synes, ansvaret ligger både hos den enkelte og hos arbejdspladsen. Den enkelte skal lære at sige fra, men ledelsen skal også gå forrest og ikke forvente svar uden for arbejdstiden. Nogle virksomheder har indført mailfri weekender, og det synes jeg er en god idé.\n\nAfslutningsvis vil jeg sige, at en god balance ikke kun er godt for medarbejderne, men også for virksomhederne, fordi udhvilede medarbejdere arbejder bedre.",
+      "examiner_questions": [
+       {
+        "q": "Hvad gør du selv for at koble af?",
+        "model_da": "Jeg løber to gange om ugen, og om søndagen laver jeg mad sammen med min familie uden telefoner på bordet."
+       },
+       {
+        "q": "Er balancen anderledes i Danmark end i dit hjemland?",
+        "model_da": "Ja, i mit hjemland arbejdede man længere dage, og det var almindeligt at blive på kontoret til kl. 19. Her går mange hjem kl. 16 for at hente børn, og det er accepteret."
+       },
+       {
+        "q": "Bør det være lovpligtigt at slukke for arbejdsmails om aftenen?",
+        "model_da": "Det er jeg i tvivl om. Nogle job kræver fleksibilitet. Jeg tror, det er bedre, at virksomhederne laver deres egne klare regler."
+       }
+      ]
+     },
+     "part_2_unprepared": {
+      "topic_da": "Sport og sundhed",
+      "pictures_da": [
+       "Billede 1: Et motionsløb med tusindvis af deltagere i en storby.",
+       "Billede 2: En ældre kvinde laver styrketræning med en fysioterapeut.",
+       "Billede 3: En dreng sidder med en spillekonsol, mens solen skinner udenfor."
+      ],
+      "model_answer_da": "Billederne handler om sport og sundhed fra forskellige vinkler. Det første billede viser et stort motionsløb, hvor tusindvis af mennesker løber gennem byen. Det giver et indtryk af, at motion også er en social begivenhed. Det andet billede viser en ældre kvinde, der træner med en fysioterapeut – det minder os om, at træning er vigtig i alle aldre, måske især når man bliver ældre. Det tredje billede er en kontrast: En dreng sidder indenfor med en spillekonsol, selvom det er godt vejr.\n\nJeg synes, billederne viser et paradoks i samfundet. På den ene side har mange aldrig været mere optaget af motion og sund livsstil. På den anden side bevæger mange børn og unge sig for lidt.\n\nSelv cykler jeg på arbejde hver dag, og det er min vigtigste motion. Jeg tror, det er lettere at være aktiv, når motionen er en del af hverdagen, end når man skal finde tid til et fitnesscenter.\n\nHvis jeg skulle give et råd til forældre, ville det være at være gode rollemodeller – børn gør, som vi gør, ikke som vi siger.",
+      "examiner_questions": [
+       {
+        "q": "Hvem har ansvaret for, at børn bevæger sig nok?",
+        "model_da": "Først og fremmest forældrene, men skolen kan også hjælpe, fx med daglig bevægelse i undervisningen og aktive frikvarterer."
+       },
+       {
+        "q": "Kan computerspil have positive sider?",
+        "model_da": "Ja, nogle spil træner samarbejde og problemløsning, og man kan få venner. Det handler om at finde en balance."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "PD3-M3",
+    "reading_1": {
+     "official_time_min": 25,
+     "type": "scan_match",
+     "instructions_da": "Læs spørgsmålene, og find hurtigt den tekst (A–F), hvor svaret står. Den samme tekst kan bruges flere gange.",
+     "title": "Kunstig intelligens på arbejdspladsen – seks erfaringer",
+     "texts": {
+      "A": "Landmand: Droner med kameraer flyver over mine marker og viser, hvor planterne mangler næring. Så kan jeg gøde præcis der, hvor der er behov, i stedet for over hele marken. Det sparer penge og er bedre for vandmiljøet. Udstyret var dyrt, men efter tre sæsoner har det tjent sig ind.",
+      "B": "Advokat: Vi bruger et AI-værktøj til at gennemgå store mængder kontrakter. Det, der før tog en medarbejder en uge, tager nu en eftermiddag. Men værktøjet laver fejl, og derfor gennemlæser en jurist altid resultatet. Vores kunder skal kunne stole på, at det er et menneske, der står inde for rådgivningen. Det største problem er faktisk fortroligheden: Vi må aldrig lægge klienternes oplysninger ind i en tjeneste, hvor vi ikke ved, hvor data ender.",
+      "C": "Grafisk designer: Som selvstændig har jeg mærket konkurrencen. Nogle kunder laver nu selv logoer med billedgeneratorer og betaler mig kun for at rette dem til. Jeg har valgt at specialisere mig i rådgivning om visuel identitet, hvor erfaring og forståelse for kundens behov betyder mere end hastighed. Det har faktisk givet mig mere interessante opgaver.",
+      "D": "Gymnasielærer: Da eleverne begyndte at bruge chatbots til deres opgaver, var vores første reaktion at forbyde dem. I dag har vi ændret strategi. Eleverne skriver nu en del af opgaven i timerne, og vi lærer dem at stille kritiske spørgsmål til de svar, maskinen giver. Mundtlige prøver har fået en større rolle, fordi man her kan høre, om eleven selv forstår stoffet.",
+      "E": "Faglig konsulent: Vi får flere henvendelser fra medlemmer, der er usikre på, hvordan deres job vil udvikle sig. Vores holdning er, at medarbejderne skal inddrages, før nye systemer bliver indført, og at virksomhederne skal tilbyde efteruddannelse. Teknologien må ikke bruges til at overvåge medarbejderne i det skjulte.",
+      "F": "Sygeplejerske: På vores afdeling hjælper et system med at planlægge vagter og forudsige, hvornår der kommer mange patienter. Det har gjort planlægningen mere retfærdig, fordi alle kan se, hvordan vagterne fordeles. Jeg var bange for, at teknologien skulle erstatte omsorgen, men det er det modsatte – vi bruger mindre tid på papirarbejde og mere tid ved sengen."
+     },
+     "items": [
+      {
+       "n": 1,
+       "q": "I hvilken tekst nævnes et problem med beskyttelse af oplysninger?",
+       "key": "B",
+       "reason_en": "Confidentiality of client data is the biggest problem.",
+       "evidence": "Det største problem er faktisk fortroligheden"
+      },
+      {
+       "n": 2,
+       "q": "I hvilken tekst har teknologien givet mere tid til kerneopgaven?",
+       "key": "F",
+       "reason_en": "Less paperwork, more time at the bedside.",
+       "evidence": "mere tid ved sengen"
+      },
+      {
+       "n": 3,
+       "q": "I hvilken tekst har man ændret holdning fra forbud til undervisning?",
+       "key": "D",
+       "reason_en": "From banning chatbots to teaching critical use.",
+       "evidence": "I dag har vi ændret strategi"
+      },
+      {
+       "n": 4,
+       "q": "I hvilken tekst har en person ændret sin forretning på grund af konkurrence?",
+       "key": "C",
+       "reason_en": "Specialised in advice on visual identity.",
+       "evidence": "Jeg har valgt at specialisere mig"
+      },
+      {
+       "n": 5,
+       "q": "I hvilken tekst kræves det, at medarbejderne bliver hørt?",
+       "key": "E",
+       "reason_en": "Employees must be involved before new systems.",
+       "evidence": "medarbejderne skal inddrages"
+      },
+      {
+       "n": 6,
+       "q": "I hvilken tekst er en investering betalt tilbage?",
+       "key": "A",
+       "reason_en": "The equipment has paid for itself after three seasons.",
+       "evidence": "har det tjent sig ind"
+      },
+      {
+       "n": 7,
+       "q": "I hvilken tekst kontrolleres maskinens arbejde altid af en fagperson?",
+       "key": "B",
+       "reason_en": "A lawyer always checks the result.",
+       "evidence": "gennemlæser en jurist altid resultatet"
+      },
+      {
+       "n": 8,
+       "q": "I hvilken tekst nævnes en fordel for miljøet?",
+       "key": "A",
+       "reason_en": "Precise fertilising is better for the water environment.",
+       "evidence": "bedre for vandmiljøet"
+      },
+      {
+       "n": 9,
+       "q": "I hvilken tekst er en prøveform blevet vigtigere?",
+       "key": "D",
+       "reason_en": "Oral exams have a bigger role.",
+       "evidence": "Mundtlige prøver har fået en større rolle"
+      },
+      {
+       "n": 10,
+       "q": "I hvilken tekst bruges teknologien til at forudsige travlhed?",
+       "key": "F",
+       "reason_en": "Forecasting when many patients will come.",
+       "evidence": "forudsige, hvornår der kommer mange patienter"
+      },
+      {
+       "n": 11,
+       "q": "I hvilken tekst advares der mod hemmelig kontrol?",
+       "key": "E",
+       "reason_en": "Technology must not be used for covert monitoring.",
+       "evidence": "overvåge medarbejderne i det skjulte"
+      },
+      {
+       "n": 12,
+       "q": "I hvilken tekst betaler nogle kunder nu kun for en mindre del af arbejdet?",
+       "key": "C",
+       "reason_en": "Clients pay only for touching up AI-made logos.",
+       "evidence": "betaler mig kun for at rette dem til"
+      },
+      {
+       "n": 13,
+       "q": "I hvilken tekst er en opgave blevet meget hurtigere?",
+       "key": "B",
+       "reason_en": "A week's work now takes an afternoon.",
+       "evidence": "tager nu en eftermiddag"
+      },
+      {
+       "n": 14,
+       "q": "I hvilken tekst opfordres arbejdsgivere til at tilbyde nye kompetencer?",
+       "key": "E",
+       "reason_en": "Companies must offer further training.",
+       "evidence": "tilbyde efteruddannelse"
+      },
+      {
+       "n": 15,
+       "q": "I hvilken tekst er en frygt blevet gjort til skamme?",
+       "key": "F",
+       "reason_en": "She feared technology would replace care – the opposite happened.",
+       "evidence": "det er det modsatte"
+      }
+     ],
+     "unused_options": []
+    },
+    "reading_2_and_3": {
+     "official_time_min": 65,
+     "note": "Læseforståelse 2 og 3 har samlet 65 minutter.",
+     "tasks": [
+      {
+       "id": "2",
+       "type": "mcq3",
+       "instructions_da": "Læs artiklen, og vælg det rigtige svar.",
+       "title": "Salat fra tiende sal",
+       "text": "I en tidligere lagerhal i udkanten af en dansk provinsby vokser salat og krydderurter i hylder, der når op til loftet. Der er ingen sol og ingen jord; i stedet får planterne lys fra LED-lamper og næring gennem vand. Vertikale farme som denne bliver ofte fremhævet som en del af løsningen på fremtidens fødevareudfordringer.\n\nFordelene er tydelige. Produktionen bruger langt mindre vand end traditionelt landbrug, fordi vandet genbruges, og der er ikke behov for sprøjtemidler, da planterne vokser i et lukket miljø. Desuden kan farmene placeres tæt på forbrugerne, så transporten bliver kortere.\n\nAlligevel er der grund til at holde begejstringen i ave. Lamperne og klimaanlæggene bruger store mængder strøm, og regnestykket afhænger derfor i høj grad af elprisen. Flere vertikale farme i udlandet er gået konkurs, fordi udgifterne løb løbsk. Hertil kommer, at teknologien indtil videre kun egner sig til planter, der vokser hurtigt og fylder lidt. Korn, kartofler og andre basisafgrøder vil fortsat skulle dyrkes på marken.\n\nLederen af den danske farm er bevidst om begrænsningerne. »Vi kommer ikke til at brødføde verden fra en lagerhal,« siger han. »Men vi kan levere friske grøntsager hele året til restauranter og supermarkeder i nærheden – og vi kan lære noget, som landbruget kan bruge.«",
+       "items": [
+        {
+         "n": 1,
+         "q": "Hvorfor bruger de vertikale farme ingen sprøjtemidler?",
+         "options": {
+          "A": "Fordi det er forbudt i Danmark",
+          "B": "Fordi planterne gror i et lukket miljø",
+          "C": "Fordi planterne gror uden vand"
+         },
+         "key": "B",
+         "answer": "Fordi planterne gror i et lukket miljø",
+         "reason_en": "No pesticides needed in a closed environment.",
+         "evidence": "da planterne vokser i et lukket miljø"
+        },
+        {
+         "n": 2,
+         "q": "Hvad er ifølge artiklen den største økonomiske risiko?",
+         "options": {
+          "A": "Mangel på kvalificeret arbejdskraft",
+          "B": "Lave priser på salat",
+          "C": "Et stort strømforbrug"
+         },
+         "key": "C",
+         "answer": "Et stort strømforbrug",
+         "reason_en": "Lamps and climate systems use a lot of power; costs depend on the electricity price.",
+         "evidence": "regnestykket afhænger derfor i høj grad af elprisen"
+        },
+        {
+         "n": 3,
+         "q": "Hvordan ser lederen på farmens rolle?",
+         "options": {
+          "A": "Som et nyttigt, men begrænset supplement",
+          "B": "Som en erstatning for det traditionelle landbrug",
+          "C": "Som et projekt, der snart må lukke"
+         },
+         "key": "A",
+         "answer": "Som et nyttigt, men begrænset supplement",
+         "reason_en": "He says they won't feed the world but can supply fresh produce and knowledge.",
+         "evidence": "Vi kommer ikke til at brødføde verden fra en lagerhal"
+        }
+       ]
+      },
+      {
+       "id": "2b",
+       "type": "missing_paragraphs",
+       "instructions_da": "Læs teksten. Sæt det rigtige afsnit ind i hvert hul. To afsnit skal ikke bruges.",
+       "title": "Når de ældre flytter sammen",
+       "text": "Bofællesskaber for ældre er blevet populære i Danmark. Ventelisterne er mange steder lange, og nye fællesskaber skyder op både i byerne og på landet.\n\n[1]\n\nIdeen er dog ikke ny.\n\n[2]\n\nForskere, der har fulgt beboerne, peger især på de sociale gevinster.\n\n[3]\n\nLivet i et bofællesskab er imidlertid ikke for alle.\n\n[4]\n\nFor kommunerne er bofællesskaberne interessante af en anden grund.\n\n[5]",
+       "paragraphs": {
+        "A": "Når ældre hjælper hinanden, kan det udskyde behovet for hjemmehjælp, og når de flytter fra store huse, bliver der plads til børnefamilierne.",
+        "B": "Man skal kunne lide at deltage i fællesmøder og acceptere, at beslutninger træffes i fællesskab. Nogle oplever, at det kan være svært at trække sig, når de har brug for ro.",
+        "C": "Nogle beboere tager på krydstogt hvert år og lejer deres lejlighed ud imens.",
+        "D": "Mange bofællesskaber har en stor fælles køkkenhave med drivhus.",
+        "E": "Beboerne har oftere kontakt med andre og føler sig mindre ensomme end jævnaldrende, der bor alene. Små tjenester – en tur til apoteket eller hjælp med en computer – bliver en naturlig del af hverdagen.",
+        "F": "Mange af beboerne fortæller, at de flyttede, mens de stadig var friske. De ville selv vælge deres naboer og deres fremtid i stedet for at vente, til helbredet tvang dem til at flytte.",
+        "G": "Allerede i 1970'erne opstod de første bofællesskaber for familier, inspireret af en tanke om, at hverdagen bliver lettere, når man deler opgaver. Seniorbofællesskaberne bygger videre på den samme idé."
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "key": "F",
+         "reason_en": "Explains why people move in early, following the popularity intro.",
+         "evidence": "Ventelisterne er mange steder lange"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "key": "G",
+         "reason_en": "'Ideen er dog ikke ny' is followed by historical background.",
+         "evidence": "Ideen er dog ikke ny."
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "key": "E",
+         "reason_en": "Describes the social gains researchers point to.",
+         "evidence": "de sociale gevinster"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "key": "B",
+         "reason_en": "Explains why it is not for everyone.",
+         "evidence": "ikke for alle"
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "key": "A",
+         "reason_en": "The municipalities' different (economic) interest.",
+         "evidence": "For kommunerne er bofællesskaberne interessante"
+        }
+       ],
+       "unused_options": [
+        "C",
+        "D"
+       ]
+      },
+      {
+       "id": "3",
+       "type": "cloze4",
+       "instructions_da": "Læs teksten. Vælg det ord, der passer bedst i hvert hul.",
+       "title": "Cyklen som byens rygrad",
+       "text": "I mange danske byer er cyklen ikke blot et transportmiddel, men en [1] del af bylivet. Det skyldes ikke kun den flade natur, men i høj grad politiske [2], der gennem årtier har prioriteret cykelstier og grønne bølger.\n\nByplanlæggere fra hele verden kommer på [3] for at se, hvordan cyklisterne bevæger sig sikkert gennem myldretiden. Mange bliver [4] over, at så mange forældre transporterer deres børn på ladcykel, og at også ældre cykler året rundt.\n\nSuccesen har dog [5] nye problemer. På de travleste strækninger er cykelstierne blevet så fyldte, at der opstår kø og konflikter. Elcykler og løbehjul har [6] hastigheden, og det stiller krav om bredere stier og klarere regler.\n\nFlere eksperter mener, at løsningen ikke er at [7] cyklisterne, men at give dem mere plads på bekostning af bilerne. Det vil dog kræve politisk mod, for bilisterne vil næppe [8] deres vejbaner uden protester.",
+       "items": [
+        {
+         "n": 1,
+         "q": "[1]",
+         "options": {
+          "A": "nøjagtig",
+          "B": "naturlig",
+          "C": "nøgtern",
+          "D": "nærig"
+         },
+         "key": "B",
+         "answer": "naturlig",
+         "reason_en": "Cycling as a natural part of urban life.",
+         "evidence": "del af bylivet"
+        },
+        {
+         "n": 2,
+         "q": "[2]",
+         "options": {
+          "A": "beslutninger",
+          "B": "beskyldninger",
+          "C": "bestillinger",
+          "D": "bedømmelser"
+         },
+         "key": "A",
+         "answer": "beslutninger",
+         "reason_en": "Political decisions that prioritised bike lanes.",
+         "evidence": "der gennem årtier har prioriteret cykelstier"
+        },
+        {
+         "n": 3,
+         "q": "[3]",
+         "options": {
+          "A": "sygebesøg",
+          "B": "skovtur",
+          "C": "studietur",
+          "D": "rundrejse"
+         },
+         "key": "C",
+         "answer": "studietur",
+         "reason_en": "Planners come on study trips.",
+         "evidence": "for at se, hvordan cyklisterne bevæger sig"
+        },
+        {
+         "n": 4,
+         "q": "[4]",
+         "options": {
+          "A": "overbeviste",
+          "B": "overvældede",
+          "C": "overlegne",
+          "D": "overraskede"
+         },
+         "key": "D",
+         "answer": "overraskede",
+         "reason_en": "'Blive overrasket over' = be surprised by.",
+         "evidence": "over, at så mange forældre transporterer"
+        },
+        {
+         "n": 5,
+         "q": "[5]",
+         "options": {
+          "A": "skubbet",
+          "B": "skiftet",
+          "C": "skjult",
+          "D": "skabt"
+         },
+         "key": "D",
+         "answer": "skabt",
+         "reason_en": "Success has created new problems.",
+         "evidence": "nye problemer"
+        },
+        {
+         "n": 6,
+         "q": "[6]",
+         "options": {
+          "A": "åbnet",
+          "B": "øget",
+          "C": "ødelagt",
+          "D": "ønsket"
+         },
+         "key": "B",
+         "answer": "øget",
+         "reason_en": "E-bikes have increased speed.",
+         "evidence": "hastigheden"
+        },
+        {
+         "n": 7,
+         "q": "[7]",
+         "options": {
+          "A": "beklage",
+          "B": "begejstre",
+          "C": "begrænse",
+          "D": "befri"
+         },
+         "key": "C",
+         "answer": "begrænse",
+         "reason_en": "Not to restrict cyclists but give them space.",
+         "evidence": "men at give dem mere plads"
+        },
+        {
+         "n": 8,
+         "q": "[8]",
+         "options": {
+          "A": "afgive",
+          "B": "affinde",
+          "C": "afslutte",
+          "D": "afprøve"
+         },
+         "key": "A",
+         "answer": "afgive",
+         "reason_en": "'Afgive vejbaner' = give up lanes.",
+         "evidence": "deres vejbaner uden protester"
+        }
+       ]
+      }
+     ]
+    },
+    "writing": {
+     "official_time_min": 150,
+     "part_1": {
+      "type": "informal_email",
+      "min_words": null,
+      "prompt_da": "Din ven Peter skriver: »Min kæreste og jeg overvejer at flytte fra lejligheden i byen til et hus på landet. Hvad synes du? Du har jo selv prøvet begge dele.« Skriv en mail til Peter, hvor du fortæller om dine erfaringer, nævner fordele og ulemper og giver ham et råd.",
+      "content_points": [
+       "egne erfaringer",
+       "fordele",
+       "ulemper",
+       "råd"
+      ],
+      "model_just_pass": "Hej Peter\n\nTak for din mail. Det er en stor beslutning!\n\nJeg boede i København i fem år, og nu har vi boet på landet i to år. Det er meget forskelligt.\n\nDet bedste ved landet er roen og naturen. Vi har en stor have, og børnene kan lege udenfor. Huset var også billigere end en lejlighed i byen.\n\nMen der er også ulemper. Vi skal køre i bil til alt, og bussen kører ikke så tit. Jeg savner også caféerne og mine venner i byen.\n\nMit råd er, at I lejer et sommerhus i området i en måned, før I køber. Så kan I se, om I kan lide det.\n\nHilsen\nYasmin",
+      "model_strong": "Kære Peter\n\nHvor spændende – og hvor svært! Jeg kan godt huske, hvor mange gange vi vendte spørgsmålet, før vi tog springet.\n\nSom du ved, boede vi i fem år på Vesterbro, inden vi flyttede til et gammelt bindingsværkshus på Midtsjælland. Det, jeg sætter mest pris på i dag, er roen. Om morgenen drikker jeg kaffe i haven og hører kun fuglene, og børnene har plads til at lege, uden at vi skal holde øje med trafikken hele tiden. Økonomisk har det også været en fordel: For prisen af en toværelses i byen fik vi et hus med fire værelser.\n\nJeg skal dog ikke lægge skjul på, at der også er ulemper. Vi er fuldstændig afhængige af bilen, og pendlingen æder en stor del af hverdagen. Desuden kræver et gammelt hus konstant vedligeholdelse, og jeg savner indimellem det spontane byliv – at kunne gå ned og spise på en café uden at planlægge det.\n\nMit bedste råd er at prøve det af, før I beslutter jer. Lej et hus i området i en måned, og kør den daglige tur til arbejde i myldretiden. Så får I et ærligt indtryk af, hvad I siger ja til.\n\nSig til, hvis I vil komme og se, hvordan vi bor!\n\nKærlig hilsen\nYasmin",
+      "criteria_notes_en": {
+       "just_pass": "Clear experience, pros, cons and advice in simple language.",
+       "strong": "Idioms (tage springet, lægge skjul på, æder en stor del af), balanced structure, concrete test advice, warm close."
+      }
+     },
+     "part_2": {
+      "type": "coherent_text",
+      "min_words": 200,
+      "choose_one": true,
+      "gate_note_en": "Part 2 must be passed to get 02 or more in writing (official rule).",
+      "tasks": {
+       "A": {
+        "prompt_da": "Figuren viser, hvor mange timer om ugen husstande i Havnby i gennemsnit så henholdsvis flow-tv og streamingtjenester i 2018 og 2026 (fiktive tal). Skriv en sammenhængende tekst, hvor du beskriver udviklingen, giver mulige forklaringer og vurderer, hvad udviklingen betyder. Skriv mindst 200 ord.",
+        "chart": {
+         "title": "Tv-forbrug pr. husstand pr. uge, Havnby (fiktive tal, timer)",
+         "categories": [
+          "Flow-tv",
+          "Streaming"
+         ],
+         "series": {
+          "2018": [
+           14,
+           6
+          ],
+          "2026": [
+           7,
+           13
+          ]
+         }
+        },
+        "model_just_pass": "Figuren viser, hvor mange timer husstandene i Havnby så flow-tv og streaming om ugen i 2018 og 2026. Tallene er fiktive.\n\nI 2018 så husstandene 14 timer flow-tv om ugen, men i 2026 var det kun 7 timer. Det er en halvering. Streaming steg meget, fra 6 timer til 13 timer. Det samlede forbrug er næsten det samme: 20 timer i 2018 og 20 timer i 2026.\n\nDer kan være flere grunde. Mange har fået hurtigt internet og smart-tv, så det er nemt at streame. På streamingtjenesterne kan man se, hvad man vil, når man vil. Unge ser næsten ikke flow-tv, fordi de bruger mobilen og computeren. Mange tjenester laver også deres egne serier, som man ikke kan se andre steder.\n\nJeg synes, udviklingen både har gode og dårlige sider. Det er godt, at man selv kan bestemme, hvad man ser. Men før samledes familien om de samme programmer, fx nyhederne eller en fodboldkamp. Nu ser alle måske noget forskelligt i hver sit rum. Desuden kan det være dyrt at betale for flere streamingtjenester. Til gengæld behøver man ikke at se reklamer på alle tjenesterne, og det synes mange er en fordel.\n\nAlt i alt tror jeg, at streaming vil blive endnu større, men at flow-tv stadig vil være vigtigt til nyheder og store begivenheder.",
+        "model_strong": "Figuren viser husstandenes gennemsnitlige ugentlige forbrug af henholdsvis flow-tv og streaming i Havnby i 2018 og 2026. Udviklingen er nærmest et spejlbillede: Flow-tv er faldet fra 14 til 7 timer og dermed halveret, mens streaming er mere end fordoblet fra 6 til 13 timer. Bemærkelsesværdigt er det, at det samlede forbrug er stort set uændret på omkring 20 timer.\n\nForskydningen kan forklares på flere måder. Teknologisk er bredbåndsforbindelser og smart-tv blevet standard i de fleste hjem, hvilket har gjort streaming lige så nemt som at tænde for fjernsynet. Samtidig har tjenesterne investeret massivt i egne serier, der kun kan ses hos dem. Endelig har vores forventninger ændret sig: Vi er blevet vant til selv at bestemme, hvad vi ser og hvornår, og den faste sendeplan virker for mange forældet.\n\nUdviklingen har efter min vurdering både demokratiske og sociale konsekvenser. Når færre ser de samme nyhedsudsendelser, mister samfundet en del af sin fælles referenceramme, og det kan gøre det sværere at føre en fælles debat. Hertil kommer, at algoritmerne på streamingtjenesterne har en tendens til at vise os mere af det, vi allerede kan lide. Omvendt giver streaming adgang til et langt større udvalg, herunder film og serier fra hele verden, og det kan udvide horisonten.\n\nSamlet set tyder tallene på, at flow-tv overlever som ramme om de store fælles øjeblikke – valgaftener, landskampe og nytårstaler – mens hverdagens underholdning i stigende grad bliver individuel.",
+        "criteria_notes_en": {
+         "just_pass": "Correct figures, simple causes, a two-sided opinion; ~230 words.",
+         "strong": "Synthesis (spejlbillede, uændret total), layered causes, societal assessment with counter-argument, precise conclusion; ~310 words."
+        }
+       },
+       "B": {
+        "prompt_da": "Læs de to udsagn: 1) »Bilister bør betale for at køre ind i de store byer.« 2) »Byerne tilhører alle – også dem, der er afhængige af bilen.« Skriv en sammenhængende tekst, hvor du kort beskriver problemet med biltrafik i byerne, kommenterer udsagnene og giver din egen vurdering. Vurderingen skal fylde mindst halvdelen af teksten. Skriv mindst 200 ord.",
+        "model_just_pass": "I mange store byer er der meget trafik, især om morgenen og om eftermiddagen. Bilerne forurener, larmer og tager plads, og mange sidder i kø hver dag.\n\nDet første udsagn siger, at bilister skal betale for at køre ind i byen. Det kaldes også betalingsring. Det andet udsagn siger, at byen er for alle, også dem, der har brug for bil.\n\nJeg forstår begge synspunkter. Hvis det koster penge at køre ind i byen, vil flere tage cyklen eller toget, og så bliver luften renere. Pengene kan bruges på bedre busser. Der vil også komme mindre støj, og det bliver mere sikkert at cykle.\n\nMen nogle mennesker kan ikke undvære bilen. Håndværkere skal have værktøj med, og nogle ældre eller handicappede kan ikke cykle. Folk, der bor på landet, har heller ikke altid en god bus. For dem vil en afgift være uretfærdig. Det kan også være svært for familier med små børn, der skal nå både børnehave og arbejde.\n\nMin vurdering er, at en betaling kan være en god idé, men kun hvis der er gode alternativer, og hvis der er undtagelser for dem, der virkelig har brug for bilen. Det vigtigste er, at det bliver nemt og billigt at tage den kollektive trafik. Ellers vil mange bare blive vrede over afgiften.",
+        "model_strong": "Biltrafikken er et af de mest omdiskuterede emner i byudviklingen. I myldretiden sidder tusindvis af pendlere i kø, og trafikken bidrager til luftforurening, støj og CO2-udledning. Samtidig optager parkerede biler en stor del af byens areal, som kunne have været brugt til grønne områder eller legepladser.\n\nDet første udsagn foreslår en økonomisk løsning – en betaling for at køre ind i byen – mens det andet minder os om, at byen er et fælles rum, som ikke bør være forbeholdt dem, der kan cykle.\n\nEfter min mening rummer begge udsagn en del af sandheden, men de udelukker ikke hinanden. Erfaringer fra udlandet viser, at en betalingsordning kan mindske trafikken mærkbart, og det forekommer mig rimeligt, at den, der belaster byens luft og vejnet, også bidrager til regningen. Det afgørende er imidlertid, hvordan provenuet anvendes. Hvis pengene øremærkes til billigere og hyppigere kollektiv trafik samt park-and-ride-anlæg ved bygrænsen, vil afgiften ikke blot være en straf, men en investering.\n\nSamtidig skal man tage det andet udsagn alvorligt. En ensartet afgift rammer skævt: For en håndværker med en varevogn eller en hjemmeplejer, der skal nå mange borgere, er bilen et arbejdsredskab, ikke en luksus. Derfor bør en ordning indeholde undtagelser eller rabatter for erhverv og for borgere med handicap.\n\nKonklusionen er, at en betalingsring kan være et klogt redskab – men kun som en del af en samlet plan, hvor alternativet til bilen er så godt, at flest muligt frivilligt vælger det.",
+        "criteria_notes_en": {
+         "just_pass": "Describes the issue, comments on both statements, conditional opinion > half; ~220 words.",
+         "strong": "Synthesis (udelukker ikke hinanden), policy precision (provenu, øremærkes), fairness argument, strong conditional conclusion; ~320 words."
+        }
+       }
+      }
+     }
+    },
+    "oral": {
+     "format": "Mundtlig kommunikation, 2 delprøver; lytteforståelse indgår i den mundtlige del (BEK 1627/2024). Individuel prøve, ca. 15 min. Delprøve 1: oplæg om et emne, man får 5 hverdage før (ca. 2 min) + samtale (ca. 2½ min). Delprøve 2: samtale om et uforberedt emne med billeder (ca. 10 sek. til at se billederne), ca. 5 min.",
+     "part_1_prepared": {
+      "topic_da": "Uddannelse hele livet",
+      "model_presentation_da": "Mit emne er livslang læring. Jeg vil forklare, hvad begrebet betyder, hvorfor det er blevet vigtigt, og hvad jeg selv har gjort for at lære nyt som voksen.\n\nLivslang læring betyder, at uddannelse ikke stopper, når man er færdig med skolen. Man bliver ved med at lære gennem hele arbejdslivet – på kurser, på arbejdspladsen eller på egen hånd.\n\nDet er blevet vigtigere, fordi arbejdsmarkedet ændrer sig hurtigt. Nye teknologier betyder, at nogle job forsvinder, mens der opstår nye. Hvis man ikke udvikler sig, risikerer man at stå uden job.\n\nJeg har selv oplevet det. Jeg var revisor i mit hjemland, men min uddannelse blev ikke anerkendt fuldt ud i Danmark. Derfor har jeg taget danskuddannelsen og et kursus i dansk regnskab, og i dag arbejder jeg som bogholder. Det har været hårdt at gå i skole igen som 40-årig, men det har også givet mig selvtillid.\n\nJeg mener, at både staten, virksomhederne og den enkelte har et ansvar. Den enkelte skal være åben for at lære, men der skal også være tid og økonomi til det. Afslutningsvis vil jeg sige, at det aldrig er for sent at lære noget nyt.",
+      "examiner_questions": [
+       {
+        "q": "Hvad var det sværeste ved at gå i skole igen?",
+        "model_da": "Det sværeste var at finde tid. Jeg havde både job og to børn, så jeg læste ofte sent om aftenen."
+       },
+       {
+        "q": "Bør arbejdsgivere betale for medarbejdernes efteruddannelse?",
+        "model_da": "Ja, i hvert fald delvist. Det er jo også i virksomhedens interesse, at medarbejderne er opdaterede."
+       },
+       {
+        "q": "Hvad vil du gerne lære i fremtiden?",
+        "model_da": "Jeg vil gerne blive bedre til dataanalyse, fordi meget af bogholderiet bliver automatiseret."
+       }
+      ]
+     },
+     "part_2_unprepared": {
+      "topic_da": "Mad og madvaner",
+      "pictures_da": [
+       "Billede 1: En familie spiser fastfood i bilen.",
+       "Billede 2: En mand dyrker grøntsager i sin kolonihave.",
+       "Billede 3: Et bord med mange retter fra forskellige lande til en fælles spisning i et medborgerhus."
+      ],
+      "model_answer_da": "Billederne viser tre sider af vores forhold til mad. Det første billede viser en familie, der spiser fastfood i bilen – det tyder på travlhed og en hverdag, hvor der ikke er tid til at lave mad. Det andet billede er det modsatte: En mand dyrker selv sine grøntsager og tager sig god tid. På det tredje billede er der en fælles spisning med retter fra mange lande, og det viser, at mad også handler om fællesskab og kultur.\n\nJeg tror, billederne illustrerer en spænding i moderne madvaner. Vi ved mere end nogensinde om sund kost, men mange har ikke tid eller overskud til at følge rådene.\n\nDet tredje billede taler mest til mig. I vores boligområde holder vi fællesspisning en gang om måneden, hvor alle tager en ret med. Det er der, jeg har lært mine naboer at kende, og børnene smager på mad, de ellers aldrig ville prøve.\n\nJeg mener, at fælles måltider er en undervurderet måde at skabe integration på – det er svært at være fremmede, når man har delt et måltid.",
+      "examiner_questions": [
+       {
+        "q": "Hvordan kan man spise sundt, når man har travlt?",
+        "model_da": "Man kan planlægge ugens mad og lave dobbeltportioner, som man fryser ned. Så har man altid noget sundt klar."
+       },
+       {
+        "q": "Har dine madvaner ændret sig, efter du kom til Danmark?",
+        "model_da": "Ja, jeg spiser mere rugbrød og færre varme frokostretter. Til gengæld laver jeg stadig mit hjemlands mad i weekenden."
+       }
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

@@ -59,7 +59,7 @@ export default async function PracticePage() {
         <section key={t.track}>
           <h2 className="text-lg font-semibold text-almi-ink">{t.label}</h2>
           <p className="mt-1 text-sm text-almi-text-muted">
-            {t.goal} — commonly requires {t.requires}. Confirm the current rules with SIRI.
+            {t.goal}: {t.requires}.
           </p>
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {examsByTrack(t.track).map((exam) => (
@@ -72,7 +72,7 @@ export default async function PracticePage() {
       <p className="text-xs text-almi-text-muted">
         Every task here is written from scratch by AlmiDanish. We never copy or reproduce official
         test material. Estimates are for practice only — confirm the exam you need with the official
-        body (SIRI for residency and citizenship).
+        body.
       </p>
     </div>
   );

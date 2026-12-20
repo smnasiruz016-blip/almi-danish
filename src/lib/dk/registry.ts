@@ -4,6 +4,7 @@
 // figures are framed as READINESS estimates, never the official SIRI / Ministry
 // result.
 
+import { CITIZENSHIP_RULE, DECIDES, RESIDENCE_FOUR, RESIDENCE_RULE } from "./exam-facts";
 import type {
   DanishTrack,
   DanishExam,
@@ -32,21 +33,19 @@ export interface ExamMeta {
   mockMinutes: number; // full timed mock duration guidance
 }
 
-// The exams are administered under the Ministry of Immigration and Integration;
-// residency and citizenship applications are handled by SIRI. We never present a
+// The language tests and the knowledge tests are run by SIRI, under the Ministry of Immigration and Integration. The ministry
+// handles citizenship applications and only Folketinget grants citizenship (uim.dk, read 20 Dec 2026). We never present a
 // practice score as an official result from either.
 export const AUTHORITY = {
   ministry: "Ministry of Immigration and Integration",
   agency: "SIRI (Styrelsen for International Rekruttering og Integration)",
 } as const;
 
-// Citizenship / residency framing — hedged on purpose. The rules shift, so we
-// point people to SIRI rather than stating fixed residency years or implying a
-// shortcut.
+// Citizenship / residence framing (RR-489): the rules themselves, from lib/dk/exam-facts.ts, never a shortcut.
 export const CITIZENSHIP_HEDGE =
-  "Danish citizenship commonly requires Prøve i Dansk 3 and the Indfødsretsprøven, alongside residency and other conditions. The rules change over time — confirm the current requirements with SIRI before you plan.";
+  `${CITIZENSHIP_RULE} ${DECIDES} Check the rules for your own case before you plan.`;
 export const RESIDENCE_HEDGE =
-  "Permanent residence commonly requires Prøve i Dansk 2 and the Medborgerskabsprøven, alongside residency, employment and other conditions. Confirm the current rules with SIRI.";
+  `${RESIDENCE_RULE} ${RESIDENCE_FOUR.map((x, i) => `${i + 1}. ${x}`).join(" ")} Check the rules for your own case on nyidanmark.dk.`;
 
 // Per-skill readiness thresholds (honest). The exams are pass/fail against
 // official criteria; we show a per-skill readiness band as an estimate, clearly
@@ -64,45 +63,46 @@ export const SKILL_LABELS: Record<DanishSkill, { da: string; en: string }> = {
   KNOWLEDGE: { da: "Samfundskundskab", en: "Knowledge" },
 };
 
-// Track A — Prøve i Dansk ladder. Prøve i Dansk 3 (citizenship, B1–B2) is the
-// lead hook: it is the language exam commonly required for Danish citizenship.
+// Track A — Prøve i Dansk ladder. Prøve i Dansk 3 (citizenship, B2) is the
+// lead hook: it is the language exam normally required for Danish citizenship.
+// RR-489: `skills` is what we let people PRACTISE. The official tests have three parts (reading, writing, oral); our
+// LISTENING drills prepare for the oral test and every page that lists them says so (LISTENING_DRILLS in exam-facts.ts).
 // The Indfødsretsprøven (Danish society knowledge) is required in addition to it.
 export const LANGUAGE_EXAMS: ExamMeta[] = [
   {
-    exam: "PD1", track: "GETTING_STARTED", slug: "prove-i-dansk-1", name: "Prøve i Dansk 1", cefr: "A1–A2",
-    blurb: "The first step on the Prøve i Dansk ladder — everyday Danish for work and family life.",
+    exam: "PD1", track: "GETTING_STARTED", slug: "prove-i-dansk-1", name: "Prøve i Dansk 1", cefr: "A1 / A2+",
+    blurb: "The first step on the Prøve i Dansk ladder: A1 in the written parts, A2+ in the oral test. Everyday Danish for work and family life.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 150,
   },
   {
-    exam: "PD2", track: "PERMANENT_RESIDENCE", slug: "prove-i-dansk-2", name: "Prøve i Dansk 2", cefr: "A2–B1",
-    blurb: "The A2–B1 Danish exam commonly required for permanent residence — Reading, Listening, Written Presentation and Speaking.",
+    exam: "PD2", track: "PERMANENT_RESIDENCE", slug: "prove-i-dansk-2", name: "Prøve i Dansk 2", cefr: "B1 / B1+",
+    blurb: "The Danish test for permanent residence: B1 in reading and writing, B1+ in the oral test. Three parts: reading, writing and oral.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 180,
   },
   {
-    exam: "PD3", track: "CITIZENSHIP", slug: "prove-i-dansk-3", name: "Prøve i Dansk 3", cefr: "B1–B2", goalCefr: "B2",
-    blurb: "The B2 Danish exam commonly required for Danish citizenship — Reading, Listening, Written Presentation and Speaking.",
+    exam: "PD3", track: "CITIZENSHIP", slug: "prove-i-dansk-3", name: "Prøve i Dansk 3", cefr: "B2", goalCefr: "B2",
+    blurb: "The Danish test normally required for Danish citizenship: B2 in every part. Three parts: reading, writing and oral.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], lead: true, mockMinutes: 240,
   },
   {
     exam: "STUDIEPROVEN", track: "UNIVERSITY", slug: "studieproven", name: "Studieprøven", cefr: "C1",
-    blurb: "The advanced (≈C1) Danish exam for admission to Danish-taught university programmes.",
+    blurb: "The C1 Danish test for admission to Danish-taught university programmes. Three parts: reading, writing and oral, and you need at least 02 in each.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 300,
   },
 ];
 
 // Track B — Danish society / active-citizenship knowledge tests. Multiple-choice,
 // not language proficiency. Indfødsretsprøven is required for citizenship in
-// addition to Prøve i Dansk 3; Medborgerskabsprøven is the permanent-residence /
-// active-citizenship knowledge test.
+// addition to Prøve i Dansk 3; Medborgerskabsprøven is ONE way to meet one of the extra permanent-residence conditions.
 export const KNOWLEDGE_EXAMS: ExamMeta[] = [
   {
     exam: "INDFODSRETSPROVEN", track: "CITIZENSHIP", slug: "indfodsretsproven", name: "Indfødsretsprøven", cefr: "Knowledge test",
-    blurb: "The Danish citizenship knowledge test — society, history and culture, in multiple-choice form. Required for citizenship in addition to Prøve i Dansk 3.",
+    blurb: "The citizenship knowledge test: 45 questions in 45 minutes on society, history, culture and Danish values. You pass with 36 right, including at least 4 of the 5 values questions.",
     skills: ["KNOWLEDGE"], knowledge: true, mockMinutes: 45,
   },
   {
     exam: "MEDBORGERSKABSPROVEN", track: "PERMANENT_RESIDENCE", slug: "medborgerskabsproven", name: "Medborgerskabsprøven", cefr: "Knowledge test",
-    blurb: "The active-citizenship knowledge test used on the permanent-residence path — everyday Danish society, in multiple-choice form.",
+    blurb: "25 questions in 30 minutes on everyday Danish society; you pass with 20 right. It is one way to meet a permanent-residence condition; one year of active citizenship is the other.",
     skills: ["KNOWLEDGE"], knowledge: true, mockMinutes: 30,
   },
 ];
@@ -123,22 +123,22 @@ export interface TrackMeta {
 export const TRACKS: TrackMeta[] = [
   {
     track: "CITIZENSHIP", label: "Danish citizenship", goal: "Working toward Danish citizenship",
-    requires: "Prøve i Dansk 3 (B1–B2) + Indfødsretsprøven",
+    requires: "Prøve i Dansk 3 (B2) + Indfødsretsprøven",
     examSlugs: ["prove-i-dansk-3", "indfodsretsproven"], lead: true,
   },
   {
     track: "PERMANENT_RESIDENCE", label: "Permanent residence", goal: "Working toward permanent residence",
-    requires: "Prøve i Dansk 2 (A2–B1) + Medborgerskabsprøven",
+    requires: "Prøve i Dansk 2 (B1 / B1+) and 2 of 4 extra conditions (Medborgerskabsprøven can meet one)",
     examSlugs: ["prove-i-dansk-2", "medborgerskabsproven"],
   },
   {
     track: "GETTING_STARTED", label: "Getting started", goal: "Starting out in Danish",
-    requires: "Prøve i Dansk 1 (A1–A2)",
+    requires: "Prøve i Dansk 1 (A1 / A2+)",
     examSlugs: ["prove-i-dansk-1"],
   },
   {
     track: "UNIVERSITY", label: "University admission", goal: "Applying to a Danish-taught degree",
-    requires: "Studieprøven (≈C1)",
+    requires: "Studieprøven (C1)",
     examSlugs: ["studieproven"],
   },
 ];

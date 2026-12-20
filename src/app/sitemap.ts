@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { ALL_EXAMS } from "@/lib/dk/registry";
 import { MOCK_FORMS } from "@/lib/dk/mocks";
+import { PACK_MOCKS } from "@/lib/dk/pack-2026";
 
 const SITE = "https://almidanish.almiworld.com";
 const LASTMOD = "2026-08-09";
@@ -29,10 +30,10 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
 
   // Shard 0 — core marketing + auth + Danish-exam hub/levels. These are the keep-set: every one is
   // a prerendered static page, so none of them can produce an ISR write.
-  const core = ["", "/pricing", "/signup", "/login", "/exams", "/study-in-denmark", "/work-in-denmark", "/requirements/denmark/prove-i-dansk-3-citizenship"]
+  const core = ["", "/pricing", "/signup", "/login", "/exams", "/study-in-denmark", "/work-in-denmark", "/requirements/denmark/prove-i-dansk-3-citizenship", "/requirements/denmark/check", "/exams/facts"]
     .map((p) => entry(p, p === "" ? 1 : 0.7));
   const levels = ALL_EXAMS.map((e) => entry(`/exams/${e.slug}`, 0.8));
   // RR-445: the public mock pages (the mocks themselves need sign-in and the paid plan).
-  const mocks = ["/mock", ...MOCK_FORMS.map((f) => `/mock/${f.slug}`)].map((p) => entry(p, 0.6));
+  const mocks = ["/mock", ...MOCK_FORMS.map((f) => `/mock/${f.slug}`), ...PACK_MOCKS.map((m) => `/mock/full/${m.page.slug}`)].map((p) => entry(p, 0.6));
   return [...core, ...levels, ...mocks];
 }

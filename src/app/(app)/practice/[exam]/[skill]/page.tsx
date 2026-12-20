@@ -11,6 +11,7 @@ import { examBySlug, SKILL_LABELS } from "@/lib/dk/registry";
 import { isFreeSkill } from "@/lib/dk/types";
 import type { DanishSkill } from "@/lib/dk/types";
 import { pickPracticeFor, practiceDay, stableItemId } from "@/lib/dk/items";
+import { LISTENING_DRILLS } from "@/lib/dk/exam-facts";
 import { PracticeRunner } from "@/components/dk/PracticeRunner";
 import { ProductiveComposer } from "@/components/dk/ProductiveComposer";
 
@@ -60,6 +61,7 @@ export default async function SkillRunnerPage({
         <p className="mt-1 text-sm text-almi-text-muted">{label.da}</p>
       </header>
 
+      {skill === "LISTENING" ? <p className="text-sm text-almi-text">{LISTENING_DRILLS}</p> : null}
       {!objective && <FreeTimeBanner user={user} ai={aiKind} />}
 
       {locked ? null : items.length === 0 ? (
@@ -113,8 +115,7 @@ export default async function SkillRunnerPage({
       ) : null}
 
       <p className="text-xs text-almi-text-muted">
-        Original to AlmiDanish. Every readout is a practice estimate, not an official Directorate
-        of Education or Ministry of Immigration and Integration result.
+        Original to AlmiDanish. Every readout is a practice estimate, never an official result.
       </p>
     </div>
   );

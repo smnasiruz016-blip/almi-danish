@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
+import { PACK_LINE } from "@/lib/dk/pack-2026";
 // Family GlobalHeader + GlobalFooter come from the root layout.
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 
 const FEATURES = [
   "Honest AI feedback on writing and speaking (speaking answers are typed and graded as text)",
-  "Timed mocks with a countdown: Indfødsretsprøven- and Medborgerskabsprøven-style practice tests and a short timed mock for each language exam",
+  `${PACK_LINE}, plus short timed mocks for every exam`,
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
   "Every track — Prøve i Dansk 1–3, Studieprøven, and the Indfødsretsprøven / Medborgerskabsprøven knowledge tests",
   "100% original material — never copied from official exam papers",

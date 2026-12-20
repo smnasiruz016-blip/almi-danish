@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TRACKS, examsByTrack } from "@/lib/dk/registry";
+import { HeroAccountLink } from "@/components/dk/HeroAccountLink";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
+import { CITIZENSHIP_RULE, DECIDES, IR_PASS, LISTENING_DRILLS, MB_PASS, NO_LISTENING, PASS_RULE, PD2_LEVEL, PD3_LEVEL, RESIDENCE_FAST, RESIDENCE_FOUR, RESIDENCE_RULE } from "@/lib/dk/exam-facts";
+import { CURRENT_AS_OF, PACK_FULL, PACK_LINE } from "@/lib/dk/pack-2026";
 
 // HOLDING 2026-08-09 — was `3600` (re-render hourly so newly approved testimonials appeared
 // without a redeploy). That is a recurring regeneration: ~24 ISR writes/day for one page, every
@@ -14,7 +17,7 @@ export const metadata: Metadata = {
     absolute: "AlmiDanish | Practise Danish Exams with Honest Readiness",
   },
   description:
-    "Stop guessing your Danish level for SIRI or ministry requirements. Practise real Prøve i Dansk 1, 2, 3, Studieprøven and the citizenship tests with honest AI readiness bands.",
+    "Practise for Prøve i Dansk 1, 2 and 3, Studieprøven and the Danish citizenship tests: complete timed mocks with the official times and pass rules, model answers, and honest AI feedback.",
   openGraph: {
     title: "AlmiDanish — honest Danish exam practice",
     description:
@@ -26,7 +29,11 @@ const PROMISES = [
   {
     title: "Every Danish goal",
     detail:
-      "Citizenship (Prøve i Dansk 3 + Indfødsretsprøven), permanent residence (Prøve i Dansk 2 + Medborgerskabsprøven), getting started (Prøve i Dansk 1) and university (Studieprøven) — the language exams across Reading, Listening, Writing and Speaking, plus the society knowledge tests.",
+      "Citizenship (Prøve i Dansk 3 + Indfødsretsprøven), permanent residence (Prøve i Dansk 2, with Medborgerskabsprøven for one of the extra conditions), getting started (Prøve i Dansk 1) and university (Studieprøven): reading, writing and the oral test, plus the society knowledge tests.",
+  },
+  {
+    title: `${PACK_FULL} complete timed mocks`,
+    detail: `${PACK_LINE}. Official part times, a countdown that survives a reload, recorded examiner questions, two model answers for every writing task, and a reason for every answer.`,
   },
   {
     title: "Honest readiness, not a fake score",
@@ -49,18 +56,34 @@ const PRICING_LINES = [
   "Full access to Writing & Speaking AI-evaluation modules across every track (speaking answers are typed and graded as text)",
   "Free, unlimited auto-marked Reading, Listening and knowledge-test practice",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official SIRI result",
-  "Timed mocks with a countdown: Indfødsretsprøven-style tests (45 questions, 45 minutes), a Medborgerskabsprøven-style test (25 questions, 30 minutes) and a short timed mock for each language exam",
+  `${PACK_LINE}, plus short timed mocks for every exam`,
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
 const FAQ = [
   {
     q: "Which Danish exams does AlmiDanish cover?",
-    a: "The Prøve i Dansk ladder — Prøve i Dansk 1 (A1–A2), 2 (A2–B1, permanent residence) and 3 (B1–B2, citizenship) — plus Studieprøven (≈C1, university admission), all across Reading, Listening, Writing and Speaking. And the two Danish society knowledge tests: the Indfødsretsprøven (citizenship) and the Medborgerskabsprøven (permanent residence). The exams sit under the Ministry of Immigration and Integration. You pick your exam in your account, and your practice and timed mocks run for it.",
+    a: "Prøve i Dansk 1 (A1 written, A2+ oral), Prøve i Dansk 2 (B1 written, B1+ oral; for permanent residence), Prøve i Dansk 3 (B2; for citizenship) and Studieprøven (C1; for university). And the two knowledge tests: Indfødsretsprøven for citizenship and Medborgerskabsprøven, which can meet one of the permanent-residence conditions. You pick your exam in your account, and your practice and timed mocks run for it.",
+  },
+  {
+    q: "Do the Danish tests have a listening part?",
+    a: `${NO_LISTENING} ${LISTENING_DRILLS}`,
+  },
+  {
+    q: "What level are Prøve i Dansk 2 and 3, and how do you pass?",
+    a: `${PD2_LEVEL} ${PD3_LEVEL} ${PASS_RULE}`,
+  },
+  {
+    q: "How many right answers do the knowledge tests need?",
+    a: `Indfødsretsprøven: ${IR_PASS}, in 45 minutes. Medborgerskabsprøven: ${MB_PASS}, in 30 minutes. Our current-affairs questions were checked on ${CURRENT_AS_OF} and are refreshed before each sitting.`,
+  },
+  {
+    q: "What do I need for permanent residence?",
+    a: `${RESIDENCE_RULE} ${RESIDENCE_FOUR.map((x, i) => `(${i + 1}) ${x}`).join(" ")} ${RESIDENCE_FAST} Check your own case on nyidanmark.dk.`,
   },
   {
     q: "What do I need for Danish citizenship?",
-    a: "Danish citizenship commonly requires Prøve i Dansk 3 (B1–B2) and the Indfødsretsprøven, alongside residency and other conditions. The rules change over time — so we don't state a fixed number of years or a fixed step. Always confirm the current requirement with SIRI (Styrelsen for International Rekruttering og Integration) before you rely on it. We help you prepare fairly; we never claim to help anyone shortcut the process.",
+    a: `${CITIZENSHIP_RULE} ${DECIDES} Check the rules for your own case before you plan.`,
   },
   {
     q: "Is my AlmiDanish estimate my real exam result?",
@@ -68,7 +91,7 @@ const FAQ = [
   },
   {
     q: "How does the citizenship track work?",
-    a: "You practise the four skills — Reading, Listening, Writing and Speaking — at the Prøve i Dansk 3 level (B1–B2), and you can practise the Indfødsretsprøven society questions too. Reading, Listening and the knowledge MCQs are auto-marked; Writing and Speaking get honest AI feedback (speaking answers are typed and graded as text). It's preparation, not the official test, and it points you to what to work on next.",
+    a: "You practise reading, writing and the oral test at the Prøve i Dansk 3 level (B2), with listening drills for the oral test, and the Indfødsretsprøven questions too. Reading, listening and the knowledge questions are auto-marked; Writing and Speaking get honest AI feedback (speaking answers are typed and graded as text). It's preparation, not the official test, and it points you to what to work on next.",
   },
   {
     q: "Is the practice copied from a real exam?",
@@ -93,9 +116,8 @@ const faqJsonLd = {
 // Illustrative sample — clearly labelled, never a real user, never a real result.
 const SAMPLE = [
   { skill: "Reading", band: "Clear", pct: 82 },
-  { skill: "Listening", band: "Borderline", pct: 64 },
   { skill: "Writing", band: "Estimate", pct: 71 },
-  { skill: "Speaking", band: "Estimate", pct: 58 },
+  { skill: "Oral (counts double)", band: "Estimate", pct: 58 },
 ];
 
 function ReadinessMockup() {
@@ -103,7 +125,7 @@ function ReadinessMockup() {
     <div className="relative mx-auto w-full max-w-sm">
       <div className="rounded-3xl border border-almi-bg-peach bg-almi-paper p-6 shadow-xl">
         <div className="flex items-center justify-between">
-          <p className="text-xs font-bold uppercase tracking-wider text-almi-text-muted">Sample readiness · Prøve i Dansk 3 (B1–B2)</p>
+          <p className="text-xs font-bold uppercase tracking-wider text-almi-text-muted">Sample readiness · Prøve i Dansk 3 (B2)</p>
           <span className="rounded-full bg-almi-bg-peach px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-almi-ink">Sample</span>
         </div>
         <ul className="mt-4 space-y-3">
@@ -164,9 +186,7 @@ export default function Home() {
               >
                 Try free for 48 hours
               </Link>
-              <Link href="/login" className="text-sm font-medium text-almi-coral hover:underline">
-                Already have an account? Log in →
-              </Link>
+              <HeroAccountLink />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
               Try free for 48 hours, no card. Then $12/month · Cancel anytime · Reading &amp; Listening free · Original material, never copied
@@ -190,7 +210,7 @@ export default function Home() {
           <p className="mt-4 text-base text-almi-text">
             One principle runs through it: <strong className="text-almi-ink">tell you the truth.</strong> Honest,
             level-aware feedback, 100% original material, and a clear read on what to work on next — then
-            confirm the requirement you need with the relevant authority (SIRI for residency and citizenship).
+            confirm the requirement you need with the authority that decides your case.
           </p>
         </div>
       </section>
@@ -203,11 +223,12 @@ export default function Home() {
           </span>
           <h2 className="mt-4 text-3xl font-semibold text-almi-ink">Prøve i Dansk 3 + Indfødsretsprøven — the citizenship path. Start here.</h2>
           <p className="mt-4 text-base text-almi-text">
-            Danish citizenship commonly requires Prøve i Dansk 3 — the B1–B2 Danish-language exam — and
-            the Indfødsretsprøven, a Danish society knowledge test. Practise the four language skills and
-            the society questions, and get an honest read on whether you're ready. There are also
-            residency and other conditions, and rules change, so always confirm the current requirement
-            with SIRI. We help you prepare fairly — never to shortcut the process.
+            {CITIZENSHIP_RULE} {DECIDES}
+          </p>
+          <p className="mt-3 text-sm text-almi-text">
+            <Link href="/requirements/denmark/check" className="font-semibold text-almi-coral-deep underline">Check what you still need</Link>
+            {" · "}
+            <Link href="/exams/facts" className="font-semibold text-almi-coral-deep underline">Test parts, pass marks, dates and fees</Link>
           </p>
           <div className="mt-8">
             <Link
