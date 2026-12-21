@@ -34,7 +34,7 @@ export default function FactsPage() {
             </section>
           ))}
         </div>
-        <p className="mt-4 text-sm text-almi-text">New in 2026: Prøve i Dansk 1 has a longer reading part, a picture text in the writing part and a 15-minute oral test alone. Our Prøve i Dansk 1 tasks practise the same level, not the new task types.</p>
+        <p className="mt-4 text-sm text-almi-text">New in 2026: Prøve i Dansk 1 has a longer reading part, a picture text in the writing part and a 15-minute oral test alone. Our two complete Prøve i Dansk 1 mocks follow the 2026 test task by task; the shorter Prøve i Dansk 1 practice tasks practise the same level, not the new task types.</p>
 
         <h2 className="mt-10 text-xl font-semibold text-almi-ink">Dates in 2027</h2>
         <ul className="mt-3 space-y-2 text-base text-almi-text">{DATES.map((d) => <li key={d.what}><b className="text-almi-ink">{d.what}:</b> {d.date}</li>)}</ul>

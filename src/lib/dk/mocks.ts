@@ -105,11 +105,14 @@ export const MOCK_FORMS: MockFormMeta[] = [
   knowledge("INDFODSRETSPROVEN", "A"),
   knowledge("INDFODSRETSPROVEN", "B"),
   knowledge("MEDBORGERSKABSPROVEN", "A"),
-  lang("PD1", "prove-i-dansk-1", "Prøve i Dansk 1", [R(20), L(15), W(30), S(10)]),
   lang("PD2", "prove-i-dansk-2", "Prøve i Dansk 2", [R(25), L(20), W(40), S(10)]),
   lang("PD3", "prove-i-dansk-3", "Prøve i Dansk 3", [R(30), L(20), W(45), S(12)]),
   lang("STUDIEPROVEN", "studieproven", "Studieprøven-style", [R(40), L(25), W(60), S(15)]),
 ];
+/** RR-495 · retired short mocks and where their address now goes. The Prøve i Dansk 1 short mock had a listening part and
+ *  the old part times, not the 2026 test; the two complete 2026 mocks replace it. */
+export const RETIRED_FORMS: Record<string, string> = { "prove-i-dansk-1-timed": "/mock/full/prove-i-dansk-1-1" };
+
 /** Tasks per language-mock section (the same numbers the old untimed mock served). */
 export const LANG_COUNTS: Record<"READING" | "LISTENING" | "WRITING" | "SPEAKING", number> = { READING: 6, LISTENING: 6, WRITING: 2, SPEAKING: 2 };
 

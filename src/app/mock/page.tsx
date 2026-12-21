@@ -10,6 +10,7 @@ import { CURRENT_AS_OF, PACK_LINE, packGroup } from "@/lib/dk/pack-2026";
 import type { PackGroup } from "@/lib/dk/pack-shared";
 
 const GROUPS: { g: PackGroup; name: string; text: string }[] = [
+  { g: "pd1", name: "Prøve i Dansk 1", text: "The 2026 test: reading 1 hour 15 minutes (tasks 1A to 5), writing 45 minutes (a short text about you, then two notices and a form), then the oral test with three picture sheets and a recorded examiner. Two model answers for every writing task." },
   { g: "pd2", name: "Prøve i Dansk 2", text: "Reading 30 + 60 minutes, writing 90 minutes, then the oral test with a recorded examiner and a recorded partner. Two model answers for every writing task." },
   { g: "pd3", name: "Prøve i Dansk 3", text: "Reading 25 + 65 minutes, writing 2 hours 30 minutes, then the oral test with a recorded examiner. Two model answers for every writing task." },
   { g: "indfodsret", name: "Indfødsretsprøven", text: "45 questions in 45 minutes. You need 36, including 4 of the 5 values questions, and we show both." },

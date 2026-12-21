@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CHECKED_ON, CITIZENSHIP_FACTS, CITIZENSHIP_RULE, DECIDES, IR_PASS, LISTENING_DRILLS, NO_LISTENING, PASS_RULE, PD3_LEVEL, SRC, testFact } from "@/lib/dk/exam-facts";
 import { PACK_COUNTS } from "@/lib/dk/pack-2026";
+import { BySignIn } from "@/components/BySignIn";
 
 // What Danish you need for citizenship: Prøve i Dansk 3 (B2) and Indfødsretsprøven, and how to PREPARE for them. RR-489:
 // every rule comes from lib/dk/exam-facts.ts (official sources, with the day they were read).
@@ -83,13 +84,18 @@ export default function Page() {
 
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 text-center shadow-sm">
           <p className="text-base font-semibold text-almi-ink">Practise Prøve i Dansk 3 and Indfødsretsprøven.</p>
-          <Link
-            href="/signup"
-            className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-          >
-            Try free for 48 hours
-          </Link>
-          <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime</p>
+          <BySignIn
+            signedOut={<>
+              <Link
+                href="/signup"
+                className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
+              >
+                Try free for 48 hours
+              </Link>
+              <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime</p>
+            </>}
+            signedIn={<Link href="/practice/prove-i-dansk-3" className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">Practise Prøve i Dansk 3</Link>}
+          />
         </section>
 
         <section className="mt-10">
