@@ -22,7 +22,7 @@ export type PackPart =
 export interface PackTurn { audio: string | null; who: "examiner" | "partner" | null; prep: number; seconds: number }
 export interface PackSpeakTask { id: string; title: string; note: string | null; prompt: string; promptAudio: string | null; pictures: { src: string; alt: string }[]; notes: boolean; turns: PackTurn[] }
 export interface PackSection { code: string; name: string; minutes: number; notes: string[]; parts: PackPart[] }
-export type PackGroup = "pd2" | "pd3" | "indfodsret" | "medborger";
+export type PackGroup = "pd1" | "pd2" | "pd3" | "indfodsret" | "medborger";
 export interface PackMockClient {
   slug: string; group: PackGroup; title: string; lead: string; sections: PackSection[];
   /** the topic of the prepared talk: the real test lets you prepare it at home */
@@ -37,6 +37,12 @@ export interface PackMockClient {
 export interface PackMark { id: string; ok: boolean; answer: string; reason: string; evidence: string | null; source: { title: string; url: string; checked: string } | null }
 export interface PackModel { texts: { name: string; text: string; note: string | null; audio: string | null }[]; lines: { who: string; text: string; audio: string | null }[]; points: string[] }
 export interface PackReveal { marks: PackMark[]; score: { right: number; of: number; parts: { name: string; right: number; of: number }[] } | null; models: Record<string, PackModel> }
+
+/** Prøve i Dansk 1 (2026): no grades. The written part and the oral part each get 'god', 'acceptabel' or 'under niveau'. You pass
+ *  when both are god or acceptabel; a written 'under niveau' still passes with an oral 'god'; an oral 'under niveau' fails. */
+export const PD1_RESULTS = ["god", "acceptabel", "under niveau"] as const;
+export type Pd1Result = (typeof PD1_RESULTS)[number];
+export const pd1Passes = (written: Pd1Result, oral: Pd1Result) => oral !== "under niveau" && (written !== "under niveau" || oral === "god");
 
 export const sectionMinutes = (m: Pick<PackMockClient, "sections">) => m.sections.reduce((n, s) => n + s.minutes, 0);
 

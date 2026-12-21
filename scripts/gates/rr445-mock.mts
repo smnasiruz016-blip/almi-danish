@@ -48,11 +48,11 @@ const LIVE_IMPORT = /^(@anthropic-ai\/sdk|openai|@ai-sdk\/|ai$|edge-tts|microsof
 const SPEECH_API = /\bspeechSynthesis\b|\bSpeechSynthesisUtterance\b/;
 const MINUTES: Record<string, string> = {
   "indfodsretsproven-a": "45", "indfodsretsproven-b": "45", "medborgerskabsproven-a": "30",
-  "prove-i-dansk-1-timed": "20/15/30/10", "prove-i-dansk-2-timed": "25/20/40/10", "prove-i-dansk-3-timed": "30/20/45/12", "studieproven-timed": "40/25/60/15",
+  "prove-i-dansk-2-timed": "25/20/40/10", "prove-i-dansk-3-timed": "30/20/45/12", "studieproven-timed": "40/25/60/15",
 };
 const FOUR = "READING 6/LISTENING 6/WRITING 2/SPEAKING 2";
 const LANG_SECTIONS: Record<string, string> = {
-  "prove-i-dansk-1-timed": FOUR, "prove-i-dansk-2-timed": FOUR, "prove-i-dansk-3-timed": FOUR, "studieproven-timed": FOUR,
+  "prove-i-dansk-2-timed": FOUR, "prove-i-dansk-3-timed": FOUR, "studieproven-timed": FOUR,
 };
 const QUESTIONS: Record<string, number> = { "indfodsretsproven-a": 45, "indfodsretsproven-b": 45, "medborgerskabsproven-a": 25 };
 const PASS_LINES: Record<string, string> = {
@@ -240,7 +240,8 @@ function check(w: World): string[] {
   if (!/hasPaidAccess\(user\)/.test(route)) f.push("D10 ACCESS   /api/dk/mock/submit does not check hasPaidAccess");
   const ga = w.files.get("src/lib/dk/grade-attempt.ts") ?? "";
   if (!/if \(isMockItemId\(itemId\)\) return \{ ok: false/.test(ga)) f.push("D10 ACCESS   practice /api/dk/submit does not refuse mock questions");
-  // D11
+  // D11 (RR-495: the old-shape Prøve i Dansk 1 short mock stays retired; its address goes to the 2026 mock)
+  if (w.forms.some((x) => x.examSlug === "prove-i-dansk-1")) f.push("D11 TIMES    the old-shape Prøve i Dansk 1 short mock is back");
   for (const form of w.forms) {
     const got = form.sections.map((s) => s.minutes).join("/");
     if (got !== MINUTES[form.slug]) f.push(`D11 TIMES    ${form.slug} minutes ${got}, expected ${MINUTES[form.slug]}`);
@@ -342,6 +343,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "no-auto-end": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("now >= endsAt) endStep()", "now >= endsAt) setNow(0)"))],
   "no-auto-submit": ["D12", (w) => patch(w, RUNNER, (s) => s.replace(/if \(last\) \{\r?\n\s*void finish\(\);/, "if (last) {\n      setPhase(\"intro\");"))],
   "per-item-post": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("body: JSON.stringify({ form: form.slug, answers: answersRef.current })", "body: JSON.stringify({ itemId: items[0].id })"))],
+  pd1back: ["D11", (w) => { w.forms.push({ ...w.forms[w.forms.length - 1], slug: "prove-i-dansk-1-timed", examSlug: "prove-i-dansk-1" }); }],
   verdict: ["D13", (w) => patch(w, RUNNER, (s) => s.replace("your raw results</p>", "your raw results</p><p>{marks.length > 35 ? \"You passed\" : \"You failed\"}</p>"))],
   "no-areas": ["D13", (w) => patch(w, RUNNER, (s) => s.replace("{areas.map(", "{[].map("))],
   "self-rating": ["D14", (w) => patch(w, RUNNER, (s) => s.replace("const r = await gradeProductive({", "const r = await selfRate({ selfScore: 1,"))],

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { SeoPage } from "@/lib/seo/content";
-import { MISSION_LINE } from "@/lib/seo/content";
+import { CTA_SIGNED_IN, MISSION_LINE } from "@/lib/seo/content";
+import { BySignIn } from "@/components/BySignIn";
 
 // Shared server-rendered layout for every programmatic SEO page (study / jobs /
 // level). Emits JSON-LD, breadcrumbs, honest body, FAQ, internal links, and the
@@ -40,7 +41,7 @@ export function FunnelPage({ page }: { page: SeoPage }) {
             <h2 className="text-xl font-semibold text-almi-ink">{s.heading}</h2>
             <div className="mt-3 space-y-3">
               {s.body.map((b, i) => (
-                <p key={i} className="text-base text-almi-text">{b}</p>
+                <p key={i} className="text-base text-almi-text">{CTA_SIGNED_IN[b] ? <BySignIn signedOut={b} signedIn={CTA_SIGNED_IN[b]} /> : b}</p>
               ))}
             </div>
           </section>
@@ -49,13 +50,23 @@ export function FunnelPage({ page }: { page: SeoPage }) {
         {/* Trial CTA band */}
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 text-center shadow-sm">
           <p className="text-base font-semibold text-almi-ink">Practise Danish with honest readiness.</p>
-          <Link
-            href="/signup"
-            className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-          >
-            Try free for 48 hours
-          </Link>
-          <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime · {MISSION_LINE}</p>
+          <BySignIn
+            signedOut={<>
+              <Link
+                href="/signup"
+                className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
+              >
+                Try free for 48 hours
+              </Link>
+              <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime · {MISSION_LINE}</p>
+            </>}
+            signedIn={<>
+              <Link href="/practice" className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
+                Go to your practice
+              </Link>
+              <p className="mt-3 text-xs text-almi-text-muted">$12/month for AI feedback and the mocks · cancel anytime · {MISSION_LINE}</p>
+            </>}
+          />
         </section>
 
         {/* FAQ */}

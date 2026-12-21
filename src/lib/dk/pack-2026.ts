@@ -1,3 +1,4 @@
+// RR-495 · 2 × Prøve i Dansk 1 in the 2026 shape (src/data/pack2026/pd1.json, original; see pd1() below).
 // RR-489 · the 2026 mocks: 3 × Prøve i Dansk 2, 3 × Prøve i Dansk 3 (reading, writing, oral; there is NO listening paper),
 // 3 × Indfødsretsprøven, 3 × Medborgerskabsprøven.
 //
@@ -9,6 +10,7 @@
 // was compared with it on 20 Dec 2026: parts, levels, times and pass rules of Prøve i Dansk 2 and 3 are the same. What our
 // tasks do NOT copy from the real test is said on the page (shorter texts; three pictures, not two).
 import pdRaw from "@/data/pack2026/pd.json";
+import pd1Raw from "@/data/pack2026/pd1.json";
 import citizenshipRaw from "@/data/pack2026/citizenship.json";
 import type { DanishItemSeed } from "./items";
 import { SRC } from "./exam-facts";
@@ -45,15 +47,16 @@ export const packClips = () => CLIPS;
 
 /* ── one gradable task, for the existing AI grader ────────────────────────────────────────────────────────────────── */
 const PLACE = {
+  pd1: { exam: "PD1" as DanishExam, track: "GETTING_STARTED" as DanishTrack },
   pd2: { exam: "PD2" as DanishExam, track: "PERMANENT_RESIDENCE" as DanishTrack },
   pd3: { exam: "PD3" as DanishExam, track: "CITIZENSHIP" as DanishTrack },
   indfodsret: { exam: "INDFODSRETSPROVEN" as DanishExam, track: "CITIZENSHIP" as DanishTrack },
   medborger: { exam: "MEDBORGERSKABSPROVEN" as DanishExam, track: "PERMANENT_RESIDENCE" as DanishTrack },
 };
 const TASKS = new Map<string, DanishItemSeed>();
-function task(id: string, group: "pd2" | "pd3", skill: "WRITING" | "SPEAKING", prompt: string, criteria: string[]) {
+function task(id: string, group: "pd1" | "pd2" | "pd3", skill: "WRITING" | "SPEAKING", prompt: string, criteria: string[]) {
   // PD2 is B1 in writing and B1+ in the oral test; the level list has no B1+, so the oral tasks are read at B1
-  TASKS.set(id, { ...PLACE[group], skill: skill as DanishSkill, taskType: skill === "WRITING" ? "WRITING_PROMPT" : "SPEAKING_PROMPT", difficulty: "CORE", cefr: (group === "pd2" ? "B1" : "B2") as CefrLevel, title: id, prompt, payload: { criteria }, answer: null, maxPoints: 0 });
+  TASKS.set(id, { ...PLACE[group], skill: skill as DanishSkill, taskType: skill === "WRITING" ? "WRITING_PROMPT" : "SPEAKING_PROMPT", difficulty: "CORE", cefr: (group === "pd1" ? (skill === "WRITING" ? "A1" : "A2") : group === "pd2" ? "B1" : "B2") as CefrLevel, title: id, prompt, payload: { criteria }, answer: null, maxPoints: 0 });
 }
 export const packSeedById = (id: string): DanishItemSeed | undefined => TASKS.get(id);
 
@@ -118,7 +121,7 @@ const ORAL3 = ["Presents and argues clearly, with reasons and examples", "Unders
 const BOTH = (w: RawWrite, points: string[]): PackModel => ({ texts: [{ name: "Model answer: just passes", text: w.model_just_pass, note: w.criteria_notes_en.just_pass, audio: null }, { name: "Model answer: strong", text: w.model_strong, note: w.criteria_notes_en.strong, audio: null }], lines: [], points });
 
 /** A talk followed by the examiner's questions, each one recorded. */
-function talk(id: string, o: { title: string; note: string | null; prompt: string; promptAudio?: boolean; pictures?: string[]; notes?: boolean; first: PackTurn; qs: RawQ[]; answer: number; model: string; points: string[]; voices: [string, string]; group: "pd2" | "pd3"; modelName: string }, models: PackMock["models"]): PackSpeakTask {
+function talk(id: string, o: { title: string; note: string | null; prompt: string; promptAudio?: boolean; pictures?: string[]; notes?: boolean; first: PackTurn; qs: RawQ[]; answer: number; model: string; points: string[]; voices: [string, string]; group: "pd1" | "pd2" | "pd3"; modelName: string }, models: PackMock["models"]): PackSpeakTask {
   const [ask, say] = o.voices, pictures = o.pictures ?? [];
   task(id, o.group, "SPEAKING", [o.prompt, pictures.length ? pictures.join("\n") : "", `Eksaminators spørgsmål:\n${o.qs.map((q) => `- ${q.q}`).join("\n")}`].filter(Boolean).join("\n\n"), o.points);
   models[id] = {
@@ -198,6 +201,70 @@ function pd3(m: RawPD3, n: number): PackMock {
   };
 }
 
+/* ── Prøve i Dansk 1 (RR-495) ───────────────────────────────────────────────────────────────────────────────────────
+ * The 2026 test, from danskogproever.dk ("Information om Prøve i Dansk 1 til selvstuderende", read 21 Dec 2026):
+ * reading 1 h 15 without aids (1A short answers, 1B four options, 2 situations and ads, 3A and 3B two gaps and five words,
+ * 4 text-message conversations, 5 a form), writing 45 minutes with a dictionary (about 40 words on your own topic; two
+ * notices and a form), oral 15 minutes alone (three picture sheets of about 2 minutes, then extra questions). */
+interface Pd1Item { n: number; q?: string; key?: string; answer?: string; accept?: string[]; options?: Record<string, string>; reason_en: string; evidence: string }
+interface Pd1Texts { instructions_da: string; texts: { id: string; title: string; body: string }[]; items: Pd1Item[] }
+interface Pd1Gap { instructions_da: string; title: string; text: string; bank: Record<string, string>; items: Pd1Item[] }
+interface Pd1Sheet { picture_da: string; prompt_da: string; model_da: string; examiner_questions: RawQ[] }
+interface RawPD1 {
+  id: string;
+  reading: { t1a: Pd1Texts; t1b: Pd1Texts; t2: { instructions_da: string; ads: Record<string, string>; items: Pd1Item[] }; t3a: Pd1Gap; t3b: Pd1Gap; t4: Pd1Texts; t5: { instructions_da: string; title: string; text: string; form_title: string; items: Pd1Item[] } };
+  writing: { w1: Record<"A" | "B", RawWrite>; w2: RawWrite };
+  oral: { topic_da: string; sheets: Pd1Sheet[]; extra: Omit<Pd1Sheet, "picture_da"> };
+}
+const PD1 = pd1Raw as unknown as { PD1: { mocks: RawPD1[] } };
+const PD1_WRITE = ["The text answers the task and the reader understands it", "Simple sentences about everyday life", "Vocabulary and grammar at A1"];
+const PD1_ORAL = ["Tells about the picture and the topic", "Understands the examiner's questions and answers them", "Simple, understandable Danish at A2"];
+
+function pd1(m: RawPD1, n: number): PackMock {
+  const keys: PackMock["keys"] = new Map(), models: PackMock["models"] = {}, id = (x: string) => `${m.id}-${x}`, r = m.reading;
+  const voices: [string, string] = n % 2 ? [FEMALE, MALE] : [MALE, FEMALE];
+  const put = (part: string, code: string, i: Pd1Item, options: { id: string; text: string }[]): string => {
+    const qid = id(`${code}-${i.n}`), accepted = i.answer ? [i.answer, ...(i.accept ?? [])] : null, answer = accepted ? i.answer! : i.key!;
+    keys.set(qid, { answer, accepted, shown: accepted ? accepted[0] : `${answer}. ${options.find((o) => o.id === answer)!.text}`, reason: i.reason_en, evidence: i.evidence, source: null, part, stem: i.q ?? "", options, place: PLACE.pd1, skill: "READING", asOf: null });
+    return qid;
+  };
+  const texts = (code: string, title: string, ts: { id: string; title: string; body: string }[]): PackPart => ({ kind: "texts", id: id(`${code}-T`), title, instruction: null, texts: ts.map((t) => ({ id: id(`${code}-T-${t.id}`), title: t.title, body: t.body })) });
+  const quiz = (code: string, title: string, t: Pd1Texts): PackPart[] => [texts(code, title, t.texts), { kind: "quiz", id: id(code), title, instruction: t.instructions_da, items: t.items.map((i) => { const o = letters(i.options!); return { id: put(title, code, i, o), stem: i.q!, options: o, asOf: null }; }) }];
+  const short = (code: string, title: string, instruction: string, items: Pd1Item[]): PackPart => ({ kind: "short", id: id(code), title, instruction, items: items.map((i) => ({ id: put(title, code, i, []), stem: i.q! })) });
+  const gap = (code: string, title: string, t: Pd1Gap): PackPart[] => { const bank = letters(t.bank); return [texts(code, title, [{ id: "1", title: t.title, body: t.text }]), { kind: "match", id: id(code), title, instruction: t.instructions_da, bank, listed: true, once: true, items: t.items.map((i) => ({ id: put(title, code, i, bank), stem: `Hul ${i.n}` })) }]; };
+  const ads = letters(r.t2.ads);
+  const w1 = m.writing.w1, w2 = m.writing.w2, o = m.oral;
+  for (const k of ["A", "B"] as const) { task(id(`W1-${k}`), "pd1", "WRITING", `${w1[k].prompt_da}\n\n${w1[k].content_points!.join("\n")}`, PD1_WRITE); models[id(`W1-${k}`)] = BOTH(w1[k], PD1_WRITE); }
+  task(id("W2"), "pd1", "WRITING", `${w2.prompt_da}\n\n${w2.content_points!.join("\n")}`, PD1_WRITE); models[id("W2")] = BOTH(w2, PD1_WRITE);
+  const sheet = (s: Pd1Sheet, i: number) => talk(id(`O${i + 1}`), { title: `Billedark ${i + 1} · ${o.topic_da}`, note: i ? null : "In the real test you bring three products about your topic (picture sheets you made). Tell about each one for about 2 minutes; the examiner asks a few questions.", prompt: s.prompt_da, pictures: [s.picture_da], first: { audio: null, who: null, prep: 15, seconds: 120 }, qs: s.examiner_questions, answer: 30, model: s.model_da, modelName: "Model answer", points: PD1_ORAL, voices, group: "pd1" }, models);
+  const tasks: PackSpeakTask[] = [
+    ...o.sheets.map(sheet),
+    talk(id("O4"), { title: "Ekstra spørgsmål", note: "About 2 minutes: your favourite, your home country, your plans.", prompt: o.extra.prompt_da, first: { audio: null, who: null, prep: 0, seconds: 30 }, qs: o.extra.examiner_questions, answer: 30, model: o.extra.model_da, modelName: "Model answer", points: PD1_ORAL, voices, group: "pd1" }, models),
+  ];
+  return {
+    keys, models, examSlug: "prove-i-dansk-1", official: [{ url: SRC.pd1, read: "2026-12-21" }],
+    page: {
+      slug: `prove-i-dansk-1-${n}`, group: "pd1", title: `Prøve i Dansk 1 · complete timed mock ${n}`, real: null, asOf: null, ahead: o.topic_da,
+      lead: "The 2026 test: reading (five tasks), writing and the oral test, with the official times. There is no listening paper: you listen in the oral test.",
+      sections: [
+        { code: "LAES", name: "Læsning", minutes: 75, notes: ["No dictionary or other aids."], parts: [
+          texts("1A", "Opgave 1A", r.t1a.texts), short("1A", "Opgave 1A", r.t1a.instructions_da, r.t1a.items),
+          ...quiz("1B", "Opgave 1B", r.t1b),
+          { kind: "match", id: id("2"), title: "Opgave 2", instruction: r.t2.instructions_da, bank: ads, listed: true, once: true, items: r.t2.items.map((i) => ({ id: put("Opgave 2", "2", i, ads), stem: i.q! })) },
+          ...gap("3A", "Opgave 3A", r.t3a), ...gap("3B", "Opgave 3B", r.t3b),
+          ...quiz("4", "Opgave 4", r.t4),
+          texts("5", "Opgave 5", [{ id: "1", title: r.t5.title, body: r.t5.text }]), short("5", "Opgave 5", `${r.t5.instructions_da} Blanket: ${r.t5.form_title}.`, r.t5.items),
+        ] },
+        { code: "SKR", name: "Skrivning", minutes: 45, notes: ["You may use a dictionary, a picture dictionary, a word list and a verb list."], parts: [
+          { kind: "write", id: id("W1"), title: "Delprøve 1 · en kort tekst om dig selv", note: "About 40 words. In the real test you prepare two topics with 1–3 of your own pictures each, and one is drawn by lot.", prompt: "Vælg emne A eller B.", points: [], min: null, choices: (["A", "B"] as const).map((k) => ({ id: id(`W1-${k}`), text: w1[k].prompt_da, points: w1[k].content_points!, chart: null, statements: [] })) },
+          { kind: "write", id: id("W2"), title: "Delprøve 2 · opslag og skema", note: null, prompt: w2.prompt_da, points: w2.content_points!, min: null, choices: null },
+        ] },
+        { code: "MDT", name: "Mundtlig prøve", minutes: 15, notes: ["The real oral test takes 15 minutes alone with the examiner, with the result."], parts: [{ kind: "speak", id: id("O"), tasks }] },
+      ],
+    },
+  };
+}
+
 /* ── the two knowledge tests ──────────────────────────────────────────────────────────────────────────────────────── */
 const SECTION = { study_material: "Official study material", current_affairs: "Current affairs", values: "Danish values" } as const;
 function civics(kind: "indfodsretsproven" | "medborgerskabsproven", m: { id: string; questions: RawCivic[] }, n: number): PackMock {
@@ -216,6 +283,7 @@ function civics(kind: "indfodsretsproven" | "medborgerskabsproven", m: { id: str
 }
 
 export const PACK_MOCKS: PackMock[] = [
+  ...PD1.PD1.mocks.map((m, i) => pd1(m, i + 1)),
   ...PD.PD2.mocks.map((m, i) => pd2(m, i + 1)),
   ...PD.PD3.mocks.map((m, i) => pd3(m, i + 1)),
   ...CITIZEN.indfodsretsproven.mocks.map((m, i) => civics("indfodsretsproven", m, i + 1)),
@@ -233,7 +301,7 @@ export const isPackId = (id: string) => IDS.has(id);
 
 /* ── marks and everything shown after Finish ──────────────────────────────────────────────────────────────────────── */
 /** Short answers: capitals, dash type, spaces, a final full stop, "kr." and small opening words do not matter. */
-const plain = (s: string) => s.toLowerCase().replace(/[–—−]/g, "-").replace(/\s*-\s*/g, "-").replace(/\bkr\b\.?/g, "kroner").replace(/\bkl\b\.?|\bklokken\b/g, "").replace(/[,;!?»«"]/g, " ").replace(/\s+/g, " ").trim().replace(/\.$/, "").replace(/^(?:(?:den|det|i|på|ved|til|man skal|efter at have)\s+)+/, "");
+const plain = (s: string) => s.toLowerCase().replace(/[–—−]/g, "-").replace(/\s*-\s*/g, "-").replace(/\bkr\b\.?/g, "kroner").replace(/\bkl\b\.?|\bklokken\b/g, "").replace(/[,;!?»«"]/g, " ").replace(/\s+/g, " ").trim().replace(/\.+$/, "").replace(/^(?:(?:den|det|i|på|ved|til|man skal|efter at have)\s+)+/, "");
 export const shortAnswerOk = (accepted: string[], given: string) => Boolean(plain(given)) && accepted.some((a) => plain(a) === plain(given));
 
 export function gradePack(m: PackMock, answers: Record<string, string>): PackReveal {
@@ -269,9 +337,9 @@ export function packRows(): PackRow[] {
 }
 
 /** Numbers the pages may state, counted from the mocks themselves. */
-export const PACK_COUNTS = { pd2: packGroup("pd2").length, pd3: packGroup("pd3").length, ir: packGroup("indfodsret").length, mb: packGroup("medborger").length, rows: IDS.size };
+export const PACK_COUNTS = { pd1: packGroup("pd1").length, pd2: packGroup("pd2").length, pd3: packGroup("pd3").length, ir: packGroup("indfodsret").length, mb: packGroup("medborger").length, rows: IDS.size };
 export const PACK_FULL = PACK_MOCKS.length;
 /** the one sentence the pages use for what these mocks are */
-export const PACK_LINE = `${PACK_FULL} complete timed mocks: ${PACK_COUNTS.pd2} for Prøve i Dansk 2 and ${PACK_COUNTS.pd3} for Prøve i Dansk 3 (reading, writing and oral), ${PACK_COUNTS.ir} for Indfødsretsprøven and ${PACK_COUNTS.mb} for Medborgerskabsprøven`;
+export const PACK_LINE = `${PACK_FULL} complete timed mocks: ${PACK_COUNTS.pd1} for Prøve i Dansk 1, ${PACK_COUNTS.pd2} for Prøve i Dansk 2 and ${PACK_COUNTS.pd3} for Prøve i Dansk 3 (reading, writing and oral), ${PACK_COUNTS.ir} for Indfødsretsprøven and ${PACK_COUNTS.mb} for Medborgerskabsprøven`;
 /** the day the current-affairs questions were checked (they are refreshed before each sitting) */
 export const CURRENT_AS_OF = PACK_MOCKS.map((m) => m.page.asOf).filter((x): x is string => Boolean(x)).sort()[0];

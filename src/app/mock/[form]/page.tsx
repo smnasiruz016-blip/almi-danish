@@ -3,10 +3,10 @@
 // explanations or transcripts (toClientItem).
 import Link from "next/link";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { hasPaidAccess } from "@/lib/billing/plans";
-import { LISTEN_READ_SECONDS, MOCK_FORMS, mockFormBySlug, mockItemsOf, toClientItem } from "@/lib/dk/mocks";
+import { LISTEN_READ_SECONDS, MOCK_FORMS, RETIRED_FORMS, mockFormBySlug, mockItemsOf, toClientItem } from "@/lib/dk/mocks";
 import { MockFormRunner } from "@/components/dk/MockFormRunner";
 
 export const dynamic = "force-dynamic";
@@ -21,7 +21,9 @@ export async function generateMetadata({ params }: { params: Promise<{ form: str
 }
 
 export default async function MockFormPage({ params }: { params: Promise<{ form: string }> }) {
-  const form = mockFormBySlug((await params).form);
+  const slug = (await params).form;
+  if (RETIRED_FORMS[slug]) permanentRedirect(RETIRED_FORMS[slug]);
+  const form = mockFormBySlug(slug);
   if (!form) notFound();
   const user = await getCurrentUser();
   const items = mockItemsOf(form);

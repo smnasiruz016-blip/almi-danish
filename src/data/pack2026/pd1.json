@@ -1,0 +1,233 @@
+{
+  "_about": "RR-495 · two original Prøve i Dansk 1 mocks in the 2026 shape (danskogproever.dk, 'Information om Prøve i Dansk 1 til selvstuderende', read 21 Dec 2026): reading tasks 1A, 1B, 2, 3A, 3B, 4, 5 in 1 h 15 without a dictionary; writing delprøve 1 (about 40 words on your own topic) and delprøve 2 (two notices about two things you sell, and your name and address in a form) in 45 minutes; oral 15 minutes alone: three picture sheets, about 2 minutes each, then extra questions. Every text, name, shop and price is invented.",
+  "PD1": {
+    "mocks": [
+      {
+        "id": "PD1-M1",
+        "reading": {
+          "t1a": {
+            "instructions_da": "Læs de 3 tekster. Svar kort på de 3 spørgsmål.",
+            "texts": [
+              { "id": "a", "title": "Biblioteket i Søndervang", "body": "Åbningstider\nMandag-fredag: kl. 10-19\nLørdag: kl. 10-14\nSøndag: lukket\n\nHusk dit sundhedskort, når du vil låne bøger." },
+              { "id": "b", "title": "Besked fra skolen", "body": "Kære forældre\nPå fredag skal 2. klasse på tur i skoven. Børnene skal have gummistøvler og madpakke med. Vi er tilbage på skolen kl. 13.\nHilsen Lone" },
+              { "id": "c", "title": "Svømmehallen", "body": "Svømmehallen er lukket i uge 32, fordi vi maler. Fra mandag i uge 33 er der åbent igen." }
+            ],
+            "items": [
+              { "n": 1, "q": "Hvornår lukker biblioteket om lørdagen?", "answer": "kl. 14", "accept": ["14", "klokken 14", "kl. 14.00", "14.00", "to"], "reason_en": "Saturday: 10-14.", "evidence": "Lørdag: kl. 10-14" },
+              { "n": 2, "q": "Hvad skal børnene have på fødderne på fredag?", "answer": "gummistøvler", "accept": ["gummistøvler på", "støvler"], "reason_en": "The children must bring rubber boots.", "evidence": "Børnene skal have gummistøvler og madpakke med." },
+              { "n": 3, "q": "Hvorfor er svømmehallen lukket i uge 32?", "answer": "fordi de maler", "accept": ["de maler", "maling", "fordi vi maler", "fordi der bliver malet", "de skal male"], "reason_en": "It is closed because it is being painted.", "evidence": "lukket i uge 32, fordi vi maler" }
+            ]
+          },
+          "t1b": {
+            "instructions_da": "Læs de 3 tekster. Vælg det rigtige svar. Sæt kryds ved A, B, C eller D.",
+            "texts": [
+              { "id": "a", "title": "Apoteket", "body": "Fra 1. marts har apoteket nye åbningstider. Vi åbner kl. 9 og lukker kl. 17.30 på hverdage. Om lørdagen har vi åbent fra kl. 9 til 13." },
+              { "id": "b", "title": "Til beboerne i opgang 4", "body": "Vi skal skifte vinduer i opgang 4. Håndværkerne kommer tirsdag den 12. april kl. 8. Husk at flytte planter og ting fra vindueskarmen. Hilsen viceværten, Kim" },
+              { "id": "c", "title": "Bus 21", "body": "Fra mandag kører bus 21 ikke til Banegården. Det sidste stop er nu Torvet. Fra Torvet kan du gå til Banegården på 5 minutter." }
+            ],
+            "items": [
+              { "n": 1, "q": "Hvornår lukker apoteket om tirsdagen?", "options": { "A": "kl. 9", "B": "kl. 13", "C": "kl. 17.30", "D": "kl. 19" }, "key": "C", "reason_en": "Weekdays close at 17.30.", "evidence": "lukker kl. 17.30 på hverdage" },
+              { "n": 2, "q": "Hvad skal beboerne gøre?", "options": { "A": "Male vinduerne.", "B": "Flytte ting fra vindueskarmen.", "C": "Ringe til Kim.", "D": "Købe nye planter." }, "key": "B", "reason_en": "They must move plants and things from the window sill.", "evidence": "Husk at flytte planter og ting fra vindueskarmen." },
+              { "n": 3, "q": "Hvor er det sidste stop for bus 21 nu?", "options": { "A": "Banegården", "B": "Skolen", "C": "Torvet", "D": "Hospitalet" }, "key": "C", "reason_en": "The last stop is now Torvet.", "evidence": "Det sidste stop er nu Torvet." }
+            ]
+          },
+          "t2": {
+            "instructions_da": "Læs de 3 situationer og de 4 annoncer. Hvilken annonce passer til situationen? Der er 1 annonce, du ikke skal bruge.",
+            "ads": {
+              "A": "Brugt barnevogn sælges. Blå, god stand. 400 kr. Ring til Mette på 22 41 18 90.",
+              "B": "Gratis danskundervisning for voksne. Tirsdag og torsdag kl. 17-19 på biblioteket. Mød bare op.",
+              "C": "Vi søger rengøringshjælp til et kontor. 10 timer om ugen, om morgenen. Skriv til job@renthus.dk.",
+              "D": "Fodbold for børn 6-9 år. Hver onsdag kl. 16 på stadion. Det koster 200 kr. for et halvt år."
+            },
+            "items": [
+              { "n": 1, "q": "Samira vil gerne lære mere dansk. Hun arbejder om dagen.", "key": "B", "reason_en": "Free Danish classes in the evening (17-19) fit someone who works in the day.", "evidence": "Gratis danskundervisning for voksne. Tirsdag og torsdag kl. 17-19" },
+              { "n": 2, "q": "Tomas søger et arbejde. Han kan arbejde om morgenen.", "key": "C", "reason_en": "A cleaning job in the mornings.", "evidence": "Vi søger rengøringshjælp ... om morgenen." },
+              { "n": 3, "q": "Ali og Rana har en søn på 7 år. Han vil gerne spille bold.", "key": "D", "reason_en": "Football for children aged 6-9.", "evidence": "Fodbold for børn 6-9 år." }
+            ]
+          },
+          "t3a": {
+            "instructions_da": "Læs teksten. Der mangler 2 ord. Vælg det rigtige ord. Der er 3 ord, du ikke skal bruge.",
+            "title": "En sms til Jonas",
+            "text": "Hej Jonas. Jeg er syg i dag, så jeg kan ikke komme på [1]. Kan du sige det til chefen? Jeg ringer til lægen i [2].\nHilsen Peter",
+            "bank": { "A": "arbejde", "B": "stol", "C": "eftermiddag", "D": "bil", "E": "køkken" },
+            "items": [
+              { "n": 1, "key": "A", "reason_en": "'komme på arbejde' = come to work; the boss is mentioned next.", "evidence": "Kan du sige det til chefen?" },
+              { "n": 2, "key": "C", "reason_en": "'i eftermiddag' = this afternoon: the only word in the list that tells a time.", "evidence": "Jeg er syg i dag" }
+            ]
+          },
+          "t3b": {
+            "instructions_da": "Læs teksten. Der mangler 2 ord. Vælg det rigtige ord. Der er 3 ord, du ikke skal bruge.",
+            "title": "Indkøbsliste",
+            "text": "Vi skal have gæster på lørdag. Husk at købe 2 liter [1] og et stort [2] brød. Vi har nok kaffe.",
+            "bank": { "A": "mælk", "B": "sko", "C": "rugbrød", "D": "groft", "E": "kaffe" },
+            "items": [
+              { "n": 1, "key": "A", "reason_en": "'2 liter mælk' = 2 litres of milk; coffee they already have.", "evidence": "Vi har nok kaffe." },
+              { "n": 2, "key": "D", "reason_en": "'et stort groft brød' = a big wholemeal loaf; 'rugbrød' cannot stand before 'brød'.", "evidence": "et stort [2] brød" }
+            ]
+          },
+          "t4": {
+            "instructions_da": "Læs de 3 sms-samtaler. Vælg det rigtige svar. Sæt kryds ved A, B eller C.",
+            "texts": [
+              { "id": "a", "title": "Samtale 1", "body": "Nadia: Hej Eva. Skal vi gå en tur i parken i morgen?\nEva: Ja gerne, men først efter kl. 15. Jeg arbejder til kl. 14.30.\nNadia: Fint. Vi ses ved indgangen kl. 15.15." },
+              { "id": "b", "title": "Samtale 2", "body": "Omar: Hvor er bilnøglen?\nSara: Den ligger på bordet i entréen.\nOmar: Nej, der er den ikke.\nSara: Så se i min jakke. Undskyld!" },
+              { "id": "c", "title": "Samtale 3", "body": "Lars: Jeg kommer lidt for sent til mødet. Bussen holder stille.\nAnne: Det er ok. Vi starter med kaffe.\nLars: Tak. Jeg er der om 10 minutter." }
+            ],
+            "items": [
+              { "n": 1, "q": "Samtale 1: Hvornår mødes Nadia og Eva?", "options": { "A": "kl. 14.30", "B": "kl. 15", "C": "kl. 15.15" }, "key": "C", "reason_en": "They meet at the entrance at 15.15.", "evidence": "Vi ses ved indgangen kl. 15.15." },
+              { "n": 2, "q": "Samtale 2: Hvor er bilnøglen måske?", "options": { "A": "På bordet i entréen.", "B": "I Saras jakke.", "C": "I bilen." }, "key": "B", "reason_en": "It is not on the table; Sara says to look in her jacket.", "evidence": "Så se i min jakke." },
+              { "n": 3, "q": "Samtale 3: Hvorfor kommer Lars for sent?", "options": { "A": "Bussen holder stille.", "B": "Han drikker kaffe.", "C": "Han har glemt mødet." }, "key": "A", "reason_en": "The bus is standing still.", "evidence": "Bussen holder stille." }
+            ]
+          },
+          "t5": {
+            "instructions_da": "Læs e-mailen fra Maria. Udfyld blanketten med de informationer, der mangler.",
+            "title": "E-mail fra Maria Costa",
+            "text": "Hej\nJeg vil gerne gå til yoga hos jer. Jeg hedder Maria Costa, og jeg bor på Ahornvej 12 i 6400 Sønderborg. Mit telefonnummer er 31 22 45 67. Jeg kan kun komme om torsdagen, fordi jeg arbejder de andre dage.\nVenlig hilsen\nMaria",
+            "form_title": "Tilmelding til yoga",
+            "items": [
+              { "n": 1, "q": "Efternavn", "answer": "Costa", "accept": [], "reason_en": "Her surname is Costa.", "evidence": "Jeg hedder Maria Costa" },
+              { "n": 2, "q": "Adresse (vej og nummer)", "answer": "Ahornvej 12", "accept": ["Ahornvej 12, 6400 Sønderborg", "Ahornvej 12 6400 Sønderborg"], "reason_en": "She lives at Ahornvej 12.", "evidence": "jeg bor på Ahornvej 12" },
+              { "n": 3, "q": "By", "answer": "Sønderborg", "accept": ["6400 Sønderborg"], "reason_en": "The town is Sønderborg.", "evidence": "6400 Sønderborg" },
+              { "n": 4, "q": "Telefon", "answer": "31 22 45 67", "accept": ["31224567"], "reason_en": "Her phone number.", "evidence": "Mit telefonnummer er 31 22 45 67." },
+              { "n": 5, "q": "Hvilken dag vil du komme?", "answer": "torsdag", "accept": ["om torsdagen", "torsdage", "torsdagen"], "reason_en": "She can only come on Thursdays.", "evidence": "Jeg kan kun komme om torsdagen" }
+            ]
+          }
+        },
+        "writing": {
+          "w1": {
+            "A": { "prompt_da": "Skriv cirka 40 ord om emnet: Min fritid.", "content_points": ["Hvad laver du i din fritid?", "Hvornår og med hvem?", "Hvorfor kan du lide det?"], "model_just_pass": "I min fritid går jeg tur. Jeg går i parken med min hund. Det er om eftermiddagen. Jeg kan godt lide det, fordi det er godt for mig. Om lørdagen ser jeg fodbold med min bror.", "model_strong": "I min fritid spiller jeg badminton. Jeg spiller hver tirsdag aften i en klub med to venner fra danskskolen. Bagefter drikker vi kaffe og snakker dansk. Jeg kan godt lide det, fordi jeg får motion og møder nye mennesker.", "criteria_notes_en": { "just_pass": "Answers the topic in simple sentences; small errors, but the reader understands.", "strong": "About 40 words, all three points, linking words (fordi, bagefter), few errors." } },
+            "B": { "prompt_da": "Skriv cirka 40 ord om emnet: Min bolig.", "content_points": ["Hvor bor du?", "Hvordan er din bolig?", "Hvad kan du lide, og hvad kan du ikke lide?"], "model_just_pass": "Jeg bor i en lejlighed i Aarhus. Den har to værelser og et lille køkken. Jeg bor med min mand. Jeg kan lide altanen. Jeg kan ikke lide trappen, fordi den er lang.", "model_strong": "Jeg bor i en lejlighed på tredje sal i Aarhus sammen med min mand og vores datter. Lejligheden har tre værelser og en altan. Jeg kan godt lide altanen, fordi der er sol om morgenen, men der er ingen elevator.", "criteria_notes_en": { "just_pass": "Answers the topic in simple sentences; small errors, but the reader understands.", "strong": "About 40 words, all three points, linking words, few errors." } }
+          },
+          "w2": {
+            "prompt_da": "Du vil sælge 2 ting: en cykel og et bord. Skriv 2 opslag. Skriv om farve, stand og pris. Skriv også dit navn og din adresse i skemaet.",
+            "content_points": ["Opslag 1: cyklen (farve, stand, pris)", "Opslag 2: bordet (farve, stand, pris)", "Skema: navn og adresse"],
+            "model_just_pass": "Opslag 1: Cykel sælges. Den er rød. Den er god. Pris 500 kr.\nOpslag 2: Bord sælges. Det er hvidt og lidt gammelt. Pris 200 kr.\nNavn: Amir Hassan\nAdresse: Parkvej 5, 7100 Vejle",
+            "model_strong": "Opslag 1: Damecykel sælges. Den er sort, 3 år gammel og i god stand. Ny lygte. Pris: 600 kr. Ring på 40 11 22 33.\nOpslag 2: Spisebord sælges. Det er brunt, til 6 personer, og i fin stand. Pris: 350 kr.\nNavn: Amir Hassan\nAdresse: Parkvej 5, 7100 Vejle",
+            "criteria_notes_en": { "just_pass": "Both notices say what is sold with colour, condition and price; the form has a name and an address.", "strong": "Clear, complete notices with extra useful details; correct form." }
+          }
+        },
+        "oral": {
+          "topic_da": "Bolig og boligområde",
+          "sheets": [
+            { "picture_da": "Billede 1: En familie i en lejlighed. De spiser aftensmad ved et bord i stuen.", "prompt_da": "Fortæl om billede 1. Hvad ser du? Hvordan er det hos dig?", "model_da": "På billedet ser jeg en familie. De spiser aftensmad i stuen. Hos mig spiser vi også i stuen, fordi køkkenet er lille. Vi spiser kl. 18.", "examiner_questions": [ { "q": "Hvem bor du sammen med?", "model_da": "Jeg bor sammen med min kone og vores to børn." }, { "q": "Hvor mange værelser har I?", "model_da": "Vi har tre værelser og en stue." } ] },
+            { "picture_da": "Billede 2: Et boligområde med høje huse, en legeplads og et grønt område.", "prompt_da": "Fortæl om billede 2. Hvad ser du? Hvordan er dit boligområde?", "model_da": "Jeg ser høje huse og en legeplads. Mit boligområde ligner det. Der er en park tæt på, og der er mange børn.", "examiner_questions": [ { "q": "Hvad kan du lide ved dit boligområde?", "model_da": "Jeg kan lide parken, fordi børnene kan lege der." }, { "q": "Er der noget, du ikke kan lide?", "model_da": "Der er meget støj om aftenen fra vejen." } ] },
+            { "picture_da": "Billede 3: En mand bærer en kasse ind i et nyt hus. Der står en flyttebil foran.", "prompt_da": "Fortæl om billede 3. Hvad ser du? Har du prøvet at flytte?", "model_da": "Manden flytter. Han bærer en kasse ind i et nyt hus. Jeg flyttede sidste år fra Odense til Vejle. Det var hårdt, men mine venner hjalp mig.", "examiner_questions": [ { "q": "Hvorfor flyttede du?", "model_da": "Fordi jeg fik arbejde i Vejle." }, { "q": "Hvem hjalp dig?", "model_da": "Mine venner og min bror hjalp mig." } ] }
+          ],
+          "extra": { "prompt_da": "Eksaminator stiller nogle spørgsmål om emnet.", "model_da": "Jeg kan bedst lide stuen, fordi vi er sammen der. I mit hjemland boede vi i et stort hus med min familie. I fremtiden vil jeg gerne have en have.", "examiner_questions": [ { "q": "Hvilket rum kan du bedst lide? Hvorfor?", "model_da": "Jeg kan bedst lide stuen, fordi vi er sammen der om aftenen." }, { "q": "Hvordan boede du i dit hjemland?", "model_da": "Vi boede i et stort hus med hele familien." }, { "q": "Hvordan vil du gerne bo i fremtiden?", "model_da": "Jeg vil gerne bo i et hus med en have." } ] }
+        }
+      },
+      {
+        "id": "PD1-M2",
+        "reading": {
+          "t1a": {
+            "instructions_da": "Læs de 3 tekster. Svar kort på de 3 spørgsmål.",
+            "texts": [
+              { "id": "a", "title": "Lægehuset", "body": "Telefontid: kl. 8-9 hver dag.\nHar du brug for en tid, så ring i telefontiden eller book på nettet.\nVi har lukket den 24. december." },
+              { "id": "b", "title": "Genbrug i gården", "body": "Glas og flasker skal i den grønne container. Papir skal i den blå container. Haveaffald må ikke stå i gården." },
+              { "id": "c", "title": "Fra danskskolen", "body": "Næste uge har vi ikke undervisning om mandagen. Vi ses om onsdagen kl. 9 i lokale 3." }
+            ],
+            "items": [
+              { "n": 1, "q": "Hvornår kan du ringe til lægen?", "answer": "kl. 8-9", "accept": ["8-9", "fra 8 til 9", "klokken 8-9", "mellem 8 og 9", "kl. 8 til 9", "hver dag kl. 8-9"], "reason_en": "Phone time is 8-9.", "evidence": "Telefontid: kl. 8-9 hver dag." },
+              { "n": 2, "q": "Hvor skal papir hen?", "answer": "i den blå container", "accept": ["den blå container", "blå container", "i den blå", "den blå"], "reason_en": "Paper goes in the blue container.", "evidence": "Papir skal i den blå container." },
+              { "n": 3, "q": "Hvilken dag er der undervisning i næste uge?", "answer": "onsdag", "accept": ["om onsdagen", "onsdagen", "onsdag kl. 9"], "reason_en": "Class is on Wednesday.", "evidence": "Vi ses om onsdagen kl. 9" }
+            ]
+          },
+          "t1b": {
+            "instructions_da": "Læs de 3 tekster. Vælg det rigtige svar. Sæt kryds ved A, B, C eller D.",
+            "texts": [
+              { "id": "a", "title": "Tilbud i Super-Køb", "body": "Kun i denne uge: Æbler 10 kr. for 1 kg. Kaffe 2 pakker for 50 kr. Butikken har åbent alle dage kl. 7-21." },
+              { "id": "b", "title": "Tandlægen", "body": "Kære Hassan\nDu har tid hos tandlægen torsdag den 3. maj kl. 10.30. Kan du ikke komme, så ring senest dagen før.\nVenlig hilsen Tandklinikken" },
+              { "id": "c", "title": "Fest i foreningen", "body": "Vi holder sommerfest lørdag den 20. juni kl. 14. Tag noget mad med til et fælles bord. Der er musik og leg for børnene." }
+            ],
+            "items": [
+              { "n": 1, "q": "Hvad koster 1 kg æbler?", "options": { "A": "7 kr.", "B": "10 kr.", "C": "21 kr.", "D": "50 kr." }, "key": "B", "reason_en": "Apples: 10 kr. for 1 kg.", "evidence": "Æbler 10 kr. for 1 kg." },
+              { "n": 2, "q": "Hvad skal Hassan gøre, hvis han ikke kan komme?", "options": { "A": "Skrive en e-mail.", "B": "Komme om fredagen.", "C": "Ringe senest dagen før.", "D": "Ringe torsdag kl. 10.30." }, "key": "C", "reason_en": "He must phone at the latest the day before.", "evidence": "så ring senest dagen før" },
+              { "n": 3, "q": "Hvad skal man tage med til festen?", "options": { "A": "Musik.", "B": "Noget mad.", "C": "En gave.", "D": "Et bord." }, "key": "B", "reason_en": "Bring some food for a shared table.", "evidence": "Tag noget mad med til et fælles bord." }
+            ]
+          },
+          "t2": {
+            "instructions_da": "Læs de 3 situationer og de 4 annoncer. Hvilken annonce passer til situationen? Der er 1 annonce, du ikke skal bruge.",
+            "ads": {
+              "A": "Lejlighed til leje. 2 værelser, 55 m², tæt på stationen. 6.500 kr. om måneden.",
+              "B": "Lektiecafé for børn i 3.-6. klasse. Mandag og onsdag kl. 15-17 på skolen. Gratis.",
+              "C": "Frisør Klip & Krøl. Herreklip 150 kr. Om lørdagen skal du ikke bestille tid.",
+              "D": "Brugte møbler billigt. Sofaer, borde og senge. Vi kører møblerne hjem til dig."
+            },
+            "items": [
+              { "n": 1, "q": "Fatima har en datter i 4. klasse. Hun har brug for hjælp til sine lektier.", "key": "B", "reason_en": "Homework café for children in grades 3-6.", "evidence": "Lektiecafé for børn i 3.-6. klasse." },
+              { "n": 2, "q": "Jan har lige fået en ny lejlighed, men han har ingen seng og ingen bil.", "key": "D", "reason_en": "Cheap used furniture, delivered home.", "evidence": "Vi kører møblerne hjem til dig." },
+              { "n": 3, "q": "Kofi vil klippe håret på lørdag, men han har ikke bestilt tid.", "key": "C", "reason_en": "No booking on Saturdays.", "evidence": "Om lørdagen skal du ikke bestille tid." }
+            ]
+          },
+          "t3a": {
+            "instructions_da": "Læs teksten. Der mangler 2 ord. Vælg det rigtige ord. Der er 3 ord, du ikke skal bruge.",
+            "title": "En besked til naboen",
+            "text": "Hej Birgit. Vi holder fødselsdag for vores søn på lørdag. Der kommer mange børn, så der bliver lidt [1]. Vi er færdige kl. 18. Undskyld og tak for din [2].\nHilsen Leila",
+            "bank": { "A": "larm", "B": "forståelse", "C": "stol", "D": "cykel", "E": "vindue" },
+            "items": [
+              { "n": 1, "key": "A", "reason_en": "Many children → a bit of noise ('larm').", "evidence": "Der kommer mange børn" },
+              { "n": 2, "key": "B", "reason_en": "'tak for din forståelse' = thank you for your understanding.", "evidence": "Undskyld og tak for din [2]." }
+            ]
+          },
+          "t3b": {
+            "instructions_da": "Læs teksten. Der mangler 2 ord. Vælg det rigtige ord. Der er 3 ord, du ikke skal bruge.",
+            "title": "Mit nye arbejde",
+            "text": "Jeg har fået nyt arbejde på et [1]. Jeg laver mad til de gamle mennesker. Jeg starter kl. 7, så jeg skal tidligt [2] om morgenen.",
+            "bank": { "A": "plejehjem", "B": "op", "C": "ned", "D": "skole", "E": "sove" },
+            "items": [
+              { "n": 1, "key": "A", "reason_en": "Cooking for old people → a care home ('plejehjem').", "evidence": "Jeg laver mad til de gamle mennesker." },
+              { "n": 2, "key": "B", "reason_en": "'stå tidligt op' → 'tidligt op' = get up early.", "evidence": "Jeg starter kl. 7" }
+            ]
+          },
+          "t4": {
+            "instructions_da": "Læs de 3 sms-samtaler. Vælg det rigtige svar. Sæt kryds ved A, B eller C.",
+            "texts": [
+              { "id": "a", "title": "Samtale 1", "body": "Mor: Kan du hente Ida i børnehaven i dag?\nFar: Ja, men jeg har møde til kl. 16.\nMor: Børnehaven lukker kl. 17, så det er fint." },
+              { "id": "b", "title": "Samtale 2", "body": "Ahmed: Vil du med i biografen i aften?\nJens: Jeg kan ikke i aften. Jeg skal passe min lillebror. Hvad med fredag?\nAhmed: Fredag er god." },
+              { "id": "c", "title": "Samtale 3", "body": "Mira: Jeg har købt for meget brød. Vil du have noget?\nTina: Ja tak! Jeg kommer forbi efter arbejde.\nMira: Jeg er hjemme fra kl. 17." }
+            ],
+            "items": [
+              { "n": 1, "q": "Samtale 1: Hvem henter Ida i dag?", "options": { "A": "Mor.", "B": "Far.", "C": "Ingen." }, "key": "B", "reason_en": "Dad says yes; the kindergarten closes at 17, after his meeting.", "evidence": "Far: Ja, men jeg har møde til kl. 16." },
+              { "n": 2, "q": "Samtale 2: Hvornår går Ahmed og Jens i biografen?", "options": { "A": "I aften.", "B": "På fredag.", "C": "I morgen tidlig." }, "key": "B", "reason_en": "Jens cannot tonight; they agree on Friday.", "evidence": "Fredag er god." },
+              { "n": 3, "q": "Samtale 3: Hvad vil Mira give Tina?", "options": { "A": "Brød.", "B": "Kaffe.", "C": "En kage." }, "key": "A", "reason_en": "Mira bought too much bread.", "evidence": "Jeg har købt for meget brød." }
+            ]
+          },
+          "t5": {
+            "instructions_da": "Læs sms'en fra Daniel. Udfyld blanketten med de informationer, der mangler.",
+            "title": "Sms fra Daniel Kowalski",
+            "text": "Hej. Jeg vil gerne låne en kolonihave i sommer. Jeg hedder Daniel Kowalski og er 34 år. Jeg bor på Søgade 8, 2. th. i 8700 Horsens. Ring på 26 90 13 58. Jeg vil gerne starte den 1. maj.",
+            "form_title": "Ansøgning om kolonihave",
+            "items": [
+              { "n": 1, "q": "Fornavn", "answer": "Daniel", "accept": [], "reason_en": "First name Daniel.", "evidence": "Jeg hedder Daniel Kowalski" },
+              { "n": 2, "q": "Alder", "answer": "34", "accept": ["34 år"], "reason_en": "He is 34.", "evidence": "er 34 år" },
+              { "n": 3, "q": "Adresse (vej og nummer)", "answer": "Søgade 8, 2. th.", "accept": ["Søgade 8", "Søgade 8 2. th.", "Søgade 8, 2. th", "Søgade 8 2 th"], "reason_en": "He lives at Søgade 8, 2. th.", "evidence": "Jeg bor på Søgade 8, 2. th." },
+              { "n": 4, "q": "Postnummer og by", "answer": "8700 Horsens", "accept": ["8700", "Horsens"], "reason_en": "8700 Horsens.", "evidence": "i 8700 Horsens" },
+              { "n": 5, "q": "Startdato", "answer": "1. maj", "accept": ["den 1. maj", "1 maj", "1/5"], "reason_en": "He wants to start on 1 May.", "evidence": "Jeg vil gerne starte den 1. maj." }
+            ]
+          }
+        },
+        "writing": {
+          "w1": {
+            "A": { "prompt_da": "Skriv cirka 40 ord om emnet: Mit arbejde.", "content_points": ["Hvad arbejder du med (eller vil du gerne arbejde med)?", "Hvornår arbejder du?", "Hvad kan du lide ved arbejdet?"], "model_just_pass": "Jeg arbejder i en butik. Jeg arbejder fra kl. 8 til kl. 15. Jeg sætter varer på hylder. Jeg kan lide mine kolleger. De er søde. Jeg taler dansk på arbejdet.", "model_strong": "Jeg arbejder som køkkenhjælp på en skole. Jeg møder kl. 7 og har fri kl. 14, mandag til fredag. Jeg kan godt lide arbejdet, fordi jeg laver mad, og børnene siger tak. Min chef hjælper mig med dansk.", "criteria_notes_en": { "just_pass": "Answers the topic in simple sentences; small errors, but the reader understands.", "strong": "About 40 words, all three points, linking words, few errors." } },
+            "B": { "prompt_da": "Skriv cirka 40 ord om emnet: Min familie.", "content_points": ["Hvem er der i din familie?", "Hvor bor de?", "Hvad laver I sammen?"], "model_just_pass": "Min familie er min mand og to børn. Vi bor i Kolding. Min mor bor i Syrien. Om søndagen går vi en tur. Vi spiser også sammen om aftenen.", "model_strong": "Min familie er min mand, vores søn på 8 år og vores datter på 5 år. Vi bor i Kolding, men mine forældre bor stadig i Syrien. Vi taler med dem hver søndag. Om sommeren tager vi til stranden sammen.", "criteria_notes_en": { "just_pass": "Answers the topic in simple sentences; small errors, but the reader understands.", "strong": "About 40 words, all three points, linking words, few errors." } }
+          },
+          "w2": {
+            "prompt_da": "Du vil sælge 2 ting: en sofa og en barnevogn. Skriv 2 opslag. Skriv om farve, stand og pris. Skriv også dit navn og din adresse i skemaet.",
+            "content_points": ["Opslag 1: sofaen (farve, stand, pris)", "Opslag 2: barnevognen (farve, stand, pris)", "Skema: navn og adresse"],
+            "model_just_pass": "Opslag 1: Sofa sælges. Den er grå. Den er god. 800 kr.\nOpslag 2: Barnevogn sælges. Den er grøn. Den er lidt gammel. 300 kr.\nNavn: Leyla Ahmadi\nAdresse: Strandvej 21, 6000 Kolding",
+            "model_strong": "Opslag 1: Grå sofa til 3 personer sælges. Den er 2 år gammel og i god stand. Pris: 900 kr. Skal hentes.\nOpslag 2: Grøn barnevogn sælges. Den er brugt, men ren og hel. Pris: 350 kr. Ring på 52 61 70 80.\nNavn: Leyla Ahmadi\nAdresse: Strandvej 21, 6000 Kolding",
+            "criteria_notes_en": { "just_pass": "Both notices say what is sold with colour, condition and price; the form has a name and an address.", "strong": "Clear, complete notices with extra useful details; correct form." }
+          }
+        },
+        "oral": {
+          "topic_da": "Arbejde",
+          "sheets": [
+            { "picture_da": "Billede 1: En kvinde arbejder i et supermarked. Hun sætter varer på en hylde.", "prompt_da": "Fortæl om billede 1. Hvad ser du? Hvad arbejder du med?", "model_da": "Kvinden arbejder i et supermarked. Hun sætter mælk på hylden. Jeg arbejder også i en butik. Jeg står ved kassen.", "examiner_questions": [ { "q": "Hvornår arbejder du?", "model_da": "Jeg arbejder om morgenen fra kl. 7 til kl. 13." }, { "q": "Hvordan kommer du på arbejde?", "model_da": "Jeg cykler. Det tager 15 minutter." } ] },
+            { "picture_da": "Billede 2: Kolleger drikker kaffe sammen i en pause.", "prompt_da": "Fortæl om billede 2. Hvad ser du? Hvordan er dine kolleger?", "model_da": "Jeg ser nogle kolleger. De holder pause og drikker kaffe. Mine kolleger er søde. Vi spiser frokost sammen kl. 12.", "examiner_questions": [ { "q": "Hvad taler I om i pausen?", "model_da": "Vi taler om weekenden og om vores børn." }, { "q": "Taler du dansk på arbejdet?", "model_da": "Ja, jeg taler dansk hele dagen. Det hjælper mig." } ] },
+            { "picture_da": "Billede 3: En mand sidder til en jobsamtale på et kontor.", "prompt_da": "Fortæl om billede 3. Hvad ser du? Har du været til jobsamtale?", "model_da": "Manden er til jobsamtale. Han er lidt nervøs. Jeg var til jobsamtale sidste år. Jeg fik jobbet.", "examiner_questions": [ { "q": "Hvad spurgte de om?", "model_da": "De spurgte om mit arbejde i mit hjemland." }, { "q": "Hvordan fik du jobbet?", "model_da": "Min sprogskole hjalp mig med at skrive en ansøgning." } ] }
+          ],
+          "extra": { "prompt_da": "Eksaminator stiller nogle spørgsmål om emnet.", "model_da": "Jeg kan bedst lide at hjælpe kunderne. I mit hjemland var jeg lærer. I fremtiden vil jeg gerne arbejde med børn.", "examiner_questions": [ { "q": "Hvad kan du bedst lide ved dit arbejde? Hvorfor?", "model_da": "Jeg kan bedst lide at hjælpe kunderne, fordi de er glade." }, { "q": "Hvad arbejdede du med i dit hjemland?", "model_da": "Jeg var lærer på en skole." }, { "q": "Hvad vil du gerne arbejde med i fremtiden?", "model_da": "Jeg vil gerne arbejde i en børnehave." } ] }
+        }
+      }
+    ]
+  }
+}

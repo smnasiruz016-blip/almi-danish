@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { TRACKS, examsByTrack } from "@/lib/dk/registry";
 import { HeroAccountLink } from "@/components/dk/HeroAccountLink";
+import { BySignIn } from "@/components/BySignIn";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 import { CITIZENSHIP_RULE, DECIDES, IR_PASS, LISTENING_DRILLS, MB_PASS, NO_LISTENING, PASS_RULE, PD2_LEVEL, PD3_LEVEL, RESIDENCE_FAST, RESIDENCE_FOUR, RESIDENCE_RULE } from "@/lib/dk/exam-facts";
 import { CURRENT_AS_OF, PACK_FULL, PACK_LINE } from "@/lib/dk/pack-2026";
@@ -56,9 +57,14 @@ const PRICING_LINES = [
   "Full access to Writing & Speaking AI-evaluation modules across every track (speaking answers are typed and graded as text)",
   "Free, unlimited auto-marked Reading, Listening and knowledge-test practice",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official SIRI result",
-  `${PACK_LINE}, plus short timed mocks for every exam`,
+  `${PACK_LINE}, plus shorter timed mocks`,
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
+
+// RR-495 · a signed-in learner's 48 hours began at sign-up: they are never offered them again, nor sent to sign up.
+const PRICE_SIGNED_IN = "$12/month unlocks unlimited AI feedback and the complete timed mocks. Cancel anytime.";
+const COST_Q = "How much does AlmiDanish cost?";
+const COST_SIGNED_IN = "$12/month. Cancel anytime. Reading, Listening and knowledge-test practice are free. Unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the complete timed mocks are part of the subscription.";
 
 const FAQ = [
   {
@@ -98,7 +104,7 @@ const FAQ = [
     a: "No. Every text, audio transcript, writing task, speaking prompt and knowledge question is original, written from scratch to mirror the real task types. We never copy or reproduce the official question banks or Ministry material.",
   },
   {
-    q: "How much does AlmiDanish cost?",
+    q: COST_Q,
     a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and knowledge-test practice are free. In your first 48 hours you also get Writing and Speaking practice with one AI-scored answer of each; unlimited AI feedback and the timed mocks are part of the subscription.",
   },
 ] as const;
@@ -180,16 +186,19 @@ export default function Home() {
               criteria, so you know exactly what to work on next.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                href="/signup"
-                className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30"
-              >
-                Try free for 48 hours
-              </Link>
+              <BySignIn
+                signedOut={<Link
+                  href="/signup"
+                  className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30"
+                >
+                  Try free for 48 hours
+                </Link>}
+                signedIn={null}
+              />
               <HeroAccountLink />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              Try free for 48 hours, no card. Then $12/month · Cancel anytime · Reading &amp; Listening free · Original material, never copied
+              <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month" signedIn="$12/month for AI feedback and the complete mocks" /> · Cancel anytime · Reading &amp; Listening free · Original material, never copied
             </p>
           </div>
           <ReadinessMockup />
@@ -231,12 +240,12 @@ export default function Home() {
             <Link href="/exams/facts" className="font-semibold text-almi-coral-deep underline">Test parts, pass marks, dates and fees</Link>
           </p>
           <div className="mt-8">
-            <Link
-              href="/signup"
-              className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-            >
-              Practise Prøve i Dansk 3 — free for 48 hours
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
+                Practise Prøve i Dansk 3 — free for 48 hours
+              </Link>}
+              signedIn={<Link href="/practice/prove-i-dansk-3" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">Practise Prøve i Dansk 3</Link>}
+            />
           </div>
         </div>
       </section>
@@ -297,7 +306,7 @@ export default function Home() {
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
-          <p className="mt-3 text-xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month. Cancel anytime.</p>
+          <p className="mt-3 text-xl font-semibold text-almi-ink"><BySignIn signedOut="Try free for 48 hours, no card. Then $12/month. Cancel anytime." signedIn={PRICE_SIGNED_IN} /></p>
           <ul className="mx-auto mt-6 max-w-xl space-y-2 text-left text-sm text-almi-text">
             {PRICING_LINES.map((line) => (
               <li key={line} className="flex items-start gap-2">
@@ -310,9 +319,12 @@ export default function Home() {
             25% of AlmiDanish proceeds fund the Shamool Foundation&apos;s social mission — free primary-school education and daily hot meals for underprivileged children in Lahore, Pakistan.
           </p>
           <div className="mt-8">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
-              Try free for 48 hours
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
+                Try free for 48 hours
+              </Link>}
+              signedIn={<Link href="/pricing" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">See the plan</Link>}
+            />
           </div>
           <p className="mt-4 text-sm text-almi-text-muted">
             <Link href="/pricing" className="underline hover:text-almi-ink">See full pricing</Link>
@@ -328,7 +340,7 @@ export default function Home() {
             {FAQ.map((f) => (
               <div key={f.q} className="rounded-2xl border border-almi-bg-peach bg-almi-bg p-6">
                 <dt className="text-lg font-semibold text-almi-ink">{f.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text">{f.a}</dd>
+                <dd className="mt-2 text-sm text-almi-text">{f.q === COST_Q ? <BySignIn signedOut={f.a} signedIn={COST_SIGNED_IN} /> : f.a}</dd>
               </div>
             ))}
           </dl>
@@ -342,13 +354,16 @@ export default function Home() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Practise honestly. Walk in ready.</h2>
           <p className="mt-3 text-base text-almi-text">
-            Every Danish exam at your level, honest readiness estimates, 100% original material. Try
-            free for 48 hours, no card. Then $12/month.
+            Every Danish exam at your level, honest readiness estimates, 100% original material.{" "}
+            <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month." signedIn="Your practice is waiting." />
           </p>
           <div className="mt-8">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
-              Try free for 48 hours
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
+                Try free for 48 hours
+              </Link>}
+              signedIn={<Link href="/practice" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">Go to your practice</Link>}
+            />
           </div>
         </div>
       </section>

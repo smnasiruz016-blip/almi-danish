@@ -15,8 +15,8 @@ import {
   hasUnfinished, newDeadline, packKey, parseStored, phaseOnLoad, resumeIndex, secondsLeft, type StoredSection,
 } from "@/lib/dk/pack-clock";
 import {
-  GRADES, average, bandGrade, gradeName, oralGrade, passes, readingGrade, writingGrade,
-  type Grade, type PackChart, type PackMark, type PackMockClient, type PackPart, type PackQuestion, type PackReveal, type PackSpeakTask,
+  GRADES, PD1_RESULTS, average, bandGrade, gradeName, oralGrade, passes, pd1Passes, readingGrade, writingGrade,
+  type Grade, type Pd1Result, type PackChart, type PackMark, type PackMockClient, type PackPart, type PackQuestion, type PackReveal, type PackSpeakTask,
 } from "@/lib/dk/pack-shared";
 import { MIN_GRADE_CHARS, countWords, gradableLength } from "@/lib/dk/length";
 import { gradeProductive, type AiFeedback } from "./shared";
@@ -557,6 +557,29 @@ function GradeEstimate({ group, reading, writing, oral, waiting }: { group: "pd2
     </section>
   );
 }
+/** Prøve i Dansk 1: no grades. The learner sets the two results from the marks and the model answers. */
+function Pd1Estimate({ reading }: { reading: { right: number; of: number } }) {
+  const [res, setRes] = useState<{ written: Pd1Result; oral: Pd1Result }>({ written: "acceptabel", oral: "acceptabel" });
+  const pick = (label: string, value: Pd1Result, change: (r: Pd1Result) => void) => (
+    <label className="text-sm font-medium text-almi-ink">{label}
+      <select value={value} onChange={(e) => change(e.target.value as Pd1Result)} lang={DA} className={FIELD}>{PD1_RESULTS.map((r) => <option key={r} value={r}>{r}</option>)}</select>
+    </label>
+  );
+  const ok = pd1Passes(res.written, res.oral);
+  return (
+    <section className={CARD} aria-label="Result estimate">
+      <p className={EYEBROW}>AlmiDanish estimate · not an official result</p>
+      <h2 className="mt-1 text-2xl font-semibold text-almi-ink">{ok ? "Passed, with these two results" : "Not passed, with these two results"}</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        {pick(`Written: reading (${reading.right} of ${reading.of}) and writing`, res.written, (r) => setRes((x) => ({ ...x, written: r })))}
+        {pick("Oral", res.oral, (r) => setRes((x) => ({ ...x, oral: r })))}
+      </div>
+      <p className="mt-3 text-sm text-almi-text">
+        Prøve i Dansk 1 gives no grades. The written part and the oral part each get <span lang={DA}>god</span>, <span lang={DA}>acceptabel</span> or <span lang={DA}>under niveau</span>. You pass when both are <span lang={DA}>god</span> or <span lang={DA}>acceptabel</span>. A written <span lang={DA}>under niveau</span> still passes with an oral <span lang={DA}>god</span>; an oral <span lang={DA}>under niveau</span> does not pass. How many reading points make <span lang={DA}>acceptabel</span> is not published, so set the two results yourself from your marks and the model answers.
+      </p>
+    </section>
+  );
+}
 function Review({ mock, reveal, saved, answers: first, recordings }: { mock: PackMockClient; reveal: PackReveal; saved: boolean; answers: Answers; recordings: Record<string, string> }) {
   const marks = useMemo(() => new Map(reveal.marks.map((m) => [m.id, m])), [reveal]);
   const [answers, setAnswers] = useState(first);
@@ -650,6 +673,7 @@ function Review({ mock, reveal, saved, answers: first, recordings }: { mock: Pac
         {score ? <ul className="mt-3 space-y-1 text-sm text-almi-text">{score.parts.map((p) => <li key={p.name}><span lang={DA}>{p.name}</span>: {p.right} of {p.of}</li>)}</ul> : null}
         <p className="mt-3 text-xs text-almi-text-muted">{saved ? "Your answers are saved in your account." : "Your answers could not be saved in your account. This page still shows everything."}</p>
       </section>
+      {mock.group === "pd1" && score ? <Pd1Estimate reading={score} /> : null}
       {(mock.group === "pd2" || mock.group === "pd3") && score ? (
         <GradeEstimate group={mock.group} reading={score} writing={writingGrade(mock.group, gradeOf(writes[0].key), gradeOf(writes[1].key))} oral={oralGrade(speaks.map((t) => gradeOf(t.key)))} waiting={Object.values(ai).some((x) => x.status === "waiting")} />
       ) : null}

@@ -5,7 +5,7 @@
 //   npx tsx scripts/gates/rr489-world-class.mts --red=all   inject each fault in memory; exit 0 only if EVERY fault is
 //                                                           caught by ITS OWN rule
 //
-//  G1  SHAPE     12 mocks with the times, counts and pass rules of the 2026 order and danskogproever.dk; no listening part
+//  G1  SHAPE     14 mocks with the times, counts and pass rules of the 2026 order and danskogproever.dk; no listening part
 //  G2  KEYS      the key is an option; every reason, source and evidence is there; the evidence stands in its text
 //  G3  AUDIO     every sound is a real mp3 (over 3 KB); only the two Danish voices; every linked sound is in the list
 //  G4  PICTURES  every picture exists, differs from the others, holds no script or link; the chart shows the pack's numbers
@@ -16,7 +16,10 @@
 //  G9  CLAIMS    the retired claims are nowhere in src; the approved sentences are on their pages
 //  G10 FACTS     every fact has an official link; the approved sentences are word for word
 //  G11 ROWS      one database row per question and task, unique ids, none equal to a served item
-//  G12 GRADES    the 7-step estimate: oral counts double, 2.0 passes, PD3 part 2 decides
+//  G12 GRADES    the 7-step estimate: oral counts double, 2.0 passes, PD3 part 2 decides; PD1 god/acceptabel/under niveau
+//  RR-495: G1 also holds Prøve i Dansk 1 to the 2026 sheet (danskogproever.dk, read 21 Dec 2026): reading tasks 1A, 1B, 2,
+//          3A, 3B, 4, 5 with 3/3/3/2/2/3 questions and a form; 1B four options, 4 three, 2 four ads, 3A/3B five words; writing
+//          about 40 words (A or B) then notices and a form; oral three picture sheets and extra questions
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import * as pack from "../../src/lib/dk/pack-2026";
@@ -64,6 +67,7 @@ const MUST: [string, RegExp, string][] = [
   ["src/app/mock/full/[slug]/page.tsx", /!hasPaidAccess\(user\) \?[\s\S]*<PackMockRunner mock=\{m\}/, "the paid check on the mock page"],
   ["src/lib/dk/grade-attempt.ts", /if \(isPackId\(itemId\)\) return \{ ok: false/, "that practice cannot reveal a mock key"],
   ["src/components/dk/PackMockRunner.tsx", /AlmiDanish estimate · not an official result/, "the estimate label on the grade"],
+  ["src/components/dk/PackMockRunner.tsx", /Prøve i Dansk 1 gives no grades[\s\S]*mock\.group === "pd1" && score \? <Pd1Estimate/, "the Prøve i Dansk 1 result rule, not a 7-step grade"],
   ["src/components/dk/PackMockRunner.tsx", /the recording stays on this device/, "where the recording goes"],
   ["src/components/dk/PackMockRunner.tsx", /sends the sound to its own speech service/, "where dictation sends the sound"],
   ["src/components/dk/PackMockRunner.tsx", /Current affairs, as of \{day\(q\.asOf\)\}/, "the date on a current-affairs question"],
@@ -90,6 +94,7 @@ const real = (): World => ({
 const flat = (s: string) => s.toLowerCase().replace(/[«»"“”'’.,;:!?…()\s–—-]+/g, " ").trim();
 const served: string[] = getItems().map((i) => flat(`${i.prompt} ${JSON.stringify(i.payload)}`));
 const SHAPE: Record<string, { n: number; minutes: string; keys: number; pictures: number }> = {
+  pd1: { n: 2, minutes: "75,45,15", keys: 21, pictures: 3 },
   pd2: { n: 3, minutes: "30,60,90,20", keys: 35, pictures: 3 }, pd3: { n: 3, minutes: "25,65,150,15", keys: 31, pictures: 4 },
   indfodsret: { n: 3, minutes: "45", keys: 45, pictures: 0 }, medborger: { n: 3, minutes: "30", keys: 25, pictures: 0 },
 };
@@ -105,6 +110,21 @@ function check(w: World): string[] {
       if (minutes !== s.minutes || m.keys.size !== s.keys) bad(`G1 SHAPE ${m.page.slug}: ${m.keys.size} questions, ${minutes} minutes; must be ${s.keys}, ${s.minutes}`);
       if (m.page.sections.some((x) => /lytte|listening/i.test(x.name))) bad(`G1 SHAPE ${m.page.slug} has a listening part`);
     }
+  }
+  for (const m of P.PACK_MOCKS.filter((x) => x.page.group === "pd1")) {
+    const s = m.page.slug, [read, write, oral] = m.page.sections, qs = (read?.parts ?? []).filter((p): p is Extract<shared.PackPart, { kind: "quiz" | "match" | "short" }> => p.kind === "quiz" || p.kind === "match" || p.kind === "short");
+    const shape = qs.map((p) => `${p.title}:${p.kind}:${p.items.length}`).join();
+    if (shape !== "Opgave 1A:short:3,Opgave 1B:quiz:3,Opgave 2:match:3,Opgave 3A:match:2,Opgave 3B:match:2,Opgave 4:quiz:3,Opgave 5:short:5") bad(`G1 SHAPE ${s}: the reading tasks are ${shape}`);
+    for (const p of qs) {
+      const want = p.title === "Opgave 1B" ? 4 : p.title === "Opgave 4" ? 3 : 0;
+      if (p.kind === "quiz" && p.items.some((i) => i.options.length !== want)) bad(`G1 SHAPE ${s} ${p.title}: not ${want} options`);
+      if (p.kind === "match" && p.bank.length !== (p.title === "Opgave 2" ? 4 : 5)) bad(`G1 SHAPE ${s} ${p.title}: ${p.bank.length} in the list`);
+    }
+    if (/lyt|listen/i.test(JSON.stringify(m.page.sections.map((x) => x.name)))) bad(`G1 SHAPE ${s} has a listening part`);
+    const w = write?.parts ?? [];
+    if (w.length !== 2 || w[0].kind !== "write" || w[0].choices?.length !== 2 || !/40 words/.test(w[0].note ?? "") || w[1].kind !== "write" || !/opslag/i.test(w[1].prompt) || !/skema/i.test(w[1].prompt)) bad(`G1 SHAPE ${s}: writing is not 40 words (A or B), then notices and a form`);
+    const sp = oral?.parts[0];
+    if (sp?.kind !== "speak" || sp.tasks.length !== 4 || sp.tasks.slice(0, 3).some((t) => t.pictures.length !== 1) || sp.tasks[3].pictures.length) bad(`G1 SHAPE ${s}: the oral test is not three picture sheets and extra questions`);
   }
   for (const m of P.PACK_MOCKS) {
     const r = m.page.real, want = m.page.group === "indfodsret" ? "45/36/5/4" : m.page.group === "medborger" ? "25/20" : "";
@@ -215,6 +235,7 @@ function check(w: World): string[] {
   if (S.writingGrade("pd3", 12, 0) >= 2 || S.writingGrade("pd3", 12, null) >= 2) bad("G12 GRADES Prøve i Dansk 3 passes writing without part 2");
   if (S.writingGrade("pd2", 12, null) >= 2) bad("G12 GRADES Prøve i Dansk 2 passes writing with part 1 only");
   if (S.readingGrade(0, 35) !== -3 || S.readingGrade(35, 35) !== 12) bad("G12 GRADES the reading estimate does not run from −3 to 12");
+  if (!S.pd1Passes("acceptabel", "acceptabel") || !S.pd1Passes("under niveau", "god") || S.pd1Passes("under niveau", "acceptabel") || S.pd1Passes("god", "under niveau")) bad("G12 GRADES the Prøve i Dansk 1 pass rule is wrong");
   return out;
 }
 
@@ -232,6 +253,12 @@ const FAULTS: [string, string, (w: World) => World][] = [
   ["PD3 writing lasts two hours", "G1", edit("prove-i-dansk-3-2", (m) => { m.page.sections[2].minutes = 120; })],
   ["a listening part comes back", "G1", edit("prove-i-dansk-2-1", (m) => { m.page.sections[1].name = "Lytteforståelse"; })],
   ["PD3 task B has two statements again", "G1", edit("prove-i-dansk-3-1", (m) => { for (const p of m.page.sections[2].parts) if (p.kind === "write" && p.choices) p.choices[1].statements.length = 2; })],
+  ["PD1 gets a listening part", "G1", edit("prove-i-dansk-1-1", (m) => { m.page.sections[0].name = "Lytning"; })],
+  ["PD1 reading is one hour", "G1", edit("prove-i-dansk-1-2", (m) => { m.page.sections[0].minutes = 60; })],
+  ["PD1 task 1B has three options", "G1", edit("prove-i-dansk-1-1", (m) => { for (const p of m.page.sections[0].parts) if (p.kind === "quiz" && p.title === "Opgave 1B") for (const i of p.items) i.options.length = 3; })],
+  ["PD1 loses its form task", "G1", edit("prove-i-dansk-1-2", (m) => { m.page.sections[0].parts = m.page.sections[0].parts.filter((p) => p.kind === "speak" || p.title !== "Opgave 5"); })],
+  ["PD1 oral has no pictures", "G1", edit("prove-i-dansk-1-1", (m) => { const p = m.page.sections[2].parts[0]; if (p.kind === "speak") for (const t of p.tasks) t.pictures = []; })],
+  ["PD1 writing asks for 100 words", "G1", edit("prove-i-dansk-1-1", (m) => { const p = m.page.sections[1].parts[0]; if (p.kind === "write") p.min = 100; })],
   ["a key is not an option", "G2", edit("medborgerskabsproven-2026-2", (m) => { first(m).answer = "D"; })],
   ["a question has no source", "G2", edit("indfodsretsproven-2026-2", (m) => { first(m).source = null; })],
   ["an evidence is not in its text", "G2", edit("prove-i-dansk-2-2", (m) => { first(m).evidence = "dette står ikke i teksten"; })],
@@ -255,12 +282,14 @@ const FAULTS: [string, string, (w: World) => World][] = [
   ["the home page says Log in to everyone", "G9", file("src/app/page.tsx", (s) => s.replace("<HeroAccountLink />", `<Link href="/login">Already have an account? Log in</Link>`))],
   ["marking before the paid check", "G9", file("src/app/api/dk/pack/submit/route.ts", (s) => s.replace("if (!hasPaidAccess(user))", "if (false)"))],
   ["practice reveals a mock key", "G9", file("src/lib/dk/grade-attempt.ts", (s) => s.replace("if (isPackId(itemId))", "if (false)"))],
-  ["the grade loses its estimate label", "G9", file("src/components/dk/PackMockRunner.tsx", (s) => s.replace("AlmiDanish estimate · not an official result", "Your grade"))],
+  ["PD1 gets a 7-step grade", "G9", file("src/components/dk/PackMockRunner.tsx", (s) => s.replace('mock.group === "pd1" && score ? <Pd1Estimate reading={score} />', 'mock.group === "pd1" && score ? <GradeEstimate group="pd2" reading={score} writing={0} oral={0} waiting={false} />'))],
+  ["the grade loses its estimate label", "G9", file("src/components/dk/PackMockRunner.tsx", (s) => s.replaceAll("AlmiDanish estimate · not an official result", "Your grade"))],
   ["a fee cites a blog", "G10", withFacts({ FEES: facts.FEES.map((f) => ({ ...f, src: "https://blog.example.com/fees" })) })],
   ["the pass rule is reworded", "G10", withFacts({ PASS_RULE: "You pass with an average of 4." })],
   ["two rows share an id", "G11", withPack({ packRows: () => [...pack.packRows(), pack.packRows()[0]] })],
   ["the oral grade counts once", "G12", withShared({ average: (r, wr, o) => (r + wr + o) / 3 })],
   ["PD3 writing passes without part 2", "G12", withShared({ writingGrade: () => 7 })],
+  ["PD1 fails when the oral is god", "G12", withShared({ pd1Passes: (wr, o) => wr !== "under niveau" && o !== "under niveau" })],
 ];
 
 const world = real();
