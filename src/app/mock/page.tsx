@@ -31,7 +31,7 @@ export default function MockListPage() {
         <h1 className="mt-2 text-3xl font-semibold text-almi-ink">Knowledge-test practice and timed Danish mocks</h1>
         <p className="mt-3 text-sm text-almi-text">
           {PACK_LINE}, with the times and pass rules of the real tests. {NO_LISTENING} All material is original AlmiDanish content. The
-          mocks are part of the $12/month plan; practice, never an official result.
+          mocks are part of the $15/month plan; practice, never an official result.
         </p>
         {GROUPS.map((x) => (
           <section key={x.g} id={x.g} className="mt-10 scroll-mt-32">

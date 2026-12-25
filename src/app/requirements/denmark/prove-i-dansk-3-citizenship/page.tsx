@@ -92,7 +92,7 @@ export default function Page() {
               >
                 Try free for 48 hours
               </Link>
-              <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime</p>
+              <p className="mt-3 text-xs text-almi-text-muted">No card · then $15/month · cancel anytime</p>
             </>}
             signedIn={<Link href="/practice/prove-i-dansk-3" className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">Practise Prøve i Dansk 3</Link>}
           />
