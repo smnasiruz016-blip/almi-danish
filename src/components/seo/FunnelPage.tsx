@@ -58,13 +58,13 @@ export function FunnelPage({ page }: { page: SeoPage }) {
               >
                 Try free for 48 hours
               </Link>
-              <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime · {MISSION_LINE}</p>
+              <p className="mt-3 text-xs text-almi-text-muted">No card · then $15/month · cancel anytime · {MISSION_LINE}</p>
             </>}
             signedIn={<>
               <Link href="/practice" className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
                 Go to your practice
               </Link>
-              <p className="mt-3 text-xs text-almi-text-muted">$12/month for AI feedback and the mocks · cancel anytime · {MISSION_LINE}</p>
+              <p className="mt-3 text-xs text-almi-text-muted">$15/month for AI feedback and the mocks · cancel anytime · {MISSION_LINE}</p>
             </>}
           />
         </section>

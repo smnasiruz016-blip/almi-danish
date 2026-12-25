@@ -76,8 +76,8 @@ const MISSION_LINE =
 // RR-495: what a signed-in learner reads instead (their 48 hours began at sign-up). FunnelPage picks by sign-in state.
 export const CTA_SIGNED_IN: Record<string, string> = {};
 const CTA_LINE =
-  "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the timed mocks are $12/month after, cancel anytime.";
-CTA_SIGNED_IN[CTA_LINE] = "Reading and Listening practice is free. Unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the timed mocks are $12/month, cancel anytime.";
+  "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the timed mocks are $15/month after, cancel anytime.";
+CTA_SIGNED_IN[CTA_LINE] = "Reading and Listening practice is free. Unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the timed mocks are $15/month, cancel anytime.";
 
 function levelForSubject(subjectSlug: string): ExamMeta {
   // Danish-taught study often asks for Studieprøven (C1) or Prøve i Dansk 3 (B2); the university decides. Regulated

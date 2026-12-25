@@ -38,7 +38,7 @@ export default async function FullMockPage({ params }: Params) {
           {!user ? (
             <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
               <p className="font-semibold text-almi-ink">Sign in to sit the mock</p>
-              <p className="mt-1 text-sm text-almi-text">The mock tests are part of AlmiDanish at $12/month. Cancel anytime.</p>
+              <p className="mt-1 text-sm text-almi-text">The mock tests are part of AlmiDanish at $15/month. Cancel anytime.</p>
               <div className="mt-4 flex flex-wrap gap-3">
                 <Link href="/login" className="rounded-full bg-almi-coral px-5 py-2.5 font-semibold text-almi-ink">Log in</Link>
                 <Link href="/pricing" className="rounded-full border border-almi-bg-peach px-5 py-2.5 font-semibold text-almi-ink">See pricing</Link>
@@ -46,9 +46,9 @@ export default async function FullMockPage({ params }: Params) {
             </div>
           ) : !hasPaidAccess(user) ? (
             <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
-              <p className="font-semibold text-almi-ink">The mock tests are part of the $12/month plan</p>
-              <p className="mt-1 text-sm text-almi-text">They are not part of the free 48 hours. Unlock them, with every practice skill, for $12/month.</p>
-              <Link href="/pricing" className="mt-4 inline-block rounded-full bg-almi-coral px-5 py-2.5 font-semibold text-almi-ink">Unlock for $12/month</Link>
+              <p className="font-semibold text-almi-ink">The mock tests are part of the $15/month plan</p>
+              <p className="mt-1 text-sm text-almi-text">They are not part of the free 48 hours. Unlock them, with every practice skill, for $15/month.</p>
+              <Link href="/pricing" className="mt-4 inline-block rounded-full bg-almi-coral px-5 py-2.5 font-semibold text-almi-ink">Unlock for $15/month</Link>
             </div>
           ) : <PackMockRunner mock={m} />}
         </div>

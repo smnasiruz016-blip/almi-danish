@@ -58,13 +58,13 @@ const PRICING_LINES = [
   "Free, unlimited auto-marked Reading, Listening and knowledge-test practice",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official SIRI result",
   `${PACK_LINE}, plus shorter timed mocks`,
-  "Flat $12/month with one-click cancellation inside your account",
+  "Flat $15/month with one-click cancellation inside your account",
 ] as const;
 
 // RR-495 · a signed-in learner's 48 hours began at sign-up: they are never offered them again, nor sent to sign up.
-const PRICE_SIGNED_IN = "$12/month unlocks unlimited AI feedback and the complete timed mocks. Cancel anytime.";
+const PRICE_SIGNED_IN = "$15/month unlocks unlimited AI feedback and the complete timed mocks. Cancel anytime.";
 const COST_Q = "How much does AlmiDanish cost?";
-const COST_SIGNED_IN = "$12/month. Cancel anytime. Reading, Listening and knowledge-test practice are free. Unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the complete timed mocks are part of the subscription.";
+const COST_SIGNED_IN = "$15/month. Cancel anytime. Reading, Listening and knowledge-test practice are free. Unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the complete timed mocks are part of the subscription.";
 
 const FAQ = [
   {
@@ -105,7 +105,7 @@ const FAQ = [
   },
   {
     q: COST_Q,
-    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and knowledge-test practice are free. In your first 48 hours you also get Writing and Speaking practice with one AI-scored answer of each; unlimited AI feedback and the timed mocks are part of the subscription.",
+    a: "Try free for 48 hours, no card. Then $15/month. Cancel anytime. Reading, Listening and knowledge-test practice are free. In your first 48 hours you also get Writing and Speaking practice with one AI-scored answer of each; unlimited AI feedback and the timed mocks are part of the subscription.",
   },
 ] as const;
 
@@ -198,7 +198,7 @@ export default function Home() {
               <HeroAccountLink />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month" signedIn="$12/month for AI feedback and the complete mocks" /> · Cancel anytime · Reading &amp; Listening free · Original material, never copied
+              <BySignIn signedOut="Try free for 48 hours, no card. Then $15/month" signedIn="$15/month for AI feedback and the complete mocks" /> · Cancel anytime · Reading &amp; Listening free · Original material, never copied
             </p>
           </div>
           <ReadinessMockup />
@@ -306,7 +306,7 @@ export default function Home() {
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
-          <p className="mt-3 text-xl font-semibold text-almi-ink"><BySignIn signedOut="Try free for 48 hours, no card. Then $12/month. Cancel anytime." signedIn={PRICE_SIGNED_IN} /></p>
+          <p className="mt-3 text-xl font-semibold text-almi-ink"><BySignIn signedOut="Try free for 48 hours, no card. Then $15/month. Cancel anytime." signedIn={PRICE_SIGNED_IN} /></p>
           <ul className="mx-auto mt-6 max-w-xl space-y-2 text-left text-sm text-almi-text">
             {PRICING_LINES.map((line) => (
               <li key={line} className="flex items-start gap-2">
@@ -355,7 +355,7 @@ export default function Home() {
           <h2 className="text-3xl font-semibold text-almi-ink">Practise honestly. Walk in ready.</h2>
           <p className="mt-3 text-base text-almi-text">
             Every Danish exam at your level, honest readiness estimates, 100% original material.{" "}
-            <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month." signedIn="Your practice is waiting." />
+            <BySignIn signedOut="Try free for 48 hours, no card. Then $15/month." signedIn="Your practice is waiting." />
           </p>
           <div className="mt-8">
             <BySignIn
