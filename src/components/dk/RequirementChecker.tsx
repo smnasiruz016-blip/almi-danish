@@ -40,7 +40,7 @@ export function RequirementChecker() {
     extra = <p>You meet {met} of the 4 extra conditions; you need at least 2. {RESIDENCE_FAST}</p>;
   } else if (ready) {
     missing = [
-      test !== "pd3" ? <><b className="text-almi-ink">Prøve i Dansk 3</b>. {test === "pd2" ? "Prøve i Dansk 2 is enough only for some people who received public assistance in the past nine years. " : ""}<Link href="/mock#pd3" className={LINK}>Practise Prøve i Dansk 3</Link></> : null,
+      test !== "pd3" ? <><b className="text-almi-ink">Prøve i Dansk 3</b>. {test === "pd2" ? "Prøve i Dansk 2 is enough only if you have received no help under the Active Social Policy Act or the Integration Act in the last 2 years, and benefits under these laws for no more than 3 months in the last 9 years. " : ""}<Link href="/mock#pd3" className={LINK}>Practise Prøve i Dansk 3</Link></> : null,
       yes.ir === "no" ? <><b className="text-almi-ink">Indfødsretsprøven</b>: {IR_PASS}. <Link href="/mock#indfodsret" className={LINK}>Practise Indfødsretsprøven</Link></> : null,
       lived < 9 ? <>Normally <b className="text-almi-ink">9 years</b> of unbroken residence; you have {lived}. Some groups need fewer, for example refugees (8) and Nordic citizens (2).</> : null,
       yes.work === "no" ? <><b className="text-almi-ink">Full-time work</b> for at least 3 years and 6 months in the last 4 years.</> : null,

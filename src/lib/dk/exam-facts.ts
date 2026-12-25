@@ -17,6 +17,7 @@ export const SRC = {
   mb: `${SIRI}/medborgerskabsproeve-permanent-ophold/om-medborgerskabsproeven/`,
   home: "https://danskogproever.dk/tilmeldingsfrister-og-proevedatoer/",
   ministry: "https://uim.dk/statsborgerskab/udenlandske-statsborgere/",
+  danish: "https://uim.dk/statsborgerskab/udenlandske-statsborgere/betingelser/danskkundskaber/",
   years: "https://uim.dk/statsborgerskab/udenlandske-statsborgere/betingelser/ophold/",
   residence: "https://www.nyidanmark.dk/da/Du-vil-ans%C3%B8ge/Permanent-ophold/Permanent-ophold",
   citizenship: "https://uim.dk/media/gdqbaiqc/ansoegning-om-statsborgerskab-voksen-med-bilag-januar-2026.pdf",
@@ -40,7 +41,10 @@ export const RESIDENCE_FAST = "If you meet all 4 extra conditions, you can apply
 export const MEDBORGER_SHORT = "Medborgerskabsprøven is one way to meet a permanent-residence condition. You can meet the same condition with one year of active citizenship instead. Indfødsretsprøven does not count for this.";
 export const IR_PASS = "36 of 45, including at least 4 of the 5 values questions";
 export const MB_PASS = "20 of 25";
-export const CITIZENSHIP_RULE = "For Danish citizenship you normally need Prøve i Dansk 3 and Indfødsretsprøven, nine years of unbroken residence (fewer for some groups), work, and more. Some people who received public assistance in the past nine years can use Prøve i Dansk 2 instead.";
+/** The Danish test: the ministry's page SRC.danish ("Prøve i Dansk 2"), read again on 2026-12-25. The rule is about NOT having received
+ *  benefits; until that day this line said the opposite. */
+export const DANISH_READ_ON = "2026-12-25";
+export const CITIZENSHIP_RULE = "For Danish citizenship you normally need Prøve i Dansk 3 and Indfødsretsprøven, nine years of unbroken residence (fewer for some groups), work, and more. Prøve i Dansk 2 is enough if you have not received help under the Active Social Policy Act or the Integration Act in the last 2 years, and have not received benefits under these laws for more than 3 months in the last 9 years.";
 /** the conditions in the ministry's application form (January 2026) and on its page on residence */
 export const CITIZENSHIP_FACTS = [
   "Prøve i Dansk 3 and Indfødsretsprøven",
