@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CHECKED_ON, CITIZENSHIP_FACTS, CITIZENSHIP_RULE, DECIDES, IR_PASS, LISTENING_DRILLS, NO_LISTENING, PASS_RULE, PD3_LEVEL, SRC, testFact } from "@/lib/dk/exam-facts";
+import { CHECKED_ON, CITIZENSHIP_FACTS, CITIZENSHIP_RULE, DANISH_READ_ON, DECIDES, IR_PASS, LISTENING_DRILLS, NO_LISTENING, PASS_RULE, PD3_LEVEL, SRC, testFact } from "@/lib/dk/exam-facts";
 import { PACK_COUNTS } from "@/lib/dk/pack-2026";
 import { BySignIn } from "@/components/BySignIn";
 
@@ -113,7 +113,7 @@ export default function Page() {
         <p className="mt-6 text-sm text-almi-text">
           Sources, read {CHECKED_ON}: <a href={SRC.order} target="_blank" rel="noopener noreferrer" className={LINK}>the order on the Danish tests</a>,{" "}
           <a href={SRC.pd3} target="_blank" rel="noopener noreferrer" className={LINK}>danskogproever.dk</a> and{" "}
-          <a href={SRC.ministry} target="_blank" rel="noopener noreferrer" className={LINK}>the ministry</a>. General information, not legal advice.
+          <a href={SRC.ministry} target="_blank" rel="noopener noreferrer" className={LINK}>the ministry</a>. The rule on Prøve i Dansk 2: <a href={SRC.danish} target="_blank" rel="noopener noreferrer" className={LINK}>the ministry, Danish skills</a>, read {DANISH_READ_ON}. General information, not legal advice.
         </p>
 
         <section className="mt-10">
