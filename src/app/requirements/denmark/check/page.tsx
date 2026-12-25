@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RequirementChecker } from "@/components/dk/RequirementChecker";
-import { CITIZENSHIP_FACTS, CITIZENSHIP_RULE, MEDBORGER_SHORT, RESIDENCE_FAST, RESIDENCE_FOUR, RESIDENCE_RULE } from "@/lib/dk/exam-facts";
+import { CITIZENSHIP_FACTS, CITIZENSHIP_RULE, DANISH_READ_ON, MEDBORGER_SHORT, RESIDENCE_FAST, RESIDENCE_FOUR, RESIDENCE_RULE, SRC } from "@/lib/dk/exam-facts";
 
 export const revalidate = false;
 export const metadata: Metadata = {
@@ -31,6 +31,7 @@ export default function CheckPage() {
           <h2 className="text-xl font-semibold text-almi-ink">Citizenship</h2>
           <p className="mt-3 text-base text-almi-text">{CITIZENSHIP_RULE}</p>
           <ul className="mt-3 list-disc space-y-1 pl-5 text-base text-almi-text">{CITIZENSHIP_FACTS.map((x) => <li key={x}>{x}</li>)}</ul>
+          <p className="mt-3 text-sm text-almi-text-muted">Source for the Danish test: <a href={SRC.danish} target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-deep underline">the ministry, Danish skills</a>, read {DANISH_READ_ON}.</p>
         </section>
         <p className="mt-8 text-sm">
           <Link href="/exams/facts" className="font-semibold text-almi-coral-deep underline">Test parts, pass marks, dates and fees</Link>
