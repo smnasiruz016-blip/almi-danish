@@ -1,0 +1,474 @@
+{
+ "d0011": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Q 2.1; G 4.9, C 5.7"
+ },
+ "d0017": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "K 2.1; C 5.8, G 5.7"
+ },
+ "d0014": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "large-v3: Nødtrum 14.8; I 5.2, Ja 7.9, D 6.3"
+ },
+ "d0019": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Is 3.2, X 5.3, Z 3.3; I 7.8, Ja 8.5"
+ },
+ "d0012": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Æ 8.6, Ø 9.6, 1 8.9; Ja 10.1, R 8.8, N 8.5"
+ },
+ "d0063": {
+  "rate": "-15%",
+  "evidence": "Hun 2.4, hun 2.5, her 9.4; Ø 10.8"
+ },
+ "d0067": {
+  "rate": "-15%",
+  "evidence": "Uma Hedet 5.9, Ja 12.6, Godt 17.7; Goddag 15.8"
+ },
+ "d0095": {
+  "role": "M1",
+  "rate": "-20%",
+  "say": "Jeg.",
+  "evidence": "Ja 2.4; J 2.8, ja 2.5"
+ },
+ "d0104": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Kom 4.1; Godt 8.9, Velkommen 8.3, ven 5.5"
+ },
+ "d0115": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Lent 3.8; L 5.2, Lidt 6.2, N 5.0"
+ },
+ "d0121": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Jeg er dansk 9.6, dansk 8.3, arabisk 14.6; Goddag 20.0, Ja 18.4"
+ },
+ "d0172": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Det er der 4.2, Tak 9.5, D 8.2; Goddag 9.2"
+ },
+ "d0165": {
+  "role": "M1",
+  "rate": "-20%",
+  "say": "Have.",
+  "evidence": "large-v3: Hæ 6.6; hav 2.3, H 6.0, Ja 7.8"
+ },
+ "d0177": {
+  "role": "F1",
+  "rate": "-35%",
+  "evidence": "Tak 8.8, Ja 8.5, Godt 6.4, Gamle 2.3; Tak 8.8"
+ },
+ "d0185": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Æ 5.0, ingen 2.7, Ø 6.2, I 7.4; Godt 9.6"
+ },
+ "d0192": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "fire 8.6, 10 9.5, Goddag 13.6; Godt 13.4, fem 7.3"
+ },
+ "d0184": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Ja 12.3, H 10.0, weekend 8.5, Hynis 8.2; Ø 9.8"
+ },
+ "d0250": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Ja 11.2, bog 9.2, Ø 11.6, Siger mig 12.1; Æ 9.4, F 10.8"
+ },
+ "d0253": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "gave 4.1, Godt 8.8, Gud 6.6; Ja 10.3"
+ },
+ "d0252": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Numa 2.7; Ja 7.6, N 5.9, pas 4.0"
+ },
+ "d0262": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "hej 11.5, hospital 14.4, passe 10.6, Helfims 5.9; Velkommen 17.8, H 14.3"
+ },
+ "d0257": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Før 3.1; for 5.1, fire 3.3, F 9.4"
+ },
+ "d0322": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Sinds 5.2; Godt 9.2, gift 6.8, C 6.1"
+ },
+ "d0308": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "large-v3: Naturvidenskabelig 14.8; Ja 10.4, Godt 10.0, D 9.8"
+ },
+ "d0319": {
+  "role": "M1",
+  "rate": "-20%",
+  "say": "Til.",
+  "evidence": "T 2.5; Tak 5.4, Ja 6.4"
+ },
+ "d0374": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Mads 4.4, M 7.6, Ja 12.5; maj 5.7"
+ },
+ "d0385": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "D 2.1; Tak 4.0, det 2.1"
+ },
+ "d0375": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Er prig 5.6; A 8.0, land 8.9, september 5.9"
+ },
+ "d0380": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "S 9.7, seks 8.8, C 9.2, 17 7.5; Ja 10.7, Goddag 11.8"
+ },
+ "d0383": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Det er simpelt 12.2, C 11.0, september 5.6; D 8.7, Ja 12.2"
+ },
+ "d0386": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Fryselsdag 6.5, hospital 10.3, Goddag 12.8; Farvel 13.5, Velkommen 13.9"
+ },
+ "d0497": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Kyr 2.5, Ja 11.1, passe 5.4; Godt 11.7"
+ },
+ "d0503": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "VILDEN 4.6; Velkommen 8.1, W 8.3, Godt 13.6"
+ },
+ "d0543": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Q 10.0, B 9.7, Gud 10.6; Godt 12.3, Ja 12.3"
+ },
+ "d0549": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Cool 9.8, Q 8.1, K 8.4; Ø 9.0"
+ },
+ "d0554": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "To meet 2.9; Ja 14.5, Tak 12.8, Godt 14.2"
+ },
+ "d0607": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "3 6.2, Tak 7.0, ikke 5.0; Ja 9.8, Æ 5.2, hej 6.3"
+ },
+ "d0619": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Pistille 6.9, Godt 12.5, betale 7.8; Ja 14.7"
+ },
+ "d0620": {
+  "role": "F1",
+  "rate": "-35%",
+  "evidence": "Gles 2.6, Tak 9.0, Godt 7.2; Ja 8.4"
+ },
+ "d0639": {
+  "rate": "-15%",
+  "evidence": "A 16.6, Arbejder du 23.4; T 12.2, Godt 14.3, Tak 11.4"
+ },
+ "d0584": {
+  "rate": "-10%",
+  "say": "Og brødet.",
+  "evidence": "Og brød 3.3; Godt 14.6, Goddag 14.9, brød 7.9"
+ },
+ "d0675": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Pili 4.2, Godt 10.3, passe 6.6; Farvel 8.7, billede 6.2"
+ },
+ "d0680": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Det er nu 8.9, D 7.2, Tak 9.6; Ja 8.3, det 6.4, Godt 9.3"
+ },
+ "d0736": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Vise værd 3.8, Godt 16.5, V 18.6; Ja 18.2"
+ },
+ "d0745": {
+  "role": "M1",
+  "rate": "-35%",
+  "evidence": "N 2.3; A 5.0, M 5.7"
+ },
+ "d0786": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Lige 4.5; Ja 12.0, det 10.9, Lidt 9.7"
+ },
+ "d0794": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "B 4.5, ven 4.6, bil 4.4; B 4.5"
+ },
+ "d0791": {
+  "role": "F1",
+  "rate": "-35%",
+  "evidence": "Helds 4.6, Tak 10.4, Godt 10.2; H 8.1, pas 6.7"
+ },
+ "d0849": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "fødselsdato!",
+  "evidence": "large-v3: Fødselsdagsdag 2 2.1; D 11.5, Godt 13.2, Tak 13.7"
+ },
+ "d0846": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Scheme 3.8, Ja 17.6, skulle 10.3; K 15.7"
+ },
+ "d0855": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Dage 2 4.2, Tak 7.1, D 8.5; Ja 9.7"
+ },
+ "d0874": {
+  "rate": "-15%",
+  "evidence": "Ja 8.8, Tak 12.2, Godt 11.6, Ej, ish 6.2; I 10.2"
+ },
+ "d0864": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Godt 10.3, Tak 10.2, sent 5.9, Se nu 7.4; C 5.5, S 6.8, Ja 9.0"
+ },
+ "d0907": {
+  "role": "M1",
+  "rate": "-35%",
+  "evidence": "large-v3: Kræget 2.2; Ja 10.5, Godt 9.9, I 8.9"
+ },
+ "d0922": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Game 4.9, Godt 8.0, have 4.6; gift 4.9, Tak 8.5"
+ },
+ "d0969": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Tak 11.2, Godt 10.9, hej 8.6, Tiley 5.7; Godt 10.9"
+ },
+ "d0968": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Skriv 2.3; gave 7.8, skulle 6.1, hej 10.4"
+ },
+ "d0970": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Elt 3.2, Godt 8.8, Goddag 12.0; Ja 9.7"
+ },
+ "d0975": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "To be 3.4; Ja 6.4, arbejde 3.6, Æ 5.1"
+ },
+ "d0906": {
+  "role": "F1",
+  "rate": "-5%",
+  "evidence": "Spil 2.2; Velkommen 14.5, ville 6.2, Godt 11.8"
+ },
+ "d0993": {
+  "rate": "-15%",
+  "evidence": "A 16.3, Arbejder du 20.0; Ja 14.8, Tak 13.9, hospital 9.8"
+ },
+ "d0997": {
+  "rate": "-15%",
+  "evidence": "Godt 10.2, Velkommen 13.7, Ja 13.2, Det var talet 8.1; Godt 10.1"
+ },
+ "d0293": {
+  "rate": "-5%",
+  "evidence": "medium: Jeg er 31 år, og jeg er programmør."
+ },
+ "d0402": {
+  "rate": "-10%",
+  "evidence": "medium: Hvordan er vejret? Det er varmt."
+ },
+ "d0265": {
+  "rate": "-10%",
+  "evidence": "large-v3: Hvad laver du? Jeg er lærer"
+ },
+ "d0332": {
+  "rate": "-10%",
+  "evidence": "large-v3: Klokken otte går Mette hjem."
+ },
+ "d0508": {
+  "rate": "-10%",
+  "evidence": "large-v3: Omar tager metroen til sprogcentret."
+ },
+ "d0784": {
+  "rate": "-15%",
+  "evidence": "large-v3: Og jeg tager en te."
+ },
+ "d0774": {
+  "rate": "-10%",
+  "evidence": "large-v3: Lejligheden ligger på 2. sal."
+ },
+ "d0831": {
+  "rate": "-15%",
+  "evidence": "large-v3: Nej, men jeg har ondt i ryggen."
+ },
+ "d0836": {
+  "rate": "-10%",
+  "evidence": "large-v3: Jeg har ondt i maven."
+ },
+ "d0868": {
+  "rate": "-10%",
+  "evidence": "large-v3: Kan du stave dit efternavn?"
+ },
+ "d1078": {
+  "rate": "-15%",
+  "evidence": "large-v3: Kl. 10. De spiller i parken."
+ },
+ "d0996": {
+  "rate": "-5%",
+  "evidence": "large-v3: Vi har også besøgt et museum."
+ },
+ "d0010": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Jøl 4.3; Y 3.2, Godt 8.3, W 6.4"
+ },
+ "d0241": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Lev 2.4; Ja 8.5, have 3.6, Lidt 6.7"
+ },
+ "d0312": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Begynd 2.7; I 11.1, Godt 14.4, Ja 13.0"
+ },
+ "d0366": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "T 9.0, Tak 10.5, Æ 11.0, Tjeste 4.1; Ja 12.3"
+ },
+ "d0439": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Tid 5.4, Tak 6.3, Godt 9.5; T 4.9"
+ },
+ "d0447": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Tak 11.7, 3 7.5, D 8.4; Ja 9.9, J 7.9"
+ },
+ "d0492": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "B 8.0; Ja 11.8, I 7.5, bog 4.2"
+ },
+ "d0504": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "M 4.1, V 6.7, Ø 6.5, Mige 7.1; Ja 8.7"
+ },
+ "d0507": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "T 5.6; Tak 4.5, Ja 6.4, have 2.9"
+ },
+ "d0556": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Milt 5.5, M 14.2, Ja 13.8; med 9.0, pas 9.4"
+ },
+ "d0603": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Suga 3.8, Tak 8.5, sort 6.6; skulle 5.8, under 6.2"
+ },
+ "d0742": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "ligge!",
+  "evidence": "læge 2.2; Lidt 6.1, ikke 4.7, Ja 9.1"
+ },
+ "d0798": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "ondt!",
+  "evidence": "Und 2.2, Godt 8.5, Farvel 10.3; under 4.2"
+ },
+ "d0801": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "skulle!",
+  "evidence": "Skuj 6.2, Tak 10.6, Undskyld 8.7; skole 2.4, Ja 8.7"
+ },
+ "d0916": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Venin 2.7, Godt 9.2, Ja 9.3; V 8.5"
+ },
+ "d0961": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Besøg 2.6; Ja 15.5, Godt 16.6, Velkommen 16.6"
+ },
+ "d0015": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "O!",
+  "evidence": "large-v3: Å 2.4; U 2.5, Ø 4.4"
+ },
+ "d0113": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "navn!",
+  "evidence": "large-v3: Noun 2.2; N 6.5, Ja 10.5, M 8.4"
+ },
+ "d0170": {
+  "role": "F1",
+  "rate": "-5%",
+  "evidence": "large-v3: Syster 2.0; Ja 12.7, S 11.4, C 12.8"
+ },
+ "d0429": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "large-v3: Bye 3.4; B 4.3, P 6.9, D 6.1"
+ },
+ "d0559": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "halal!",
+  "evidence": "large-v3: Hallel 2.0; Ja 13.1, H 11.3, Godt 13.3"
+ },
+ "d0663": {
+  "role": "F1",
+  "rate": "-5%",
+  "evidence": "large-v3: Skjorde 2.2; det 9.2, Tak 14.2, Godt 11.9"
+ }
+}

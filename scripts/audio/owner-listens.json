@@ -1,0 +1,383 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "d0006": {
+   "text": "F",
+   "sha": "f52fbb512cedd07b",
+   "heardBySoftware": "If.",
+   "evidence": "tried first; against If: clip +0.3, its own recording +0.0 TOO NEAR"
+  },
+  "d0014": {
+   "text": "N",
+   "sha": "49c9ba58a9a31435",
+   "heardBySoftware": "Ind.",
+   "evidence": "tried first; against Ind: clip -1.0, its own recording -1.8 TOO NEAR"
+  },
+  "d0025": {
+   "text": "Y",
+   "sha": "e56c070217449e80",
+   "heardBySoftware": "Mmh.",
+   "evidence": "tried first; against Ø: clip +1.4, its own recording +1.2 TOO NEAR"
+  },
+  "d0026": {
+   "text": "Z",
+   "sha": "bb708b4d9dbf107c",
+   "heardBySoftware": "Se.",
+   "evidence": "tried first; against C: clip -1.9, its own recording -2.5 TOO NEAR"
+  },
+  "d0027": {
+   "text": "Æ",
+   "sha": "99cc201b6588e2c2",
+   "heardBySoftware": "I.",
+   "evidence": "tried first; against E: clip -0.4, its own recording -0.5 TOO NEAR"
+  },
+  "d0078": {
+   "text": "Ayesha: a, y, e, æs, hå, a.",
+   "sha": "4539e89bc3098497",
+   "heardBySoftware": "Ayesha, A-Y-E-A-S-H, Andeles.",
+   "evidence": "a planted wrong text was not refused"
+  },
+  "d0085": {
+   "text": "F, V, W, L, M, R.",
+   "sha": "7e74688b71f8545f",
+   "heardBySoftware": "F.V.W.L.M.A.R.",
+   "evidence": ""
+  },
+  "d0087": {
+   "text": "Maya: æm, a, y, a.",
+   "sha": "dbd1376d05eab076",
+   "heardBySoftware": "Maya, A, A, Y, Angelis.",
+   "evidence": ""
+  },
+  "d0091": {
+   "text": "Ayesha: a, y, e, æs, hå, a.",
+   "sha": "27410168a4d4db75",
+   "heardBySoftware": "Ayesha, A-Y-E-A-S-H, Angeles.",
+   "evidence": "a planted wrong text was not refused"
+  },
+  "d0101": {
+   "text": "de",
+   "sha": "dcccbcfef9ae26cd",
+   "heardBySoftware": "D.",
+   "evidence": "tried first; against D: clip -1.9, its own recording -2.6 TOO NEAR"
+  },
+  "d0102": {
+   "text": "være",
+   "sha": "f5d0dc639ae0862d",
+   "heardBySoftware": "Vær.",
+   "evidence": "tried first; against Vær: clip -3.1, its own recording -2.6 TOO NEAR"
+  },
+  "d0142": {
+   "text": "Lidt.",
+   "sha": "28b3a73a657b5003",
+   "heardBySoftware": "Lid.",
+   "evidence": "tried first; against Lid: clip +1.8, its own recording +1.8 TOO NEAR"
+  },
+  "d0158": {
+   "text": "Taler I engelsk?",
+   "sha": "de4685056ba41d14",
+   "heardBySoftware": "Tollet er engelsk.",
+   "evidence": "tried first; against Tollet er engelsk: clip -7.4, its own recording -7.4 TOO NEAR"
+  },
+  "d0170": {
+   "text": "søster",
+   "sha": "e65d65ec11a8ea2e",
+   "heardBySoftware": "Syster.",
+   "evidence": "tried first; against Syster: clip -2.8, its own recording -3.9 TOO NEAR"
+  },
+  "d0180": {
+   "text": "det",
+   "sha": "3f477f44f9c8af86",
+   "heardBySoftware": "D.",
+   "evidence": "tried first; against D: clip -1.6, its own recording -2.3 TOO NEAR"
+  },
+  "d0184": {
+   "text": "hendes",
+   "sha": "aec1349c7e740d8f",
+   "heardBySoftware": "Henes.",
+   "evidence": "tried first; against Henes: clip -2.2, its own recording -0.8 TOO NEAR"
+  },
+  "d0187": {
+   "text": "år",
+   "sha": "5190b84b4b4ec501",
+   "heardBySoftware": "Åh.",
+   "evidence": "tried first; against Åh: clip -3.1, its own recording -2.5 TOO NEAR"
+  },
+  "d0190": {
+   "text": "tretten",
+   "sha": "c06873c1bd91759f",
+   "heardBySoftware": "Traten",
+   "evidence": "tried first; against Traten: clip -7.6, its own recording -7.9 TOO NEAR"
+  },
+  "d0222": {
+   "text": "Ja, jeg har en datter.",
+   "sha": "72c739b34bc1a7c2",
+   "heardBySoftware": "Ja, jeg har en del af.",
+   "evidence": "could not be tested again: the voice service was away"
+  },
+  "d0239": {
+   "text": "studere",
+   "sha": "9a44c6a44f4f45af",
+   "heardBySoftware": "Studer.",
+   "evidence": "tried first; against Studer: clip -3.7, its own recording -3.5 TOO NEAR"
+  },
+  "d0322": {
+   "text": "sent",
+   "sha": "133126755bf7942d",
+   "heardBySoftware": "Seend.",
+   "evidence": "tried first; against Seend: clip -0.1, its own recording -1.0 TOO NEAR"
+  },
+  "d0332": {
+   "text": "Klokken otte går Mette hjem.",
+   "sha": "e8cc6b9a04b540c2",
+   "heardBySoftware": "Klokken otte går med det hjem.",
+   "evidence": ""
+  },
+  "d0402": {
+   "text": "Hvordan er vejret? — Det er varmt.",
+   "sha": "c6d0eea93357d215",
+   "heardBySoftware": "Hvordan er vejet? Det er varmt.",
+   "evidence": ""
+  },
+  "d0489": {
+   "text": "tog",
+   "sha": "eb9f965324a34c22",
+   "heardBySoftware": "2.",
+   "evidence": "tried first; against 2: clip -9.1, its own recording -9.0 TOO NEAR"
+  },
+  "d0514": {
+   "text": "Hvilket tog kører til Helsingør?",
+   "sha": "51b2b35acaa314af",
+   "heardBySoftware": "Hvilket to kører til Helsingør?",
+   "evidence": ""
+  },
+  "d0517": {
+   "text": "Goddag. Kører bussen til stationen?",
+   "sha": "a4156a9e71097114",
+   "heardBySoftware": "Gode dag. Køre bussen til stationen.",
+   "evidence": ""
+  },
+  "d0518": {
+   "text": "Ja. Husk at tjekke ind.",
+   "sha": "71a7bcb8265fae6e",
+   "heardBySoftware": "Ja. Husk at tjekke indisk.",
+   "evidence": ""
+  },
+  "d0525": {
+   "text": "Undskyld, hvilket tog kører til Helsingør?",
+   "sha": "8db6548668455768",
+   "heardBySoftware": "Undskyld, hvilket to kører til Helsingør?",
+   "evidence": ""
+  },
+  "d0537": {
+   "text": "Hvilket tog kører til Helsingør?",
+   "sha": "959e7b3da320f79e",
+   "heardBySoftware": "Hvilket to kører til Helsingør?",
+   "evidence": ""
+  },
+  "d0565": {
+   "text": "Jeg vil gerne have et kilo tomater.",
+   "sha": "0c5d095cc7244304",
+   "heardBySoftware": "Jeg vil gerne have et kilo tomate.",
+   "evidence": ""
+  },
+  "d0577": {
+   "text": "Jeg vil gerne have en kylling og et kilo tomater.",
+   "sha": "7d68d92496ad5443",
+   "heardBySoftware": "Jeg vil gerne have en kylling og et kilo tomate.",
+   "evidence": ""
+  },
+  "d0596": {
+   "text": "Jeg vil gerne have et kilo tomater.",
+   "sha": "0e43994b45ef1418",
+   "heardBySoftware": "Jeg vil gerne have et kilo tomate.",
+   "evidence": ""
+  },
+  "d0602": {
+   "text": "te",
+   "sha": "b8646fc927d405cb",
+   "heardBySoftware": "T.",
+   "evidence": "tried first; against T: clip -7.3, its own recording -7.4 TOO NEAR"
+  },
+  "d0609": {
+   "text": "kunne",
+   "sha": "409f6936bb70f6eb",
+   "heardBySoftware": "Cool.",
+   "evidence": "tried first; against Cool: clip -3.5, its own recording -5.2 TOO NEAR"
+  },
+  "d0635": {
+   "text": "Klokken er fem. Timen begynder klokken halv seks.",
+   "sha": "7e2b5b85c35fe89e",
+   "heardBySoftware": "Klokken er fem inden om timen, begynder klokken halv seks.",
+   "evidence": ""
+  },
+  "d0639": {
+   "text": "Tak, Mette!",
+   "sha": "60343aff46f333e7",
+   "heardBySoftware": "Tak med det.",
+   "evidence": "tried first; against Tak med det: clip -1.9, its own recording -2.0 TOO NEAR"
+  },
+  "d0664": {
+   "text": "trøje",
+   "sha": "e89cad052e82ffbd",
+   "heardBySoftware": "Troi.",
+   "evidence": "tried first; against Troi: clip -8.3, its own recording -8.1 TOO NEAR"
+  },
+  "d0675": {
+   "text": "billig",
+   "sha": "f0bb921091e02457",
+   "heardBySoftware": "Billy?",
+   "evidence": "tried first; against Billy: clip -0.9, its own recording -0.8 TOO NEAR"
+  },
+  "d0733": {
+   "text": "vindue",
+   "sha": "c2acb0745ba26368",
+   "heardBySoftware": "VINDU",
+   "evidence": "tried first; against VINDU: clip -1.6, its own recording -2.2 TOO NEAR"
+  },
+  "d0736": {
+   "text": "vicevært",
+   "sha": "b045f59a572bfcd6",
+   "heardBySoftware": "Viseværd",
+   "evidence": "tried first; against Viseværd: clip -1.3, its own recording -2.9 TOO NEAR"
+  },
+  "d0746": {
+   "text": "tredje",
+   "sha": "d15a6533c4a358fb",
+   "heardBySoftware": "3.",
+   "evidence": "tried first; against 3: clip -8.4, its own recording -9.7 TOO NEAR"
+  },
+  "d0753": {
+   "text": "Vi bor på anden sal.",
+   "sha": "376332f1fcf84af5",
+   "heardBySoftware": "Vi bor på anden sag.",
+   "evidence": ""
+  },
+  "d0754": {
+   "text": "Viceværten bor i stuen.",
+   "sha": "80c798ca273460d0",
+   "heardBySoftware": "Viseverden bor i stuen.",
+   "evidence": "tried first; against Viseverden bor i stuen: clip -3.3, its own recording -3.5 TOO NEAR"
+  },
+  "d0756": {
+   "text": "Hej Søren, det er Ayesha på anden sal. Der er et problem på badeværelset.",
+   "sha": "18c72177fc3ab2fe",
+   "heardBySoftware": "Har Søren, det er Ayesha på anden sag. Der er et problem på badeværelset.",
+   "evidence": ""
+  },
+  "d0778": {
+   "text": "Vi bor på anden sal.",
+   "sha": "8799de6b1048b2e3",
+   "heardBySoftware": "Vi bor på anden sag.",
+   "evidence": ""
+  },
+  "d0782": {
+   "text": "Hej! Det er Søren, viceværten. Hvordan er lejligheden?",
+   "sha": "23f12b81d77ec864",
+   "heardBySoftware": "Hej, det er Søren, viseverden. Hvordan er lejligheden?",
+   "evidence": "did not pass a second time"
+  },
+  "d0788": {
+   "text": "syg",
+   "sha": "9adae25a356bdc63",
+   "heardBySoftware": "Sy.",
+   "evidence": "tried first; against Sy: clip -2.1, its own recording -2.2 TOO NEAR"
+  },
+  "d0804": {
+   "text": "træt",
+   "sha": "0548ca8815fdb8f3",
+   "heardBySoftware": "Trat.",
+   "evidence": "tried first; against Trat: clip -8.4, its own recording -8.6 TOO NEAR"
+  },
+  "d0806": {
+   "text": "hos",
+   "sha": "cc5cef8693bc6d83",
+   "heardBySoftware": "Hus.",
+   "evidence": "tried first; against Hus: clip -2.3, its own recording -1.9 TOO NEAR"
+  },
+  "d0831": {
+   "text": "Nej, men jeg har ondt i ryggen.",
+   "sha": "4201f92a40ff1ead",
+   "heardBySoftware": "Nej, men jeg har ond i ryggen.",
+   "evidence": ""
+  },
+  "d0849": {
+   "text": "fødselsdato",
+   "sha": "464fc19d3b1d64ee",
+   "heardBySoftware": "Fødselsdagsdato",
+   "evidence": "tried first; against Fødselsdagsdato: clip -6.6, its own recording -6.1 TOO NEAR"
+  },
+  "d0878": {
+   "text": "Ja. Ær, a, æn, a.",
+   "sha": "e297f0fe2aa76252",
+   "heardBySoftware": "Ja. R. A. 1. Angelis.",
+   "evidence": ""
+  },
+  "d0888": {
+   "text": "Og min fødselsdato?",
+   "sha": "82eac7f291f972d2",
+   "heardBySoftware": "Og min fødselsdagsdato?",
+   "evidence": "tried first; against Og min fødselsdagsdato: clip -5.4, its own recording -5.1 TOO NEAR"
+  },
+  "d0896": {
+   "text": "Mit efternavn er Holm. Hå, o, æl, æm.",
+   "sha": "8d19e8a0f089b922",
+   "heardBySoftware": "Mit efternavn er Holm. H.O.A.M.",
+   "evidence": ""
+  },
+  "d0898": {
+   "text": "Kommunen sender et brev til Omar.",
+   "sha": "f66d9c209ac7e24f",
+   "heardBySoftware": "Kommunen sender brev til Omar.",
+   "evidence": ""
+  },
+  "d0904": {
+   "text": "lide",
+   "sha": "3b8a9817262dd511",
+   "heardBySoftware": "Lige",
+   "evidence": "tried first; against Lige: clip -4.3, its own recording -4.6 TOO NEAR"
+  },
+  "d0907": {
+   "text": "cricket",
+   "sha": "6f4a6c23057bc5a1",
+   "heardBySoftware": "Krægget",
+   "evidence": "tried first; against Krægget: clip +0.0, its own recording +0.6 TOO NEAR"
+  },
+  "d0910": {
+   "text": "bog",
+   "sha": "6064cac367cae486",
+   "heardBySoftware": "Bo.",
+   "evidence": "tried first; against Bo: clip -2.4, its own recording -3.1 TOO NEAR"
+  },
+  "d0916": {
+   "text": "veninde",
+   "sha": "00d01b72fc004534",
+   "heardBySoftware": "Venene.",
+   "evidence": "tried first; against Venene: clip -4.3, its own recording -4.1 TOO NEAR"
+  },
+  "d0921": {
+   "text": "fest",
+   "sha": "15768075b7a18414",
+   "heardBySoftware": "Fist.",
+   "evidence": "tried first; against Fist: clip -1.5, its own recording -2.3 TOO NEAR"
+  },
+  "d1076": {
+   "text": "Bilal spiller cricket på søndag. Vil du komme?",
+   "sha": "a8bd1f0f420b62c7",
+   "heardBySoftware": "Bilal spiller cricket på sønd. Vil du komme?",
+   "evidence": ""
+  },
+  "d0964": {
+   "text": "hav",
+   "sha": "6fae88b7c374b0c6",
+   "heardBySoftware": "HAU",
+   "evidence": "tried first; against HAU: clip -1.2, its own recording -1.4 TOO NEAR"
+  },
+  "d0973": {
+   "text": "blive",
+   "sha": "54fc897783be430e",
+   "heardBySoftware": "Bli.",
+   "evidence": "tried first; against Bli: clip -4.0, its own recording -4.0 TOO NEAR"
+  }
+ }
+}

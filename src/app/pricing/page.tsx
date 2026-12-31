@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
 import { PACK_LINE } from "@/lib/dk/pack-2026";
+import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 // Family GlobalHeader + GlobalFooter come from the root layout.
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
@@ -18,6 +19,7 @@ const FEATURES = [
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
   "Every track — Prøve i Dansk 1–3, Studieprøven, and the Indfødsretsprøven / Medborgerskabsprøven knowledge tests",
   "100% original material — never copied from official exam papers",
+  ...(COURSE_IN ? [COURSE_LINE, TALK_LINE] : []),
   "Cancel anytime from your account",
 ];
 
@@ -67,7 +69,7 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          {user ? "" : "No card for the free 48 hours. "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
+          {user ? "" : "No card for the free 48 hours. "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.{COURSE_IN && ` ${ONLY_A1}`}
         </p>
       </main>
     </div>
