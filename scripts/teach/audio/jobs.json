@@ -1,0 +1,10317 @@
+{
+ "packVersion": "2026-12-28.1",
+ "jobs": [
+  {
+   "id": "d0001",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0002",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0003",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "C",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0004",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0005",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0006",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0007",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0008",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0009",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0010",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0011",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0012",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0013",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0014",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0015",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "O",
+     "rate": "-20%",
+     "say": "O!"
+    }
+   ]
+  },
+  {
+   "id": "d0016",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0017",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Q",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0018",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0019",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0020",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0021",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0022",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0023",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "W",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0024",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0025",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0026",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Z",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0027",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Æ",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0028",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ø",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0029",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Å",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0030",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hej",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0031",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "godmorgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0032",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "goddag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0033",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "godaften",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0034",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "farvel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0035",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "vi ses",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0036",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tak",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0037",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "værsgo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0038",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "undskyld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0039",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "velkommen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0040",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0041",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "nej",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0042",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lytte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0043",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "nul",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0044",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "en",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0045",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "to",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0046",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0047",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0048",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0049",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "seks",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0050",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "syv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0051",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "otte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0052",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0053",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0054",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! H, E, J."
+    }
+   ]
+  },
+  {
+   "id": "d0055",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar: o, æm, a, ær."
+    }
+   ]
+  },
+  {
+   "id": "d0056",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "En, to, tre."
+    }
+   ]
+  },
+  {
+   "id": "d0057",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Fem, seks, syv."
+    }
+   ]
+  },
+  {
+   "id": "d0058",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godaften!"
+    }
+   ]
+  },
+  {
+   "id": "d0059",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Rød. Så."
+    }
+   ]
+  },
+  {
+   "id": "d0060",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag!"
+    }
+   ]
+  },
+  {
+   "id": "d0061",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tak. — Værsgo."
+    }
+   ]
+  },
+  {
+   "id": "d0062",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mad, rød. Mand, kold, bord."
+    }
+   ]
+  },
+  {
+   "id": "d0063",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hun. Hund.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d0064",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Man. Mand."
+    }
+   ]
+  },
+  {
+   "id": "d0065",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godaften!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0066",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godaften.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0067",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar Haddad?",
+     "pitch": "-14Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d0068",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0069",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Velkommen!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0070",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0071",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Lyt: en, to, tre.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0072",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "En, to, tre.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0073",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja! Værsgo.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0074",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0075",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0076",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag. Ayesha Rana.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0077",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Undskyld?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0078",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ayesha: a, y, e, æs, hå, a.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0079",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak. Velkommen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0080",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tak. Farvel!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0081",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Farvel!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0082",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "E, Æ, Ø, Å."
+    }
+   ]
+  },
+  {
+   "id": "d0083",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Y, I, U, O."
+    }
+   ]
+  },
+  {
+   "id": "d0084",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "B, P, D, T, G, K."
+    }
+   ]
+  },
+  {
+   "id": "d0085",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "F, V, W, L, M, R."
+    }
+   ]
+  },
+  {
+   "id": "d0086",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "C, Q, S, X, Z."
+    }
+   ]
+  },
+  {
+   "id": "d0087",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Maya: æm, a, y, a."
+    }
+   ]
+  },
+  {
+   "id": "d0088",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Lyt: fire, fem, seks, syv."
+    }
+   ]
+  },
+  {
+   "id": "d0089",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godmorgen! Velkommen!"
+    }
+   ]
+  },
+  {
+   "id": "d0090",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godaften!"
+    }
+   ]
+  },
+  {
+   "id": "d0091",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ayesha: a, y, e, æs, hå, a."
+    }
+   ]
+  },
+  {
+   "id": "d0092",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Værsgo. — Tak."
+    }
+   ]
+  },
+  {
+   "id": "d0093",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Undskyld! Farvel!"
+    }
+   ]
+  },
+  {
+   "id": "d0094",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godaften! Lyt: A, B, C.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0095",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "jeg",
+     "rate": "-20%",
+     "say": "Jeg."
+    }
+   ]
+  },
+  {
+   "id": "d0096",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "du",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0097",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "han",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0098",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hun",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0099",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "vi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0100",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0101",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0102",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "være",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0103",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hedde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0104",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "komme",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0105",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tale",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0106",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0107",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hvor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0108",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hvad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0109",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hvordan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0110",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "og",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0111",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "også",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0112",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "godt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0113",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "navn",
+     "rate": "-20%",
+     "say": "navn!"
+    }
+   ]
+  },
+  {
+   "id": "d0114",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sprog",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0115",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "land",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0116",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "dansk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0117",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "engelsk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0118",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "urdu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0119",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "arabisk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0120",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "pakistansk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0121",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "jordansk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0122",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lidt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0123",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "forstå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0124",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er Ayesha. Han er Omar."
+    }
+   ]
+  },
+  {
+   "id": "d0125",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi er fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "d0126",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "De er fra Jordan."
+    }
+   ]
+  },
+  {
+   "id": "d0127",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad hedder du? — Jeg hedder Bilal Rana."
+    }
+   ]
+  },
+  {
+   "id": "d0128",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor kommer du fra? — Jeg kommer fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "d0129",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Taler du dansk? — Ja, lidt."
+    }
+   ]
+  },
+  {
+   "id": "d0130",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor kommer du fra?"
+    }
+   ]
+  },
+  {
+   "id": "d0131",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kommer fra Jordan."
+    }
+   ]
+  },
+  {
+   "id": "d0132",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Mette! Taler du engelsk?"
+    }
+   ]
+  },
+  {
+   "id": "d0133",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar og Ayesha, taler I dansk?"
+    }
+   ]
+  },
+  {
+   "id": "d0134",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar taler arabisk og engelsk."
+    }
+   ]
+  },
+  {
+   "id": "d0135",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ayesha er pakistansk. Hun kommer fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "d0136",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! Jeg hedder Mette. Hvad hedder du?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0137",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hej. Jeg hedder Omar.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0138",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor kommer du fra, Omar?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0139",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg kommer fra Jordan, fra Irbid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0140",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg taler arabisk og engelsk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0141",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Taler du også dansk?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0142",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Lidt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0143",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godt! Og hvordan har du det?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0144",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt, tak.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0145",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Velkommen, Omar!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0146",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hej, jeg hedder Omar.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0147",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej, jeg hedder Ayesha. Jeg kommer fra Pakistan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0148",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Fra Lahore?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0149",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, fra Gujranwala. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0150",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg er fra Jordan. Taler du arabisk?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0151",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej. Jeg taler urdu og engelsk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0152",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvordan har du det?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0153",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godt, tak. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0154",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt, tak. Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0155",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0156",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan, fra Gujranwala.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0157",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Han taler arabisk og lidt dansk."
+    }
+   ]
+  },
+  {
+   "id": "d0158",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Taler I engelsk?"
+    }
+   ]
+  },
+  {
+   "id": "d0159",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg kommer fra Jordan. Jeg forstår lidt dansk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0160",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "d0161",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg taler urdu og engelsk."
+    }
+   ]
+  },
+  {
+   "id": "d0162",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Taler du dansk? — Lidt."
+    }
+   ]
+  },
+  {
+   "id": "d0163",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Undskyld, jeg forstår ikke."
+    }
+   ]
+  },
+  {
+   "id": "d0164",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! Jeg hedder Mette. Hvad hedder du?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0165",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "have",
+     "rate": "-20%",
+     "say": "Have."
+    }
+   ]
+  },
+  {
+   "id": "d0166",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "familie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0167",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "far",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0168",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "mor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0169",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bror",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0170",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "søster",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "d0171",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "søn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0172",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "datter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0173",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "barn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0174",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "mand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0175",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kone",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0176",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "forældre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0177",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "gammel",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "d0178",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hvem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0179",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "et",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0180",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "det",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0181",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "min",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0182",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "din",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0183",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0184",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "hendes",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0185",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "ikke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0186",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ingen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0187",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "år",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0188",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "elleve",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0189",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tolv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0190",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tretten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0191",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fjorten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0192",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "femten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0193",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "seksten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0194",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sytten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0195",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "atten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0196",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "nitten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0197",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tyve",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0198",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har en datter."
+    }
+   ]
+  },
+  {
+   "id": "d0199",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Maya er fire år."
+    }
+   ]
+  },
+  {
+   "id": "d0200",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor gammel er du?"
+    }
+   ]
+  },
+  {
+   "id": "d0201",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "En mand, en kone og et barn."
+    }
+   ]
+  },
+  {
+   "id": "d0202",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Maya er et barn. Bilal er en mand."
+    }
+   ]
+  },
+  {
+   "id": "d0203",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Manden hedder Bilal."
+    }
+   ]
+  },
+  {
+   "id": "d0204",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Barnet er fire år."
+    }
+   ]
+  },
+  {
+   "id": "d0205",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Konen hedder Lina."
+    }
+   ]
+  },
+  {
+   "id": "d0206",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har to brødre og tre søstre."
+    }
+   ]
+  },
+  {
+   "id": "d0207",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hun har to sønner."
+    }
+   ]
+  },
+  {
+   "id": "d0208",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Min mand hedder Bilal."
+    }
+   ]
+  },
+  {
+   "id": "d0209",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hans datter hedder Maya."
+    }
+   ]
+  },
+  {
+   "id": "d0210",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mit navn er Ayesha."
+    }
+   ]
+  },
+  {
+   "id": "d0211",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er ikke gammel."
+    }
+   ]
+  },
+  {
+   "id": "d0212",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, jeg har ingen bror."
+    }
+   ]
+  },
+  {
+   "id": "d0213",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvem er det, Ayesha?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0214",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Det er min familie. Det er min mor, og det er min far.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0215",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og hvem er det?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0216",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Min bror og min søster.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0217",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvor gammel er din søster?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0218",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hun er sytten år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0219",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og din bror?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0220",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Han er nitten. Mine forældre har tre børn.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0221",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar, har du børn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0222",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, jeg har en datter.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0223",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad hedder hun?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0224",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hun hedder Maya. Hun er fire år. Og du? Har du børn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0225",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, ikke endnu.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0226",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvad hedder din mand?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0227",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Han hedder Bilal. Og din kone?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0228",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Min kone hedder Lina.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0229",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg har en datter. Hun hedder Maya, og hun er fire år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0230",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Manden har to sønner og en datter."
+    }
+   ]
+  },
+  {
+   "id": "d0231",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tolv, femten, atten, tyve."
+    }
+   ]
+  },
+  {
+   "id": "d0232",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hun er tretten år, og han er sytten."
+    }
+   ]
+  },
+  {
+   "id": "d0233",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har en bror og en søster."
+    }
+   ]
+  },
+  {
+   "id": "d0234",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Min mand hedder Bilal."
+    }
+   ]
+  },
+  {
+   "id": "d0235",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor gammel er din søster?"
+    }
+   ]
+  },
+  {
+   "id": "d0236",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, jeg har ingen børn."
+    }
+   ]
+  },
+  {
+   "id": "d0237",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! Hvem er det?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0238",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "arbejde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0239",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "studere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0240",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0241",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "lave",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0242",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "i",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0243",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "på",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0244",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "elektriker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0245",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sygeplejerske",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0246",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lærer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0247",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "studerende",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0248",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "programmør",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0249",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hospital",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0250",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "firma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0251",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "telefon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0252",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "nummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0253",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "gade",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0254",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "skole",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0255",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "uddannelse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0256",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tredive",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0257",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "fyrre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0258",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "halvtreds",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0259",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tres",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0260",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "halvfjerds",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0261",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "firs",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0262",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "halvfems",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0263",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hundrede",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0264",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bilal arbejder i et firma."
+    }
+   ]
+  },
+  {
+   "id": "d0265",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad laver du? — Jeg er lærer.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "d0266",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi bor på Nørrebro."
+    }
+   ]
+  },
+  {
+   "id": "d0267",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar er programmør."
+    }
+   ]
+  },
+  {
+   "id": "d0268",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mette er lærer."
+    }
+   ]
+  },
+  {
+   "id": "d0269",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg bor i København."
+    }
+   ]
+  },
+  {
+   "id": "d0270",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hun er sygeplejerske på et hospital."
+    }
+   ]
+  },
+  {
+   "id": "d0271",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bilal er treogtredive."
+    }
+   ]
+  },
+  {
+   "id": "d0272",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ayesha er syvogtyve år."
+    }
+   ]
+  },
+  {
+   "id": "d0273",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Halvtreds, tres, halvfjerds."
+    }
+   ]
+  },
+  {
+   "id": "d1039",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvad laver din mand, Ayesha?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1040",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Min mand er elektriker. Og du, Omar?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1041",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg er programmør, i et firma.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1042",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor bor du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1043",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg bor i København.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1044",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi bor også i København, på Nørrebro.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1045",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvor arbejder din mand?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1046",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Han arbejder i et firma i København.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0282",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag. Hvad hedder du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0283",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg hedder Ayesha Rana.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0284",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Arbejder du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0285",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, jeg arbejder ikke. Jeg lærer dansk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0286",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Studerer du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0287",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej. Jeg har en uddannelse fra Pakistan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0288",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og hvor bor du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0289",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg bor på Nørrebro, i København.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0290",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak, Ayesha. Velkommen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0291",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg er elektriker. Jeg arbejder i et firma i København."
+    }
+   ]
+  },
+  {
+   "id": "d0292",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hun er femoghalvtreds, og han er femogtres."
+    }
+   ]
+  },
+  {
+   "id": "d0293",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg er enogtredive år, og jeg er programmør.",
+     "pitch": "+12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "d0294",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Fyrre, halvfjerds, firs, halvfems."
+    }
+   ]
+  },
+  {
+   "id": "d0295",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er elektriker. Jeg arbejder i et firma."
+    }
+   ]
+  },
+  {
+   "id": "d0296",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg bor på Nørrebro, i København."
+    }
+   ]
+  },
+  {
+   "id": "d0297",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad laver du? Hvor bor du?"
+    }
+   ]
+  },
+  {
+   "id": "d0298",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er syvogtyve år."
+    }
+   ]
+  },
+  {
+   "id": "d0299",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag. Hvad hedder du, og hvad laver du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0300",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "klokken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0301",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "halv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0302",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kvart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0303",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "over",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0304",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "morgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0305",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "formiddag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0306",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "eftermiddag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0307",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "aften",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0308",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "nat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0309",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "nu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0310",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "stå op",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0311",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "spise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0312",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "begynde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0313",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sove",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0314",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "gå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0315",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "altid",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0316",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tidligt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0317",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "morgenmad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0318",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "time",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0319",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "til",
+     "rate": "-20%",
+     "say": "Til."
+    }
+   ]
+  },
+  {
+   "id": "d0320",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "så",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0321",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hjem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0322",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "sent",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0323",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "først",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0324",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad er klokken? — Den er halv ni."
+    }
+   ]
+  },
+  {
+   "id": "d0325",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Klokken er kvart over otte."
+    }
+   ]
+  },
+  {
+   "id": "d0326",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Timen begynder klokken halv seks."
+    }
+   ]
+  },
+  {
+   "id": "d0327",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Klokken seks står Bilal op."
+    }
+   ]
+  },
+  {
+   "id": "d0328",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I dag arbejder jeg ikke."
+    }
+   ]
+  },
+  {
+   "id": "d0329",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Først spiser jeg, og så går jeg."
+    }
+   ]
+  },
+  {
+   "id": "d0330",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ayesha står op klokken syv."
+    }
+   ]
+  },
+  {
+   "id": "d0331",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Står du tidligt op?"
+    }
+   ]
+  },
+  {
+   "id": "d0332",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Klokken otte går Mette hjem.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "d0333",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Om aftenen går jeg til dansk."
+    }
+   ]
+  },
+  {
+   "id": "d0334",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godmorgen, Ayesha!"
+    }
+   ]
+  },
+  {
+   "id": "d0335",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godmorgen. Hvad er klokken?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0336",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Den er kvart over seks."
+    }
+   ]
+  },
+  {
+   "id": "d0337",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I dag står jeg op klokken syv.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0338",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg står altid op klokken seks. Jeg begynder klokken syv."
+    }
+   ]
+  },
+  {
+   "id": "d0339",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Spiser du morgenmad nu?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0340",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja. Og så går jeg."
+    }
+   ]
+  },
+  {
+   "id": "d0341",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kommer du sent hjem i dag?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0342",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Nej, klokken halv fire."
+    }
+   ]
+  },
+  {
+   "id": "d0343",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godt. Klokken fem går jeg til dansk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0344",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar, hvad er klokken nu?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0345",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Den er halv otte.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0346",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja. Og timen begynder klokken …?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0347",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Klokken halv seks.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0348",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godt! Står du tidligt op, Omar?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0349",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, jeg står op klokken seks.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0350",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Og spiser du morgenmad?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0351",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, altid. Først spiser jeg, og så går jeg på arbejde.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0352",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Og om aftenen?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0353",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Om aftenen går jeg til dansk!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0354",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den er halv ni."
+    }
+   ]
+  },
+  {
+   "id": "d0355",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Klokken er kvart over seks."
+    }
+   ]
+  },
+  {
+   "id": "d0356",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den er kvart i ni."
+    }
+   ]
+  },
+  {
+   "id": "d0357",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Klokken halv seks begynder timen."
+    }
+   ]
+  },
+  {
+   "id": "d0358",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg står op klokken seks. Jeg arbejder fra syv til tre."
+    }
+   ]
+  },
+  {
+   "id": "d0359",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mette går hjem klokken otte."
+    }
+   ]
+  },
+  {
+   "id": "d0360",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad er klokken? — Den er halv ni."
+    }
+   ]
+  },
+  {
+   "id": "d0361",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg står op klokken syv."
+    }
+   ]
+  },
+  {
+   "id": "d0362",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Først spiser jeg morgenmad, og så går jeg."
+    }
+   ]
+  },
+  {
+   "id": "d0363",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Om aftenen går jeg til dansk."
+    }
+   ]
+  },
+  {
+   "id": "d0364",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! Hvad er klokken nu?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0365",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "mandag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0366",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "tirsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0367",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "onsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0368",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "torsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0369",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fredag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0370",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lørdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0371",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "søndag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0372",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "januar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0373",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "februar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0374",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "marts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0375",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "april",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0376",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "maj",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0377",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "juni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0378",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "juli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0379",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "august",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0380",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "september",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0381",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "oktober",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0382",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "november",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0383",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "december",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0384",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "uge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0385",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "dag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0386",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "fødselsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0387",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hvornår",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0388",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "vejr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0389",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kold",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0390",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "varm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0391",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "regne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0392",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "vinter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0393",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sommer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0394",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0395",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ayesha har fødselsdag den attende marts."
+    }
+   ]
+  },
+  {
+   "id": "d0396",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I dag er det tirsdag den ottende september."
+    }
+   ]
+  },
+  {
+   "id": "d0397",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvornår har du fødselsdag?"
+    }
+   ]
+  },
+  {
+   "id": "d0398",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Om mandagen arbejder Bilal."
+    }
+   ]
+  },
+  {
+   "id": "d0399",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Timen er om tirsdagen og om torsdagen."
+    }
+   ]
+  },
+  {
+   "id": "d0400",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Om vinteren er det koldt."
+    }
+   ]
+  },
+  {
+   "id": "d0401",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Det regner i dag."
+    }
+   ]
+  },
+  {
+   "id": "d0402",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvordan er vejret? — Det er varmt.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "d0403",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvornår har du fødselsdag, Ayesha?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0404",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den attende marts. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0405",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "I juni.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0406",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Er det varmt i juni i Jordan?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0407",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, om sommeren er det varmt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0408",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Og i Danmark er det koldt om vinteren.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0409",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja! Og det regner.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0410",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi ses på torsdag!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1047",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ayesha, er det varmt på søndag?"
+    }
+   ]
+  },
+  {
+   "id": "d1048",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, det regner på søndag.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1049",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og på lørdag?"
+    }
+   ]
+  },
+  {
+   "id": "d1050",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "På lørdag regner det ikke. Det er koldt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1051",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, om vinteren er det koldt i Danmark."
+    }
+   ]
+  },
+  {
+   "id": "d1052",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Og om sommeren er det varmt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1053",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ikke altid!"
+    }
+   ]
+  },
+  {
+   "id": "d1054",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, ikke altid. Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0419",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mandag, tirsdag, onsdag, torsdag."
+    }
+   ]
+  },
+  {
+   "id": "d0420",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Fredag, lørdag, søndag."
+    }
+   ]
+  },
+  {
+   "id": "d0421",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har fødselsdag den attende marts.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0422",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I juli og august er det sommer."
+    }
+   ]
+  },
+  {
+   "id": "d0423",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Det regner, og det er koldt."
+    }
+   ]
+  },
+  {
+   "id": "d0424",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har fødselsdag den attende marts."
+    }
+   ]
+  },
+  {
+   "id": "d0425",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvornår har du fødselsdag?"
+    }
+   ]
+  },
+  {
+   "id": "d0426",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I dag regner det, og det er koldt."
+    }
+   ]
+  },
+  {
+   "id": "d0427",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Om sommeren er det varmt."
+    }
+   ]
+  },
+  {
+   "id": "d0428",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! Hvornår har du fødselsdag?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0429",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "by",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0430",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "plads",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0431",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "station",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0432",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "apotek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0433",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0434",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "supermarked",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0435",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "park",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0436",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "moské",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0437",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "der",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0438",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "her",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0439",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "tæt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0440",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "langt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0441",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "venstre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0442",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "højre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0443",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ligeud",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0444",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ved siden af",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0445",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "over for",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0446",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hjørne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0447",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "dreje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0448",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bibliotek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0449",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "vej",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0450",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Der er et apotek på hjørnet."
+    }
+   ]
+  },
+  {
+   "id": "d0451",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Der er to supermarkeder her."
+    }
+   ]
+  },
+  {
+   "id": "d0452",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Er der en bank tæt på?"
+    }
+   ]
+  },
+  {
+   "id": "d0453",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Apoteket ligger over for banken."
+    }
+   ]
+  },
+  {
+   "id": "d0454",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Biblioteket ligger ved siden af stationen."
+    }
+   ]
+  },
+  {
+   "id": "d0455",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor ligger parken? Er det langt væk?"
+    }
+   ]
+  },
+  {
+   "id": "d0456",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Gå ligeud, og drej til venstre ved hjørnet."
+    }
+   ]
+  },
+  {
+   "id": "d0457",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Drej til højre ved stationen."
+    }
+   ]
+  },
+  {
+   "id": "d0458",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Undskyld, hvor ligger apoteket?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0459",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Gå ligeud, og drej til venstre ved hjørnet.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0460",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Til venstre ved hjørnet?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0461",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja. Apoteket ligger over for banken.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0462",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Er det langt væk?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0463",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Nej, det er tæt på.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0464",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Og er der et supermarked her?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0465",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, der er et supermarked ved siden af stationen.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0466",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tak! Farvel.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0467",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Farvel.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d1055",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Omar! Velkommen til Nørrebro.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1056",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak! Hvor bor I?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1057",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi bor her, på Nørrebro.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1058",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Er der et supermarked tæt på?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1059",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, der er to supermarkeder. Og der er et bibliotek ved siden af stationen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1060",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Er der en moské?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1061",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja. Der er en moské tæt på, og en park.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1062",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvor ligger parken?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1063",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Gå ligeud, og drej til højre. Parken ligger over for biblioteket.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1064",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak, Ayesha!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0478",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Gå ligeud, og drej til venstre."
+    }
+   ]
+  },
+  {
+   "id": "d0479",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Der er et apotek og en bank på pladsen."
+    }
+   ]
+  },
+  {
+   "id": "d0480",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Biblioteket ligger ved siden af parken."
+    }
+   ]
+  },
+  {
+   "id": "d0481",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Drej til højre ved hjørnet."
+    }
+   ]
+  },
+  {
+   "id": "d0482",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Undskyld, hvor ligger stationen?"
+    }
+   ]
+  },
+  {
+   "id": "d0483",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Der er et supermarked tæt på."
+    }
+   ]
+  },
+  {
+   "id": "d0484",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Gå ligeud, og drej til højre."
+    }
+   ]
+  },
+  {
+   "id": "d0485",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Apoteket ligger over for banken."
+    }
+   ]
+  },
+  {
+   "id": "d0486",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hej! Undskyld, hvor ligger stationen?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0487",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "metro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0488",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0489",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tog",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0490",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "cykel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0491",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "cykle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0492",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "bil",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0493",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "billet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0494",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "stoppested",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0495",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "perron",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0496",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "spor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0497",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "køre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0498",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "stå af",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0499",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "stå på",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0500",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tjekke ind",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0501",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tjekke ud",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0502",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "minut",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0503",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "hvilken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0504",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "med",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0505",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "skifte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0506",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "app",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0507",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "tage",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0508",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar tager metroen til sprogcentret.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "d0509",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bilal kører med toget til Helsingør."
+    }
+   ]
+  },
+  {
+   "id": "d0510",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg cykler i byen."
+    }
+   ]
+  },
+  {
+   "id": "d0511",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ayesha står af ved stationen."
+    }
+   ]
+  },
+  {
+   "id": "d0512",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg tjekker ind med appen."
+    }
+   ]
+  },
+  {
+   "id": "d0513",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Husk at tjekke ud!"
+    }
+   ]
+  },
+  {
+   "id": "d0514",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvilket tog kører til Helsingør?"
+    }
+   ]
+  },
+  {
+   "id": "d0515",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvilken bus kører til stationen?"
+    }
+   ]
+  },
+  {
+   "id": "d0516",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvilke busser kører til Nørrebro?"
+    }
+   ]
+  },
+  {
+   "id": "d0517",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag. Kører bussen til stationen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0518",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja. Husk at tjekke ind.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0519",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg tjekker ind med appen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0520",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0521",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor står jeg af?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0522",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Du står af ved stationen. Det er ikke langt.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0523",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tak!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0524",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og husk at tjekke ud!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0525",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Undskyld, hvilket tog kører til Helsingør?"
+    }
+   ]
+  },
+  {
+   "id": "d0526",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Toget på spor to."
+    }
+   ]
+  },
+  {
+   "id": "d0527",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Spor to? Hvor er det?"
+    }
+   ]
+  },
+  {
+   "id": "d0528",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Gå ligeud. Perronen er til venstre."
+    }
+   ]
+  },
+  {
+   "id": "d0529",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak. Jeg tjekker ind med appen, ikke?"
+    }
+   ]
+  },
+  {
+   "id": "d0530",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja. Og husk at tjekke ud i Helsingør."
+    }
+   ]
+  },
+  {
+   "id": "d0531",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak!"
+    }
+   ]
+  },
+  {
+   "id": "d0532",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Farvel."
+    }
+   ]
+  },
+  {
+   "id": "d0533",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Toget til Helsingør kører fra spor to."
+    }
+   ]
+  },
+  {
+   "id": "d0534",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Du skifter til metroen her."
+    }
+   ]
+  },
+  {
+   "id": "d0535",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg tager metroen til sprogcentret.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0536",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar cykler ikke til sprogcentret."
+    }
+   ]
+  },
+  {
+   "id": "d0537",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvilket tog kører til Helsingør?"
+    }
+   ]
+  },
+  {
+   "id": "d0538",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg tager bussen til sprogcentret."
+    }
+   ]
+  },
+  {
+   "id": "d0539",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg tjekker ind med appen."
+    }
+   ]
+  },
+  {
+   "id": "d0540",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor står jeg af?"
+    }
+   ]
+  },
+  {
+   "id": "d0541",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag! Tager du toget til Helsingør?"
+    }
+   ]
+  },
+  {
+   "id": "d0542",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ville",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0543",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "købe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0544",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "koste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0545",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "mange",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0546",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "gerne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0547",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "brød",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0548",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ris",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0549",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "kød",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0550",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kylling",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0551",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fisk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0552",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "grøntsag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0553",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "frugt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0554",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "tomat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0555",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "løg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0556",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "mælk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0557",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "vand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0558",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "æg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0559",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "halal",
+     "rate": "-20%",
+     "say": "halal!"
+    }
+   ]
+  },
+  {
+   "id": "d0560",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kilo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0561",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "krone",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0562",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "penge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0563",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "pose",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0564",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "meget",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0565",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have et kilo tomater."
+    }
+   ]
+  },
+  {
+   "id": "d0566",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vil du gerne have en pose?"
+    }
+   ]
+  },
+  {
+   "id": "d0567",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar vil gerne købe fisk."
+    }
+   ]
+  },
+  {
+   "id": "d0568",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kyllingen koster fyrre kroner."
+    }
+   ]
+  },
+  {
+   "id": "d0569",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad koster tomaterne?"
+    }
+   ]
+  },
+  {
+   "id": "d0570",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have seks æg."
+    }
+   ]
+  },
+  {
+   "id": "d0571",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi køber mange tomater og meget mælk."
+    }
+   ]
+  },
+  {
+   "id": "d0572",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0573",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag. Er kyllingen halal?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0574",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, kyllingen er halal.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0575",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad koster kyllingen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0576",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Kyllingen koster fyrre kroner.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0577",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have en kylling og et kilo tomater.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0578",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Værsgo. Vil du også have løg?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0579",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja tak, en pose løg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0783",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Det er firs kroner.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0581",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Værsgo. Mange tak!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0582",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hej Ayesha! Hvad koster en pose ris?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0583",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Omar! Fyrre kroner.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0584",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og brødet?",
+     "pitch": "+12Hz",
+     "rate": "-10%",
+     "say": "Og brødet."
+    }
+   ]
+  },
+  {
+   "id": "d0585",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Brødet koster femogtyve kroner.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0586",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg køber også grøntsager og frugt. Maya spiser meget frugt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0587",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Køber du også fisk?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0588",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, og seks æg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0589",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Og mælk?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0590",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, lidt mælk og vand.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0591",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi ses, Omar!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0592",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tomaterne koster treogtyve kroner."
+    }
+   ]
+  },
+  {
+   "id": "d0593",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have et kilo kylling og en pose ris."
+    }
+   ]
+  },
+  {
+   "id": "d0594",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Er kødet halal? — Ja, det er halal."
+    }
+   ]
+  },
+  {
+   "id": "d0595",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi køber seks æg og lidt mælk."
+    }
+   ]
+  },
+  {
+   "id": "d0596",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have et kilo tomater."
+    }
+   ]
+  },
+  {
+   "id": "d0597",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad koster kyllingen?"
+    }
+   ]
+  },
+  {
+   "id": "d0598",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Er kødet halal?"
+    }
+   ]
+  },
+  {
+   "id": "d0599",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg køber seks æg og lidt mælk."
+    }
+   ]
+  },
+  {
+   "id": "d0600",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag! Hvad vil du gerne have?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0601",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kaffe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0602",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "te",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0603",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "sukker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0604",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "juice",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0605",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "rundstykke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0606",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "suppe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0607",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "drikke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0608",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "måtte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0609",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kunne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0610",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "betale",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0611",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0612",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "regning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0613",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tjener",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0614",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "svinekød",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0615",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "alkohol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0616",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "uden",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0617",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "menu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0618",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lækker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0619",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "bestille",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0620",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "glas",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "d0621",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kan jeg betale med kort?"
+    }
+   ]
+  },
+  {
+   "id": "d0622",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Må jeg få regningen?"
+    }
+   ]
+  },
+  {
+   "id": "d0623",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne bestille en suppe."
+    }
+   ]
+  },
+  {
+   "id": "d0624",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg spiser ikke svinekød."
+    }
+   ]
+  },
+  {
+   "id": "d0625",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg drikker ikke alkohol."
+    }
+   ]
+  },
+  {
+   "id": "d0626",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "En kaffe uden sukker, tak."
+    }
+   ]
+  },
+  {
+   "id": "d0627",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have et rundstykke og en kaffe."
+    }
+   ]
+  },
+  {
+   "id": "d0628",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Må jeg få et glas vand?"
+    }
+   ]
+  },
+  {
+   "id": "d0629",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Værsgo. Velbekomme!"
+    }
+   ]
+  },
+  {
+   "id": "d0630",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Omar! Vil du have en kaffe?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0631",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja tak. Jeg vil gerne have en kaffe uden sukker.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0784",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Og jeg tager en te.",
+     "pitch": "-14Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d0633",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Er rundstykkerne lækre her?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0634",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, meget lækre! Menuen er her.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0635",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Klokken er fem. Timen begynder klokken halv seks.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0636",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja. Vi spiser nu, og så går vi til dansk.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0785",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Må jeg betale?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0638",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, jeg betaler i dag.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0639",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak, Mette!",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d0640",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag. Hvad vil du gerne have?"
+    }
+   ]
+  },
+  {
+   "id": "d0641",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Er der svinekød i suppen?"
+    }
+   ]
+  },
+  {
+   "id": "d0642",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, suppen er med kylling."
+    }
+   ]
+  },
+  {
+   "id": "d0643",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt. Jeg vil gerne have suppen og et glas vand."
+    }
+   ]
+  },
+  {
+   "id": "d0644",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vil du også have en juice?"
+    }
+   ]
+  },
+  {
+   "id": "d0645",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Nej tak. Jeg drikker vand."
+    }
+   ]
+  },
+  {
+   "id": "d0646",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Værsgo. Velbekomme!"
+    }
+   ]
+  },
+  {
+   "id": "d0647",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak. Suppen er lækker! Må jeg få regningen?"
+    }
+   ]
+  },
+  {
+   "id": "d0648",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, værsgo."
+    }
+   ]
+  },
+  {
+   "id": "d0649",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Kan jeg betale med kort?"
+    }
+   ]
+  },
+  {
+   "id": "d0650",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, det kan du."
+    }
+   ]
+  },
+  {
+   "id": "d0651",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak!"
+    }
+   ]
+  },
+  {
+   "id": "d0652",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "En kaffe uden sukker, tak."
+    }
+   ]
+  },
+  {
+   "id": "d0653",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Må jeg få regningen?"
+    }
+   ]
+  },
+  {
+   "id": "d0654",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg spiser ikke svinekød, og jeg drikker ikke alkohol."
+    }
+   ]
+  },
+  {
+   "id": "d0655",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kan jeg betale med kort?"
+    }
+   ]
+  },
+  {
+   "id": "d0656",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have en kaffe uden sukker."
+    }
+   ]
+  },
+  {
+   "id": "d0657",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg spiser ikke svinekød."
+    }
+   ]
+  },
+  {
+   "id": "d0658",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Må jeg få regningen?"
+    }
+   ]
+  },
+  {
+   "id": "d0659",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kan jeg betale med kort?"
+    }
+   ]
+  },
+  {
+   "id": "d0660",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag! Vil du gerne bestille?"
+    }
+   ]
+  },
+  {
+   "id": "d0661",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "jakke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0662",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bukser",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0663",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "skjorte",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "d0664",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "trøje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0665",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sko",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0666",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kjole",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0667",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tørklæde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0668",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "størrelse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0669",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hvid",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0670",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0671",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "rød",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0672",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "blå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0673",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "grøn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0674",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "dyr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0675",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "billig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0676",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "for",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0677",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "men",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0678",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "den",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0679",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "pæn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0680",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "denne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0681",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "dette",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0682",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "butik",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0683",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "prøve",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0684",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "passe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0685",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have den blå trøje."
+    }
+   ]
+  },
+  {
+   "id": "d0686",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tørklædet er rødt."
+    }
+   ]
+  },
+  {
+   "id": "d0687",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "De røde sko er pæne."
+    }
+   ]
+  },
+  {
+   "id": "d0688",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Denne jakke er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "d0689",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Dette tørklæde er billigt."
+    }
+   ]
+  },
+  {
+   "id": "d0690",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jakken? Den er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "d0691",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Skoene er billige, men jakken er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "d0692",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kjolen er meget pæn."
+    }
+   ]
+  },
+  {
+   "id": "d0693",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0694",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag. Jeg vil gerne have en jakke til vinteren.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0695",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvilken størrelse?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0696",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Otteogtredive.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0697",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Denne jakke er pæn, og den er varm.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0698",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Må jeg prøve den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0699",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, værsgo.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0700",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den passer godt. Hvad koster den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0701",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Den koster seks hundrede kroner.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0702",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Det er for dyrt. Har I en billig jakke?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0703",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, den sorte jakke koster tre hundrede kroner.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0704",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den er pæn. Jeg tager den.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1065",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bilal, den grønne jakke er pæn, men den er for dyr.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1066",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja. Hvad koster den?"
+    }
+   ]
+  },
+  {
+   "id": "d1067",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den koster otte hundrede kroner.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1068",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Det er meget dyrt."
+    }
+   ]
+  },
+  {
+   "id": "d1069",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den blå trøje er billig. Den koster to hundrede kroner.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1070",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og den er pæn. Prøv den!"
+    }
+   ]
+  },
+  {
+   "id": "d1071",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den passer ikke.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1072",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Der er en sort trøje her."
+    }
+   ]
+  },
+  {
+   "id": "d1073",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, og den passer. Tak, Bilal!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0714",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jakken er rød, og skoene er sorte."
+    }
+   ]
+  },
+  {
+   "id": "d0715",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Denne kjole er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "d0716",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hun har et hvidt tørklæde og en grøn kjole."
+    }
+   ]
+  },
+  {
+   "id": "d0717",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bukserne er billige, men skjorten er dyr."
+    }
+   ]
+  },
+  {
+   "id": "d0718",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne have en varm jakke."
+    }
+   ]
+  },
+  {
+   "id": "d0719",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Må jeg prøve den?"
+    }
+   ]
+  },
+  {
+   "id": "d0720",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "d0721",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Den røde trøje er pæn."
+    }
+   ]
+  },
+  {
+   "id": "d0722",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag! Hvilken størrelse har du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0723",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lejlighed",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0724",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "værelse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0725",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "soveværelse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0726",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "stue",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0727",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "køkken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0728",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "badeværelse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0729",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "toilet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0730",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "seng",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0731",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bord",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0732",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "stol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0733",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "vindue",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0734",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "dør",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0735",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "husleje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0736",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "vicevært",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0737",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0738",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0739",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "stor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0740",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lille",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0741",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "under",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0742",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ligge",
+     "rate": "-20%",
+     "say": "ligge!"
+    }
+   ]
+  },
+  {
+   "id": "d0743",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "stå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0744",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "første",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0745",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "anden",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "d0746",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tredje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0747",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bordet står i køkkenet."
+    }
+   ]
+  },
+  {
+   "id": "d0748",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Lejligheden ligger på Nørrebro."
+    }
+   ]
+  },
+  {
+   "id": "d0749",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Der står en seng i soveværelset."
+    }
+   ]
+  },
+  {
+   "id": "d0750",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Skoene står under sengen."
+    }
+   ]
+  },
+  {
+   "id": "d0751",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Stolen står ved siden af bordet."
+    }
+   ]
+  },
+  {
+   "id": "d0752",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi har et lille køkken."
+    }
+   ]
+  },
+  {
+   "id": "d0753",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi bor på anden sal."
+    }
+   ]
+  },
+  {
+   "id": "d0754",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Viceværten bor i stuen."
+    }
+   ]
+  },
+  {
+   "id": "d0755",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Det er Søren.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0756",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Søren, det er Ayesha på anden sal. Der er et problem på badeværelset.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0757",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hej Ayesha. Er det toilettet?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0758",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, det er toilettet.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0759",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Er du i lejligheden?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0760",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, jeg er i lejligheden.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0761",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt. Jeg kommer nu.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0762",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mange tak, Søren!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0763",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Vi ses!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0764",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Omar! Det er stuen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0765",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hej! Er lejligheden stor?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0766",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, den er lille. Den har to værelser.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0767",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og køkkenet?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0768",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Køkkenet er lille.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0769",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvor ligger soveværelset?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0770",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Det ligger ved siden af stuen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0771",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Er der et vindue i soveværelset?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0772",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja. Sengen står under vinduet.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0773",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Det er en pæn lejlighed!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0774",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Lejligheden ligger på anden sal.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "d0775",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bordet står i køkkenet, og sengen står i soveværelset."
+    }
+   ]
+  },
+  {
+   "id": "d0776",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Der er tre værelser og et stort køkken."
+    }
+   ]
+  },
+  {
+   "id": "d0777",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Skoene står under stolen."
+    }
+   ]
+  },
+  {
+   "id": "d0778",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi bor på anden sal."
+    }
+   ]
+  },
+  {
+   "id": "d0779",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Lejligheden har to værelser."
+    }
+   ]
+  },
+  {
+   "id": "d0780",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Sengen står i soveværelset."
+    }
+   ]
+  },
+  {
+   "id": "d0781",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Der er et problem på badeværelset."
+    }
+   ]
+  },
+  {
+   "id": "d0782",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hej! Det er Søren, viceværten. Hvordan er lejligheden?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0786",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "læge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0787",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "tid",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0788",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "syg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0789",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hoved",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0790",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "mave",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0791",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hals",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "d0792",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ryg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0793",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "arm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0794",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "ben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0795",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hånd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0796",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "øje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0797",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "feber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0798",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ondt",
+     "rate": "-20%",
+     "say": "ondt!"
+    }
+   ]
+  },
+  {
+   "id": "d0799",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "medicin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0800",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "recept",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0801",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "skulle",
+     "rate": "-20%",
+     "say": "skulle!"
+    }
+   ]
+  },
+  {
+   "id": "d0802",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fordi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0803",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hvorfor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0804",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "træt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0805",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sundhedskort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0806",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hos",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0807",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har ondt i hovedet."
+    }
+   ]
+  },
+  {
+   "id": "d0808",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har ondt i halsen og feber."
+    }
+   ]
+  },
+  {
+   "id": "d0809",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er syg, og jeg er træt."
+    }
+   ]
+  },
+  {
+   "id": "d0810",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Du skal drikke meget vand."
+    }
+   ]
+  },
+  {
+   "id": "d0811",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg skal til lægen."
+    }
+   ]
+  },
+  {
+   "id": "d0812",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bilal er hos lægen."
+    }
+   ]
+  },
+  {
+   "id": "d0813",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kommer ikke, fordi jeg er syg."
+    }
+   ]
+  },
+  {
+   "id": "d0814",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kommer ikke, fordi jeg ikke har tid."
+    }
+   ]
+  },
+  {
+   "id": "d0815",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvorfor arbejder du ikke i dag?"
+    }
+   ]
+  },
+  {
+   "id": "d0816",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag, det er Peter hos Anne Holm.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0817",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag, det er Ayesha Rana. Jeg vil gerne bestille tid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0818",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja. Hvad er problemet?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0819",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har ondt i hovedet, og jeg har feber.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0820",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Kan du komme i dag klokken halv elleve?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0821",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, det kan jeg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0822",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Husk at tage dit sundhedskort med.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0823",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja. Mange tak.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0824",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Vi ses klokken halv elleve. Farvel.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0825",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Farvel!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0826",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag, Bilal. Hvordan har du det?"
+    }
+   ]
+  },
+  {
+   "id": "d0827",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ikke så godt. Jeg har ondt i halsen."
+    }
+   ]
+  },
+  {
+   "id": "d0828",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Har du feber?"
+    }
+   ]
+  },
+  {
+   "id": "d0829",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, lidt. Og jeg er meget træt."
+    }
+   ]
+  },
+  {
+   "id": "d0830",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Har du også ondt i hovedet?"
+    }
+   ]
+  },
+  {
+   "id": "d0831",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Nej, men jeg har ondt i ryggen.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d0832",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Du skal drikke meget te og sove."
+    }
+   ]
+  },
+  {
+   "id": "d0833",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Skal jeg tage medicin?"
+    }
+   ]
+  },
+  {
+   "id": "d0834",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, ikke nu. Du er syg, så du skal ikke arbejde i morgen."
+    }
+   ]
+  },
+  {
+   "id": "d0835",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt. Mange tak!"
+    }
+   ]
+  },
+  {
+   "id": "d0836",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har ondt i maven.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "d0837",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Du skal drikke meget vand og sove."
+    }
+   ]
+  },
+  {
+   "id": "d0838",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kommer ikke i dag, fordi jeg er syg."
+    }
+   ]
+  },
+  {
+   "id": "d0839",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg har ondt i halsen, og jeg har feber."
+    }
+   ]
+  },
+  {
+   "id": "d0840",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg vil gerne bestille tid."
+    }
+   ]
+  },
+  {
+   "id": "d0841",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har ondt i hovedet."
+    }
+   ]
+  },
+  {
+   "id": "d0842",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er syg, og jeg har feber."
+    }
+   ]
+  },
+  {
+   "id": "d0843",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kommer ikke, fordi jeg er syg."
+    }
+   ]
+  },
+  {
+   "id": "d0844",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Goddag! Jeg er Anne Holm, lægen. Hvad er problemet?"
+    }
+   ]
+  },
+  {
+   "id": "d0845",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "kommune",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0846",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "skema",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0847",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fornavn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0848",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "efternavn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0849",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fødselsdato",
+     "rate": "-20%",
+     "say": "fødselsdato!"
+    }
+   ]
+  },
+  {
+   "id": "d0850",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "født",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0851",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "gift",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0852",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "adresse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0853",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "pas",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0854",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "opholdstilladelse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0855",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "dato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0856",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "udfylde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0857",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "underskrift",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0858",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "vente",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0859",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "brev",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0860",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "åben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0861",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lukket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0862",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "CPR-nummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0863",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "postnummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0864",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "sende",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0865",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mit fornavn er Ayesha, og mit efternavn er Rana."
+    }
+   ]
+  },
+  {
+   "id": "d0866",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er født den attende marts."
+    }
+   ]
+  },
+  {
+   "id": "d0867",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er født i Gujranwala, og jeg er gift."
+    }
+   ]
+  },
+  {
+   "id": "d0868",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kan du stave dit efternavn?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "d0869",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vil du skrive under her?"
+    }
+   ]
+  },
+  {
+   "id": "d0870",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kan du sige det igen?"
+    }
+   ]
+  },
+  {
+   "id": "d0871",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg udfylder skemaet."
+    }
+   ]
+  },
+  {
+   "id": "d0872",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Du skal udfylde dette skema."
+    }
+   ]
+  },
+  {
+   "id": "d0873",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag. Hvad er dit fornavn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0874",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ayesha.",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d0875",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og hvad er dit efternavn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0876",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Rana.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0877",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Kan du stave dit efternavn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0878",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja. Ær, a, æn, a.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0879",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak. Hvad er din adresse?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0880",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Solsikkegade fjorten, anden sal.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0881",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt. Du skal udfylde dette skema og skrive under her.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0882",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kan du sige det igen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0883",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Du skal udfylde dette skema og skrive under her.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0884",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tak!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0885",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej. Du skal udfylde dette skema."
+    }
+   ]
+  },
+  {
+   "id": "d0886",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Skal jeg skrive mit CPR-nummer her?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0887",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, og din adresse."
+    }
+   ]
+  },
+  {
+   "id": "d0888",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Og min fødselsdato?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0889",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, og dit postnummer."
+    }
+   ]
+  },
+  {
+   "id": "d0890",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvad er datoen i dag?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0891",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Det er den tiende."
+    }
+   ]
+  },
+  {
+   "id": "d0892",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak. Hvor skal jeg skrive under?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0893",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Her. Og så skal du vente lidt."
+    }
+   ]
+  },
+  {
+   "id": "d0894",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, gerne. Tak.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0895",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Borgerservice er åben fra klokken ti."
+    }
+   ]
+  },
+  {
+   "id": "d0896",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mit efternavn er Holm. Hå, o, æl, æm."
+    }
+   ]
+  },
+  {
+   "id": "d0897",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Du skal vente fem minutter."
+    }
+   ]
+  },
+  {
+   "id": "d0898",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kommunen sender et brev til Omar."
+    }
+   ]
+  },
+  {
+   "id": "d0899",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mit fornavn er Ayesha, og mit efternavn er Rana."
+    }
+   ]
+  },
+  {
+   "id": "d0900",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er født i Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "d0901",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kan du sige det igen?"
+    }
+   ]
+  },
+  {
+   "id": "d0902",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Skal jeg udfylde dette skema?"
+    }
+   ]
+  },
+  {
+   "id": "d0903",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Goddag! Velkommen til Borgerservice. Hvad er dit fornavn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0904",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "lide",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0905",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "elske",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0906",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "spille",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "d0907",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "cricket",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "d0908",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fodbold",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0909",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "læse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0910",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bog",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0911",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "musik",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0912",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "mad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0913",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "se",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0914",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fjernsyn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0915",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ven",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0916",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "veninde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0917",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sammen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0918",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "weekend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0919",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "næste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0920",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "invitere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0921",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "fest",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0922",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "gave",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0923",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kan godt lide kaffe."
+    }
+   ]
+  },
+  {
+   "id": "d0924",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bilal kan godt lide at spille cricket."
+    }
+   ]
+  },
+  {
+   "id": "d0925",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kan ikke lide fisk."
+    }
+   ]
+  },
+  {
+   "id": "d0926",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I morgen skal jeg spille cricket."
+    }
+   ]
+  },
+  {
+   "id": "d0927",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "På lørdag skal vi til fest."
+    }
+   ]
+  },
+  {
+   "id": "d0928",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvad skal du lave i weekenden?"
+    }
+   ]
+  },
+  {
+   "id": "d0929",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "På lørdag er der fest hos os. Vil du komme?"
+    }
+   ]
+  },
+  {
+   "id": "d0930",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ja, gerne! Tak for invitationen!"
+    }
+   ]
+  },
+  {
+   "id": "d0931",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Desværre kan jeg ikke."
+    }
+   ]
+  },
+  {
+   "id": "d1074",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Omar! Kan du lide cricket?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1075",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, jeg elsker cricket!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1076",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bilal spiller cricket på søndag. Vil du komme?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1077",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, gerne! Hvornår?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1078",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Klokken ti. De spiller i parken.",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d1079",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt. Kommer du også?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1080",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nej, jeg skal læse.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1081",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt. Tak, Ayesha. Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1082",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Omar, torsdag den attende marts har jeg fødselsdag.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1083",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvor dejligt, Ayesha!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1084",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tak! Lørdag den tyvende er der fest hos os. Vil du og Lina komme?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1085",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, gerne! Hvornår begynder festen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1086",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Klokken tolv.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1087",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak for invitationen!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1088",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi laver mad sammen, Bilal og jeg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1089",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Godt! Vi ses på lørdag!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0948",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kan godt lide at læse."
+    }
+   ]
+  },
+  {
+   "id": "d0949",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kan ikke lide fodbold."
+    }
+   ]
+  },
+  {
+   "id": "d0950",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg spiller cricket om søndagen."
+    }
+   ]
+  },
+  {
+   "id": "d0951",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi skal se fjernsyn sammen i aften."
+    }
+   ]
+  },
+  {
+   "id": "d0952",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kan godt lide at læse."
+    }
+   ]
+  },
+  {
+   "id": "d0953",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg kan ikke lide fodbold."
+    }
+   ]
+  },
+  {
+   "id": "d0954",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I morgen skal jeg se fjernsyn."
+    }
+   ]
+  },
+  {
+   "id": "d0955",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tak for invitationen! Ja, gerne!"
+    }
+   ]
+  },
+  {
+   "id": "d0956",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! Hvad kan du godt lide at lave i weekenden?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0957",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "i går",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0958",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "sidste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0959",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "besked",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0960",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "postkort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0961",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "besøge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0962",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "rejse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0963",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "strand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0964",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hav",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0965",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "museum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0966",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "bryllup",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0967",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "møde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0968",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "skrive",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0969",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "dejlig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0970",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "alt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0971",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "ingenting",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0972",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "hilsen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0973",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "blive",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0974",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "billede",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0975",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "tilbage",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "d0976",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi har været i Helsingør."
+    }
+   ]
+  },
+  {
+   "id": "d0977",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hun har skrevet et postkort."
+    }
+   ]
+  },
+  {
+   "id": "d0978",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi er kommet hjem."
+    }
+   ]
+  },
+  {
+   "id": "d0979",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I går var jeg syg."
+    }
+   ]
+  },
+  {
+   "id": "d0980",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I lørdags var vi i Helsingør."
+    }
+   ]
+  },
+  {
+   "id": "d0981",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Sidste weekend var det koldt."
+    }
+   ]
+  },
+  {
+   "id": "d0982",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mange hilsner fra Ayesha."
+    }
+   ]
+  },
+  {
+   "id": "d0983",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Kærlig hilsen, Bilal."
+    }
+   ]
+  },
+  {
+   "id": "d0984",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Omar! Hvad har du lavet i weekenden?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0985",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg har spillet cricket med Bilal.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0986",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor dejligt! Var det godt?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0987",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, det var dejligt. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0988",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har læst en bog og set fjernsyn.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0989",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ayesha og Bilal har været i Helsingør.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0990",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Har de set havet?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0991",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, og de har besøgt et museum.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0992",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvor dejligt! Nu begynder timen.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d0993",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej Lina!",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d0994",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I lørdags var Bilal og jeg i Helsingør.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0995",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi har set havet og stranden.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0996",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi har også besøgt et museum.",
+     "pitch": "+12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "d0997",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Det var dejligt!",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "d0998",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Nu er vi kommet tilbage til København.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d0999",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har skrevet et postkort til min mor.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1000",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mange hilsner, Ayesha",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1001",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I går var jeg syg."
+    }
+   ]
+  },
+  {
+   "id": "d1002",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Vi har været på stranden."
+    }
+   ]
+  },
+  {
+   "id": "d1003",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg har spillet cricket med Bilal.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1004",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Sidste weekend var det koldt."
+    }
+   ]
+  },
+  {
+   "id": "d1005",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I lørdags var jeg i Helsingør."
+    }
+   ]
+  },
+  {
+   "id": "d1006",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har set havet."
+    }
+   ]
+  },
+  {
+   "id": "d1007",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Det var dejligt!"
+    }
+   ]
+  },
+  {
+   "id": "d1008",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mange hilsner fra Ayesha."
+    }
+   ]
+  },
+  {
+   "id": "d1009",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! Hvad har du lavet i weekenden?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d1090",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Velkommen, Omar!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1091",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Tak! Tillykke, Ayesha!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1092",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Tak! Nu er jeg otteogtyve år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1093",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Her er en lille gave.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1094",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Mange tak, Omar! Hvor dejligt!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1095",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Lina og Maya kommer klokken et.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1096",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Godt. Vil du have te?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1097",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Ja, gerne. Uden sukker, tak.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1098",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bilal og Mette er i køkkenet.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1099",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Hvad spiser vi?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1100",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Ris og halal kylling. Vi har lavet mad sammen, Bilal og jeg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1101",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Det er lækkert! Tak!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1022",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg taler urdu og engelsk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "d1023",
+   "lines": [
+    {
+     "voice": "da-DK-JeppeNeural",
+     "text": "Jeg er elektriker."
+    }
+   ]
+  },
+  {
+   "id": "d1024",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Banken ligger ved siden af parken."
+    }
+   ]
+  },
+  {
+   "id": "d1025",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Toget til Helsingør kører fra spor to."
+    }
+   ]
+  },
+  {
+   "id": "d1026",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Brødet koster femogtyve kroner."
+    }
+   ]
+  },
+  {
+   "id": "d1027",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg har ondt i halsen."
+    }
+   ]
+  },
+  {
+   "id": "d1028",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Borgerservice er lukket på søndag."
+    }
+   ]
+  },
+  {
+   "id": "d1029",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "I går var jeg træt."
+    }
+   ]
+  },
+  {
+   "id": "d1030",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg hedder Ayesha, og jeg kommer fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "d1031",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg bor på Nørrebro i København."
+    }
+   ]
+  },
+  {
+   "id": "d1032",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Jeg er otteogtyve år, og jeg er gift."
+    }
+   ]
+  },
+  {
+   "id": "d1033",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Min mand hedder Bilal, og han er elektriker."
+    }
+   ]
+  },
+  {
+   "id": "d1034",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Om morgenen står jeg op klokken syv, og om aftenen går jeg til dansk."
+    }
+   ]
+  },
+  {
+   "id": "d1035",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hej! Hvad hedder du, og hvor kommer du fra?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "d1036",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Bussen til stationen kører klokken halv ni."
+    }
+   ]
+  },
+  {
+   "id": "d1037",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Da jeg boede i Lahore, arbejdede jeg på en skole."
+    }
+   ]
+  },
+  {
+   "id": "d1038",
+   "lines": [
+    {
+     "voice": "da-DK-ChristelNeural",
+     "text": "Hvis jeg havde mere tid, kunne jeg lære dansk hver aften."
+    }
+   ]
+  }
+ ]
+}
