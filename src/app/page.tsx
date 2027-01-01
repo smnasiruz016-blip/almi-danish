@@ -3,7 +3,7 @@ import Link from "next/link";
 import { TRACKS, examsByTrack } from "@/lib/dk/registry";
 import { HeroAccountLink } from "@/components/dk/HeroAccountLink";
 import { BySignIn } from "@/components/BySignIn";
-import { COURSE_IN, COURSE_LINE, ONLY_A1 } from "@/lib/teach/inside";
+import { COURSE_ABOUT, COURSE_IN, COURSE_LINE, COURSE_TITLE, ONLY_A1 } from "@/lib/teach/inside";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 import { CITIZENSHIP_RULE, DECIDES, IR_PASS, LISTENING_DRILLS, MB_PASS, NO_LISTENING, PASS_RULE, PD2_LEVEL, PD3_LEVEL, RESIDENCE_FAST, RESIDENCE_FOUR, RESIDENCE_RULE } from "@/lib/dk/exam-facts";
 import { CURRENT_AS_OF, PACK_FULL, PACK_LINE } from "@/lib/dk/pack-2026";
@@ -209,7 +209,9 @@ export default function Home() {
       {COURSE_IN && (
         <section className="border-t border-almi-bg-peach px-6 py-12" data-testid="course">
           <div className="mx-auto max-w-3xl rounded-3xl border border-almi-bg-peach bg-almi-paper p-6 sm:p-8">
-            <h2 className="text-2xl font-semibold text-almi-ink">New to Danish? Start from the beginning.</h2>
+            <h2 className="text-2xl font-semibold text-almi-ink">{COURSE_TITLE}</h2>
+            <p className="mt-3 text-base text-almi-text">{COURSE_ABOUT}</p>
+            <h3 className="mt-6 text-lg font-semibold text-almi-ink">New to Danish? Start from the beginning.</h3>
             <p className="mt-3 text-base text-almi-text">{COURSE_LINE}. A short placement test shows you where to start.</p>
             <p className="mt-2 text-sm text-almi-text-muted">{ONLY_A1}</p>
             <Link href="/learn" className="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral/60 px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10">
