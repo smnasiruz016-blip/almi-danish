@@ -256,9 +256,10 @@
    "id": "d0026",
    "lines": [
     {
-     "voice": "da-DK-ChristelNeural",
+     "voice": "da-DK-JeppeNeural",
      "text": "Z",
-     "rate": "-20%"
+     "rate": "-20%",
+     "say": "sæt"
     }
    ]
   },
