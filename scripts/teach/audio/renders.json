@@ -428,16 +428,17 @@
  "d0026": {
   "asked": [
    {
-    "voice": "da-DK-ChristelNeural",
+    "voice": "da-DK-JeppeNeural",
     "text": "Z",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "sæt"
    }
   ],
   "file": "d0026.mp3",
   "voices": [
-   "da-DK-ChristelNeural"
+   "da-DK-JeppeNeural"
   ],
-  "seconds": 0.58,
+  "seconds": 0.66,
   "pieces": [
    ".audio-pieces/d0026/00.wav"
   ]

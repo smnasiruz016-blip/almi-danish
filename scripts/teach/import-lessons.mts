@@ -105,7 +105,8 @@ const clip = (t: Target, where: string, role = "F1", word = false) => {
   const take = TAKES[c.id], line = jobs.get(c.id)!.lines[0];
   if (take) {
     if (take.role && !word) wrongClips.push(`${c.id}: only a word may be read by somebody else`);
-    if (take.say && onlyWords(take.say) !== onlyWords(t.text)) wrongClips.push(`${c.id}: the take "${take.say}" has other words than "${t.text}"`);
+    // the one letter the voice does not know by its Danish name: it read a bare Z as "se", the name of C (1 January 2027)
+    if (take.say && !(t.text === "Z" && take.say === "sæt") && onlyWords(take.say) !== onlyWords(t.text)) wrongClips.push(`${c.id}: the take "${take.say}" has other words than "${t.text}"`);
     if (take.role) { line.voice = TEACH_VOICES[take.role]; if (TEACH_PITCH[take.role]) line.pitch = TEACH_PITCH[take.role]; else delete line.pitch; }
     if (take.rate) line.rate = take.rate;
     if (take.say) line.say = take.say;

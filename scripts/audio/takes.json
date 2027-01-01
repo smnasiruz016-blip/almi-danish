@@ -470,5 +470,11 @@
   "role": "F1",
   "rate": "-5%",
   "evidence": "large-v3: Skjorde 2.2; det 9.2, Tak 14.2, Godt 11.9"
+ },
+ "d0026": {
+  "role": "M1",
+  "rate": "-20%",
+  "say": "sæt",
+  "evidence": "the voice read the bare letter Z as se, like C; the Danish letter name is sæt"
  }
 }

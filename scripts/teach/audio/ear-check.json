@@ -368,17 +368,16 @@
    ]
   },
   "d0026": {
-   "pass": false,
-   "sha": "bb708b4d9dbf107c",
-   "seconds": 0.58,
+   "pass": true,
+   "sha": "5d43e73a7a02c933",
+   "seconds": 0.66,
    "lengthOk": true,
    "lines": [
     {
      "text": "Z",
-     "heard": "Se.",
-     "pass": false,
-     "model": "large-v3",
-     "evidence": "tried first; against C: clip -1.9, its own recording -2.5 TOO NEAR"
+     "heard": "Set.",
+     "pass": true,
+     "model": "small@6"
     }
    ]
   },
