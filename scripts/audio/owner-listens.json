@@ -27,9 +27,9 @@
   },
   "d0078": {
    "text": "Ayesha: a, y, e, æs, hå, a.",
-   "sha": "4539e89bc3098497",
-   "heardBySoftware": "Ayesha, A-Y-E-A-S-H, Andeles.",
-   "evidence": "a planted wrong text was not refused"
+   "sha": "5dfecdb92472036e",
+   "heardBySoftware": "Ayesha, A-Y-E-S-H, Angeles.",
+   "evidence": "recorded again on 2 January 2027; the software hears nearly the same words"
   },
   "d0085": {
    "text": "F, V, W, L, M, R.",
@@ -45,9 +45,9 @@
   },
   "d0091": {
    "text": "Ayesha: a, y, e, æs, hå, a.",
-   "sha": "27410168a4d4db75",
-   "heardBySoftware": "Ayesha, A-Y-E-A-S-H, Angeles.",
-   "evidence": "a planted wrong text was not refused"
+   "sha": "6089623a94b3e8ca",
+   "heardBySoftware": "Ayesha, A-Y-E-S-H, Angeles.",
+   "evidence": "recorded again on 2 January 2027; the software hears nearly the same words"
   },
   "d0101": {
    "text": "de",
@@ -138,6 +138,12 @@
    "sha": "eb9f965324a34c22",
    "heardBySoftware": "2.",
    "evidence": "tried first; against 2: clip -9.1, its own recording -9.0 TOO NEAR"
+  },
+  "d0511": {
+   "text": "Ayesha står af ved stationen.",
+   "sha": "8b145994b05d12c1",
+   "heardBySoftware": "Ayesha står ved stationen.",
+   "evidence": "recorded again on 2 January 2027; the software hears nearly the same words"
   },
   "d0514": {
    "text": "Hvilket tog kører til Helsingør?",
@@ -255,9 +261,9 @@
   },
   "d0756": {
    "text": "Hej Søren, det er Ayesha på anden sal. Der er et problem på badeværelset.",
-   "sha": "18c72177fc3ab2fe",
+   "sha": "7f06f5b6f824b075",
    "heardBySoftware": "Har Søren, det er Ayesha på anden sag. Der er et problem på badeværelset.",
-   "evidence": ""
+   "evidence": "recorded again on 2 January 2027; the software hears nearly the same words"
   },
   "d0778": {
    "text": "Vi bor på anden sal.",
@@ -355,12 +361,6 @@
    "heardBySoftware": "Fist.",
    "evidence": "tried first; against Fist: clip -1.5, its own recording -2.3 TOO NEAR"
   },
-  "d1076": {
-   "text": "Bilal spiller cricket på søndag. Vil du komme?",
-   "sha": "a8bd1f0f420b62c7",
-   "heardBySoftware": "Bilal spiller cricket på sønd. Vil du komme?",
-   "evidence": ""
-  },
   "d0964": {
    "text": "hav",
    "sha": "6fae88b7c374b0c6",
@@ -372,6 +372,12 @@
    "sha": "54fc897783be430e",
    "heardBySoftware": "Bli.",
    "evidence": "tried first; against Bli: clip -4.0, its own recording -4.0 TOO NEAR"
+  },
+  "d1076": {
+   "text": "Bilal spiller cricket på søndag. Vil du komme?",
+   "sha": "a8bd1f0f420b62c7",
+   "heardBySoftware": "Bilal spiller cricket på sønd. Vil du komme?",
+   "evidence": ""
   }
  }
 }

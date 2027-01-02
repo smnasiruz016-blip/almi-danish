@@ -277,14 +277,15 @@
    {
     "voice": "da-DK-ChristelNeural",
     "text": "P",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "pe."
    }
   ],
   "file": "d0016.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 0.45,
+  "seconds": 0.55,
   "pieces": [
    ".audio-pieces/d0016/00.wav"
   ]
@@ -1229,14 +1230,15 @@
     "voice": "da-DK-ChristelNeural",
     "text": "Goddag. Ayesha Rana.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Goddag. Aisja Rana."
    }
   ],
   "file": "d0076.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 2.5,
+  "seconds": 2.38,
   "pieces": [
    ".audio-pieces/d0076/00.wav"
   ]
@@ -1247,14 +1249,15 @@
     "voice": "da-DK-ChristelNeural",
     "text": "Ayesha: a, y, e, æs, hå, a.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Aisja: a, y, e, æs, hå, a."
    }
   ],
   "file": "d0078.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 4.51,
+  "seconds": 4.47,
   "pieces": [
    ".audio-pieces/d0078/00.wav"
   ]
@@ -1531,14 +1534,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Ayesha: a, y, e, æs, hå, a."
+    "text": "Ayesha: a, y, e, æs, hå, a.",
+    "say": "Aisja: a, y, e, æs, hå, a."
    }
   ],
   "file": "d0091.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 4.77,
+  "seconds": 4.73,
   "pieces": [
    ".audio-pieces/d0091/00.wav"
   ]
@@ -2110,14 +2114,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Jeg er Ayesha. Han er Omar."
+    "text": "Jeg er Ayesha. Han er Omar.",
+    "say": "Jeg er Aisja. Han er Omar."
    }
   ],
   "file": "d0124.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 2.74,
+  "seconds": 2.71,
   "pieces": [
    ".audio-pieces/d0124/00.wav"
   ]
@@ -2256,14 +2261,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Omar og Ayesha, taler I dansk?"
+    "text": "Omar og Ayesha, taler I dansk?",
+    "say": "Omar og Aisja, taler I dansk?"
    }
   ],
   "file": "d0133.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 2.44,
+  "seconds": 2.21,
   "pieces": [
    ".audio-pieces/d0133/00.wav"
   ]
@@ -2306,14 +2312,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Ayesha er pakistansk. Hun kommer fra Pakistan."
+    "text": "Ayesha er pakistansk. Hun kommer fra Pakistan.",
+    "say": "Aisja er pakistansk. Hun kommer fra Pakistan."
    }
   ],
   "file": "d0135.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 3.73,
+  "seconds": 3.63,
   "pieces": [
    ".audio-pieces/d0135/00.wav"
   ]
@@ -2432,14 +2439,15 @@
     "voice": "da-DK-ChristelNeural",
     "text": "Hej, jeg hedder Ayesha. Jeg kommer fra Pakistan.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Hej, jeg hedder Aisja. Jeg kommer fra Pakistan."
    }
   ],
   "file": "d0147.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 3.55,
+  "seconds": 3.43,
   "pieces": [
    ".audio-pieces/d0147/00.wav"
   ]
@@ -2610,14 +2618,15 @@
     "voice": "da-DK-ChristelNeural",
     "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan, fra Gujranwala.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Jeg hedder Aisja. Jeg kommer fra Pakistan, fra Gujranwala."
    }
   ],
   "file": "d0156.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 4.06,
+  "seconds": 3.95,
   "pieces": [
    ".audio-pieces/d0156/00.wav"
   ]
@@ -2660,14 +2669,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan."
+    "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan.",
+    "say": "Jeg hedder Aisja. Jeg kommer fra Pakistan."
    }
   ],
   "file": "d0160.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 3.21,
+  "seconds": 3.14,
   "pieces": [
    ".audio-pieces/d0160/00.wav"
   ]
@@ -3550,14 +3560,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Mit navn er Ayesha."
+    "text": "Mit navn er Ayesha.",
+    "say": "Mit navn er Aisja."
    }
   ],
   "file": "d0210.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 1.32,
+  "seconds": 1.2,
   "pieces": [
    ".audio-pieces/d0210/00.wav"
   ]
@@ -3952,14 +3963,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Hvem er det, Ayesha?",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Hvem er det, Aisja?"
    }
   ],
   "file": "d0213.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 1.51,
+  "seconds": 1.35,
   "pieces": [
    ".audio-pieces/d0213/00.wav"
   ]
@@ -4621,14 +4633,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Ayesha er syvogtyve år."
+    "text": "Ayesha er syvogtyve år.",
+    "say": "Aisja er syvogtyve år."
    }
   ],
   "file": "d0272.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 1.62,
+  "seconds": 1.53,
   "pieces": [
    ".audio-pieces/d0272/00.wav"
   ]
@@ -4747,14 +4760,15 @@
     "voice": "da-DK-ChristelNeural",
     "text": "Jeg hedder Ayesha Rana.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Jeg hedder Aisja Rana."
    }
   ],
   "file": "d0283.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 1.4,
+  "seconds": 1.31,
   "pieces": [
    ".audio-pieces/d0283/00.wav"
   ]
@@ -4783,14 +4797,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Hvad laver din mand, Ayesha?",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Hvad laver din mand, Aisja?"
    }
   ],
   "file": "d1039.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 1.75,
+  "seconds": 1.66,
   "pieces": [
    ".audio-pieces/d1039/00.wav"
   ]
@@ -5594,14 +5609,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Ayesha står op klokken syv."
+    "text": "Ayesha står op klokken syv.",
+    "say": "Aisja står op klokken syv."
    }
   ],
   "file": "d0330.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 1.45,
+  "seconds": 1.38,
   "pieces": [
    ".audio-pieces/d0330/00.wav"
   ]
@@ -5733,14 +5749,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Tak, Ayesha. Velkommen!",
     "pitch": "-12Hz",
-    "rate": "-6%"
+    "rate": "-6%",
+    "say": "Tak, Aisja. Velkommen!"
    }
   ],
   "file": "d0290.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 3.19,
+  "seconds": 2.99,
   "pieces": [
    ".audio-pieces/d0290/00.wav"
   ]
@@ -5957,14 +5974,15 @@
   "asked": [
    {
     "voice": "da-DK-JeppeNeural",
-    "text": "Godmorgen, Ayesha!"
+    "text": "Godmorgen, Ayesha!",
+    "say": "Godmorgen, Ajisja!"
    }
   ],
   "file": "d0334.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 1.49,
+  "seconds": 1.5,
   "pieces": [
    ".audio-pieces/d0334/00.wav"
   ]
@@ -6682,14 +6700,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Ayesha har fødselsdag den attende marts."
+    "text": "Ayesha har fødselsdag den attende marts.",
+    "say": "Aisja har fødselsdag den attende marts."
    }
   ],
   "file": "d0395.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 2.05,
+  "seconds": 1.94,
   "pieces": [
    ".audio-pieces/d0395/00.wav"
   ]
@@ -6884,14 +6903,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Hvornår har du fødselsdag, Ayesha?",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Hvornår har du fødselsdag, Aisja?"
    }
   ],
   "file": "d0403.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 1.99,
+  "seconds": 1.86,
   "pieces": [
    ".audio-pieces/d0403/00.wav"
   ]
@@ -7885,14 +7905,15 @@
   "asked": [
    {
     "voice": "da-DK-JeppeNeural",
-    "text": "Ayesha, er det varmt på søndag?"
+    "text": "Ayesha, er det varmt på søndag?",
+    "say": "Aisja, er det varmt på søndag?"
    }
   ],
   "file": "d1047.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 2.04,
+  "seconds": 1.88,
   "pieces": [
    ".audio-pieces/d1047/00.wav"
   ]
@@ -8229,14 +8250,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Tak, Ayesha!",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Tak, Aisja!"
    }
   ],
   "file": "d1064.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 1.22,
+  "seconds": 1.08,
   "pieces": [
    ".audio-pieces/d1064/00.wav"
   ]
@@ -8651,14 +8673,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Ayesha står af ved stationen."
+    "text": "Ayesha står af ved stationen.",
+    "say": "Aisja står af ved stationen."
    }
   ],
   "file": "d0511.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 1.53,
+  "seconds": 1.46,
   "pieces": [
    ".audio-pieces/d0511/00.wav"
   ]
@@ -9941,14 +9964,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Hej Ayesha! Hvad koster en pose ris?",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Hej Aisja! Hvad koster en pose ris?"
    }
   ],
   "file": "d0582.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 3.49,
+  "seconds": 3.38,
   "pieces": [
    ".audio-pieces/d0582/00.wav"
   ]
@@ -12785,14 +12809,15 @@
     "voice": "da-DK-ChristelNeural",
     "text": "Hej Søren, det er Ayesha på anden sal. Der er et problem på badeværelset.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Hej Søren, det er Aisja på anden sal. Der er et problem på badeværelset."
    }
   ],
   "file": "d0756.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 4.49,
+  "seconds": 4.39,
   "pieces": [
    ".audio-pieces/d0756/00.wav"
   ]
@@ -12803,14 +12828,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Hej Ayesha. Er det toilettet?",
     "pitch": "-12Hz",
-    "rate": "-6%"
+    "rate": "-6%",
+    "say": "Hej Aisja. Er det toilettet?"
    }
   ],
   "file": "d0757.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 3.31,
+  "seconds": 3.1,
   "pieces": [
    ".audio-pieces/d0757/00.wav"
   ]
@@ -13777,14 +13803,15 @@
     "voice": "da-DK-ChristelNeural",
     "text": "Goddag, det er Ayesha Rana. Jeg vil gerne bestille tid.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Goddag, det er Aisja Rana. Jeg vil gerne bestille tid."
    }
   ],
   "file": "d0817.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 3.85,
+  "seconds": 3.78,
   "pieces": [
    ".audio-pieces/d0817/00.wav"
   ]
@@ -14618,14 +14645,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Mit fornavn er Ayesha, og mit efternavn er Rana."
+    "text": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
+    "say": "Mit fornavn er Aisja, og mit efternavn er Rana."
    }
   ],
   "file": "d0865.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 3.27,
+  "seconds": 3.19,
   "pieces": [
    ".audio-pieces/d0865/00.wav"
   ]
@@ -15177,14 +15205,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Mit fornavn er Ayesha, og mit efternavn er Rana."
+    "text": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
+    "say": "Mit fornavn er Aisja, og mit efternavn er Rana."
    }
   ],
   "file": "d0899.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 3.27,
+  "seconds": 3.19,
   "pieces": [
    ".audio-pieces/d0899/00.wav"
   ]
@@ -15840,14 +15869,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Godt. Tak, Ayesha. Vi ses!",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Godt. Tak, Aisja. Vi ses!"
    }
   ],
   "file": "d1081.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 4.08,
+  "seconds": 3.92,
   "pieces": [
    ".audio-pieces/d1081/00.wav"
   ]
@@ -15894,14 +15924,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Hvor dejligt, Ayesha!",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Hvor dejligt, Ajisja!"
    }
   ],
   "file": "d1083.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 1.4,
+  "seconds": 1.43,
   "pieces": [
    ".audio-pieces/d1083/00.wav"
   ]
@@ -16567,14 +16598,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Mange hilsner fra Ayesha."
+    "text": "Mange hilsner fra Ayesha.",
+    "say": "Mange hilsner fra Aisja."
    }
   ],
   "file": "d0982.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 1.57,
+  "seconds": 1.45,
   "pieces": [
    ".audio-pieces/d0982/00.wav"
   ]
@@ -16707,14 +16739,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Ayesha og Bilal har været i Helsingør.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Aisja og Bilal har været i Helsingør."
    }
   ],
   "file": "d0989.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 2.29,
+  "seconds": 2.2,
   "pieces": [
    ".audio-pieces/d0989/00.wav"
   ]
@@ -16919,14 +16952,15 @@
     "voice": "da-DK-ChristelNeural",
     "text": "Mange hilsner, Ayesha",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Mange hilsner, Ayisja"
    }
   ],
   "file": "d1000.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 1.8,
+  "seconds": 1.82,
   "pieces": [
    ".audio-pieces/d1000/00.wav"
   ]
@@ -16985,14 +17019,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Mange hilsner fra Ayesha."
+    "text": "Mange hilsner fra Ayesha.",
+    "say": "Mange hilsner fra Aisja."
    }
   ],
   "file": "d1008.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 1.57,
+  "seconds": 1.45,
   "pieces": [
    ".audio-pieces/d1008/00.wav"
   ]
@@ -17071,14 +17106,15 @@
     "voice": "da-DK-JeppeNeural",
     "text": "Tak! Tillykke, Ayesha!",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Tak! Tillykke, Aisja!"
    }
   ],
   "file": "d1091.mp3",
   "voices": [
    "da-DK-JeppeNeural"
   ],
-  "seconds": 2.7,
+  "seconds": 2.62,
   "pieces": [
    ".audio-pieces/d1091/00.wav"
   ]
@@ -17431,14 +17467,15 @@
   "asked": [
    {
     "voice": "da-DK-ChristelNeural",
-    "text": "Jeg hedder Ayesha, og jeg kommer fra Pakistan."
+    "text": "Jeg hedder Ayesha, og jeg kommer fra Pakistan.",
+    "say": "Jeg hedder Aisja, og jeg kommer fra Pakistan."
    }
   ],
   "file": "d1030.mp3",
   "voices": [
    "da-DK-ChristelNeural"
   ],
-  "seconds": 2.62,
+  "seconds": 2.51,
   "pieces": [
    ".audio-pieces/d1030/00.wav"
   ]

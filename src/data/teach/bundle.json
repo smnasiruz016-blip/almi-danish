@@ -1,6 +1,6 @@
 {
  "packVersion": "2026-12-28.1",
- "importedAt": "2027-01-01",
+ "importedAt": "2027-01-02",
  "examLevels": {},
  "placementPolicy": {
   "levels": [
@@ -32214,7 +32214,7 @@
   "d0016": {
    "file": "d0016.mp3",
    "text": "P",
-   "seconds": 0.45,
+   "seconds": 0.55,
    "earCheck": "PASS"
   },
   "d0017": {
@@ -32574,7 +32574,7 @@
   "d0076": {
    "file": "d0076.mp3",
    "text": "Goddag. Ayesha Rana.",
-   "seconds": 2.5,
+   "seconds": 2.38,
    "earCheck": "PASS"
   },
   "d0077": {
@@ -32586,7 +32586,7 @@
   "d0078": {
    "file": "d0078.mp3",
    "text": "Ayesha: a, y, e, æs, hå, a.",
-   "seconds": 4.51,
+   "seconds": 4.47,
    "earCheck": "PASS"
   },
   "d0079": {
@@ -32664,7 +32664,7 @@
   "d0091": {
    "file": "d0091.mp3",
    "text": "Ayesha: a, y, e, æs, hå, a.",
-   "seconds": 4.77,
+   "seconds": 4.73,
    "earCheck": "PASS"
   },
   "d0092": {
@@ -32862,7 +32862,7 @@
   "d0124": {
    "file": "d0124.mp3",
    "text": "Jeg er Ayesha. Han er Omar.",
-   "seconds": 2.74,
+   "seconds": 2.71,
    "earCheck": "PASS"
   },
   "d0125": {
@@ -32916,7 +32916,7 @@
   "d0133": {
    "file": "d0133.mp3",
    "text": "Omar og Ayesha, taler I dansk?",
-   "seconds": 2.44,
+   "seconds": 2.21,
    "earCheck": "PASS"
   },
   "d0134": {
@@ -32928,7 +32928,7 @@
   "d0135": {
    "file": "d0135.mp3",
    "text": "Ayesha er pakistansk. Hun kommer fra Pakistan.",
-   "seconds": 3.73,
+   "seconds": 3.63,
    "earCheck": "PASS"
   },
   "d0136": {
@@ -33000,7 +33000,7 @@
   "d0147": {
    "file": "d0147.mp3",
    "text": "Hej, jeg hedder Ayesha. Jeg kommer fra Pakistan.",
-   "seconds": 3.55,
+   "seconds": 3.43,
    "earCheck": "PASS"
   },
   "d0148": {
@@ -33054,7 +33054,7 @@
   "d0156": {
    "file": "d0156.mp3",
    "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan, fra Gujranwala.",
-   "seconds": 4.06,
+   "seconds": 3.95,
    "earCheck": "PASS"
   },
   "d0157": {
@@ -33078,7 +33078,7 @@
   "d0160": {
    "file": "d0160.mp3",
    "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan.",
-   "seconds": 3.21,
+   "seconds": 3.14,
    "earCheck": "PASS"
   },
   "d0161": {
@@ -33378,7 +33378,7 @@
   "d0210": {
    "file": "d0210.mp3",
    "text": "Mit navn er Ayesha.",
-   "seconds": 1.32,
+   "seconds": 1.2,
    "earCheck": "PASS"
   },
   "d0211": {
@@ -33396,7 +33396,7 @@
   "d0213": {
    "file": "d0213.mp3",
    "text": "Hvem er det, Ayesha?",
-   "seconds": 1.51,
+   "seconds": 1.35,
    "earCheck": "PASS"
   },
   "d0214": {
@@ -33750,7 +33750,7 @@
   "d0272": {
    "file": "d0272.mp3",
    "text": "Ayesha er syvogtyve år.",
-   "seconds": 1.62,
+   "seconds": 1.53,
    "earCheck": "PASS"
   },
   "d0273": {
@@ -33762,7 +33762,7 @@
   "d1039": {
    "file": "d1039.mp3",
    "text": "Hvad laver din mand, Ayesha?",
-   "seconds": 1.75,
+   "seconds": 1.66,
    "earCheck": "PASS"
   },
   "d1040": {
@@ -33816,7 +33816,7 @@
   "d0283": {
    "file": "d0283.mp3",
    "text": "Jeg hedder Ayesha Rana.",
-   "seconds": 1.4,
+   "seconds": 1.31,
    "earCheck": "PASS"
   },
   "d0284": {
@@ -33858,7 +33858,7 @@
   "d0290": {
    "file": "d0290.mp3",
    "text": "Tak, Ayesha. Velkommen!",
-   "seconds": 3.19,
+   "seconds": 2.99,
    "earCheck": "PASS"
   },
   "d0291": {
@@ -34098,7 +34098,7 @@
   "d0330": {
    "file": "d0330.mp3",
    "text": "Ayesha står op klokken syv.",
-   "seconds": 1.45,
+   "seconds": 1.38,
    "earCheck": "PASS"
   },
   "d0331": {
@@ -34122,7 +34122,7 @@
   "d0334": {
    "file": "d0334.mp3",
    "text": "Godmorgen, Ayesha!",
-   "seconds": 1.49,
+   "seconds": 1.5,
    "earCheck": "PASS"
   },
   "d0335": {
@@ -34488,7 +34488,7 @@
   "d0395": {
    "file": "d0395.mp3",
    "text": "Ayesha har fødselsdag den attende marts.",
-   "seconds": 2.05,
+   "seconds": 1.94,
    "earCheck": "PASS"
   },
   "d0396": {
@@ -34536,7 +34536,7 @@
   "d0403": {
    "file": "d0403.mp3",
    "text": "Hvornår har du fødselsdag, Ayesha?",
-   "seconds": 1.99,
+   "seconds": 1.86,
    "earCheck": "PASS"
   },
   "d0404": {
@@ -34584,7 +34584,7 @@
   "d1047": {
    "file": "d1047.mp3",
    "text": "Ayesha, er det varmt på søndag?",
-   "seconds": 2.04,
+   "seconds": 1.88,
    "earCheck": "PASS"
   },
   "d1048": {
@@ -34980,7 +34980,7 @@
   "d1064": {
    "file": "d1064.mp3",
    "text": "Tak, Ayesha!",
-   "seconds": 1.22,
+   "seconds": 1.08,
    "earCheck": "PASS"
   },
   "d0478": {
@@ -35184,7 +35184,7 @@
   "d0511": {
    "file": "d0511.mp3",
    "text": "Ayesha står af ved stationen.",
-   "seconds": 1.53,
+   "seconds": 1.46,
    "earCheck": "PASS"
   },
   "d0512": {
@@ -35610,7 +35610,7 @@
   "d0582": {
    "file": "d0582.mp3",
    "text": "Hej Ayesha! Hvad koster en pose ris?",
-   "seconds": 3.49,
+   "seconds": 3.38,
    "earCheck": "PASS"
   },
   "d0583": {
@@ -36654,13 +36654,13 @@
   "d0756": {
    "file": "d0756.mp3",
    "text": "Hej Søren, det er Ayesha på anden sal. Der er et problem på badeværelset.",
-   "seconds": 4.49,
+   "seconds": 4.39,
    "earCheck": "PASS"
   },
   "d0757": {
    "file": "d0757.mp3",
    "text": "Hej Ayesha. Er det toilettet?",
-   "seconds": 3.31,
+   "seconds": 3.1,
    "earCheck": "PASS"
   },
   "d0758": {
@@ -37002,7 +37002,7 @@
   "d0817": {
    "file": "d0817.mp3",
    "text": "Goddag, det er Ayesha Rana. Jeg vil gerne bestille tid.",
-   "seconds": 3.85,
+   "seconds": 3.78,
    "earCheck": "PASS"
   },
   "d0818": {
@@ -37290,7 +37290,7 @@
   "d0865": {
    "file": "d0865.mp3",
    "text": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
-   "seconds": 3.27,
+   "seconds": 3.19,
    "earCheck": "PASS"
   },
   "d0866": {
@@ -37494,7 +37494,7 @@
   "d0899": {
    "file": "d0899.mp3",
    "text": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
-   "seconds": 3.27,
+   "seconds": 3.19,
    "earCheck": "PASS"
   },
   "d0900": {
@@ -37734,7 +37734,7 @@
   "d1081": {
    "file": "d1081.mp3",
    "text": "Godt. Tak, Ayesha. Vi ses!",
-   "seconds": 4.08,
+   "seconds": 3.92,
    "earCheck": "PASS"
   },
   "d1082": {
@@ -37746,7 +37746,7 @@
   "d1083": {
    "file": "d1083.mp3",
    "text": "Hvor dejligt, Ayesha!",
-   "seconds": 1.4,
+   "seconds": 1.43,
    "earCheck": "PASS"
   },
   "d1084": {
@@ -37992,7 +37992,7 @@
   "d0982": {
    "file": "d0982.mp3",
    "text": "Mange hilsner fra Ayesha.",
-   "seconds": 1.57,
+   "seconds": 1.45,
    "earCheck": "PASS"
   },
   "d0983": {
@@ -38034,7 +38034,7 @@
   "d0989": {
    "file": "d0989.mp3",
    "text": "Ayesha og Bilal har været i Helsingør.",
-   "seconds": 2.29,
+   "seconds": 2.2,
    "earCheck": "PASS"
   },
   "d0990": {
@@ -38100,7 +38100,7 @@
   "d1000": {
    "file": "d1000.mp3",
    "text": "Mange hilsner, Ayesha",
-   "seconds": 1.8,
+   "seconds": 1.82,
    "earCheck": "PASS"
   },
   "d1001": {
@@ -38148,7 +38148,7 @@
   "d1008": {
    "file": "d1008.mp3",
    "text": "Mange hilsner fra Ayesha.",
-   "seconds": 1.57,
+   "seconds": 1.45,
    "earCheck": "PASS"
   },
   "d1009": {
@@ -38166,7 +38166,7 @@
   "d1091": {
    "file": "d1091.mp3",
    "text": "Tak! Tillykke, Ayesha!",
-   "seconds": 2.7,
+   "seconds": 2.62,
    "earCheck": "PASS"
   },
   "d1092": {
@@ -38280,7 +38280,7 @@
   "d1030": {
    "file": "d1030.mp3",
    "text": "Jeg hedder Ayesha, og jeg kommer fra Pakistan.",
-   "seconds": 2.62,
+   "seconds": 2.51,
    "earCheck": "PASS"
   },
   "d1031": {

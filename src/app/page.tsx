@@ -7,6 +7,7 @@ import { COURSE_ABOUT, COURSE_IN, COURSE_LINE, COURSE_TITLE, ONLY_A1 } from "@/l
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 import { CITIZENSHIP_RULE, DECIDES, IR_PASS, LISTENING_DRILLS, MB_PASS, NO_LISTENING, PASS_RULE, PD2_LEVEL, PD3_LEVEL, RESIDENCE_FAST, RESIDENCE_FOUR, RESIDENCE_RULE } from "@/lib/dk/exam-facts";
 import { CURRENT_AS_OF, PACK_FULL, PACK_LINE } from "@/lib/dk/pack-2026";
+import { CourseLink } from "@/components/CourseLink";
 
 // HOLDING 2026-08-09 — was `3600` (re-render hourly so newly approved testimonials appeared
 // without a redeploy). That is a recurring regeneration: ~24 ISR writes/day for one page, every
@@ -15,6 +16,7 @@ import { CURRENT_AS_OF, PACK_FULL, PACK_LINE } from "@/lib/dk/pack-2026";
 export const revalidate = false;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: {
     absolute: "AlmiDanish | Practise Danish Exams with Honest Readiness",
   },
@@ -171,6 +173,9 @@ export default function Home() {
     <div className="flex flex-1 flex-col bg-almi-bg text-almi-text">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* Hero */}
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-almi-bg via-almi-bg to-almi-bg-peach px-6 pt-16 pb-20 sm:pt-20">
         <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 z-0 h-96 w-96 rounded-full bg-almi-accent/20 blur-3xl" />

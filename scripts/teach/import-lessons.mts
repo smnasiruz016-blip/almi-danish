@@ -93,6 +93,12 @@ const PACE: Record<string, string> = {};
 /** Another take of the same text, because no listening check could confirm the first one (found and proved by the same checks): another approved
  *  reader for a word of the word list, another speed, or other marks. The words stay the same (checked below). */
 const TAKES = opt<Record<string, { role?: string; rate?: string; say?: string }>>(join(process.cwd(), "scripts/audio/takes.json")) ?? {};
+/** One clip, one reading: the bare P was heard as a vowel, so the voice gets the letter name, as the lesson teaches it. The page shows the letter.
+ *  Measured against the letter names of the other voice, 2 Jan 2027. */
+const VOICE_CLIPS: Record<string, string> = { d0016: "pe.", d0334: "Godmorgen, Ajisja!", d1083: "Hvor dejligt, Ajisja!", d1000: "Mange hilsner, Ayisja", d0874: "Ayesha." };
+/** A name the Danish voices read as written ("a-yé-sha"); the name is a-i-sha. Only the voice gets this spelling, the page shows the name as it is.
+ *  Measured against Urdu and Arabic voices, 2 Jan 2027. */
+const NAME_SAID: Record<string, string> = { Ayesha: "Aisja" };
 const onlyWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(smallIds(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json"))).clips.filter((c) => ![...replaced].some((r) => c.where.startsWith(r))).concat(newClips).map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {
@@ -111,6 +117,9 @@ const clip = (t: Target, where: string, role = "F1", word = false) => {
     if (take.rate) line.rate = take.rate;
     if (take.say) line.say = take.say;
   }
+  for (const [name, said] of Object.entries(NAME_SAID)) if (new RegExp(`\\b${name}\\b`).test(t.text)) jobs.get(c.id)!.lines[0].say = (jobs.get(c.id)!.lines[0].say ?? t.text).replaceAll(name, said);
+  if (VOICE_CLIPS[c.id]) jobs.get(c.id)!.lines[0].say = VOICE_CLIPS[c.id];
+  if (jobs.get(c.id)!.lines[0].say === jobs.get(c.id)!.lines[0].text) delete jobs.get(c.id)!.lines[0].say;
 };
 for (const l of lessons) {
   l.words.forEach((t) => clip(t, `${l.id}.words.${t.id}`, "F1", true)); l.grammar.forEach((g) => g.examples.forEach((t, i) => clip(t, `${l.id}.grammar.${g.id}.examples[${i}]`)));
