@@ -8,6 +8,7 @@ import { LISTENING_DRILLS, NO_LISTENING } from "@/lib/dk/exam-facts";
 import { MOCK_FORMS, mockItemsOf } from "@/lib/dk/mocks";
 import { CURRENT_AS_OF, PACK_LINE, packGroup } from "@/lib/dk/pack-2026";
 import type { PackGroup } from "@/lib/dk/pack-shared";
+import { CourseLink } from "@/components/CourseLink";
 
 const GROUPS: { g: PackGroup; name: string; text: string }[] = [
   { g: "pd1", name: "Prøve i Dansk 1", text: "The 2026 test: reading 1 hour 15 minutes (tasks 1A to 5), writing 45 minutes (a short text about you, then two notices and a form), then the oral test with three picture sheets and a recorded examiner. Two model answers for every writing task." },
@@ -18,6 +19,7 @@ const GROUPS: { g: PackGroup; name: string; text: string }[] = [
 ];
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/mock" },
   title: "Indfødsretsprøven and Medborgerskabsprøven-style practice tests and timed Danish mocks",
   description:
     `${PACK_LINE}, with a reason for every answer and model answers. Plus short timed mocks for every exam. Original AlmiDanish material.`,
@@ -33,6 +35,9 @@ export default function MockListPage() {
           {PACK_LINE}, with the times and pass rules of the real tests. {NO_LISTENING} All material is original AlmiDanish content. The
           mocks are part of the $15/month plan; practice, never an official result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         {GROUPS.map((x) => (
           <section key={x.g} id={x.g} className="mt-10 scroll-mt-32">
             <h2 className="text-xl font-semibold text-almi-ink">{x.name}</h2>

@@ -6,6 +6,7 @@ import {
   KNOWLEDGE_EXAMS,
   type ExamMeta,
 } from "@/lib/dk/registry";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: {
@@ -51,6 +52,9 @@ export default function DanishExamsHub() {
           Immigration and Integration, plus the two Danish society knowledge tests. {NO_LISTENING} Pick a
           level for an honest readiness estimate — never a fabricated official result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         <p className="mt-3 text-sm">
           <Link href="/exams/facts" className="font-semibold text-almi-coral-deep underline">Test parts, pass marks, dates and fees</Link>
           {" · "}

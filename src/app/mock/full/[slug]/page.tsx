@@ -15,7 +15,7 @@ export const generateStaticParams = () => PACK_MOCKS.map((m) => ({ slug: m.page.
 type Params = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const m = packBySlug((await params).slug)?.page;
-  return m ? { title: m.title, description: `${m.lead} Original AlmiDanish material, not an official exam.`, alternates: { canonical: `/mock/full/${m.slug}` } } : {};
+  return m ? { title: m.title, description: `${m.title}. ${m.lead} Original AlmiDanish material, not an official exam.`, alternates: { canonical: `/mock/full/${m.slug}` } } : {};
 }
 
 export default async function FullMockPage({ params }: Params) {

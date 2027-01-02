@@ -158,7 +158,8 @@
     {
      "voice": "da-DK-ChristelNeural",
      "text": "P",
-     "rate": "-20%"
+     "rate": "-20%",
+     "say": "pe."
     }
    ]
   },
@@ -761,7 +762,8 @@
      "voice": "da-DK-ChristelNeural",
      "text": "Goddag. Ayesha Rana.",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Goddag. Aisja Rana."
     }
    ]
   },
@@ -783,7 +785,8 @@
      "voice": "da-DK-ChristelNeural",
      "text": "Ayesha: a, y, e, æs, hå, a.",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Aisja: a, y, e, æs, hå, a."
     }
    ]
   },
@@ -906,7 +909,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Ayesha: a, y, e, æs, hå, a."
+     "text": "Ayesha: a, y, e, æs, hå, a.",
+     "say": "Aisja: a, y, e, æs, hå, a."
     }
    ]
   },
@@ -1236,7 +1240,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Jeg er Ayesha. Han er Omar."
+     "text": "Jeg er Ayesha. Han er Omar.",
+     "say": "Jeg er Aisja. Han er Omar."
     }
    ]
   },
@@ -1317,7 +1322,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Omar og Ayesha, taler I dansk?"
+     "text": "Omar og Ayesha, taler I dansk?",
+     "say": "Omar og Aisja, taler I dansk?"
     }
    ]
   },
@@ -1335,7 +1341,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Ayesha er pakistansk. Hun kommer fra Pakistan."
+     "text": "Ayesha er pakistansk. Hun kommer fra Pakistan.",
+     "say": "Aisja er pakistansk. Hun kommer fra Pakistan."
     }
    ]
   },
@@ -1467,7 +1474,8 @@
      "voice": "da-DK-ChristelNeural",
      "text": "Hej, jeg hedder Ayesha. Jeg kommer fra Pakistan.",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Hej, jeg hedder Aisja. Jeg kommer fra Pakistan."
     }
    ]
   },
@@ -1566,7 +1574,8 @@
      "voice": "da-DK-ChristelNeural",
      "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan, fra Gujranwala.",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Jeg hedder Aisja. Jeg kommer fra Pakistan, fra Gujranwala."
     }
    ]
   },
@@ -1604,7 +1613,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan."
+     "text": "Jeg hedder Ayesha. Jeg kommer fra Pakistan.",
+     "say": "Jeg hedder Aisja. Jeg kommer fra Pakistan."
     }
    ]
   },
@@ -2090,7 +2100,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Mit navn er Ayesha."
+     "text": "Mit navn er Ayesha.",
+     "say": "Mit navn er Aisja."
     }
    ]
   },
@@ -2119,7 +2130,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Hvem er det, Ayesha?",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Hvem er det, Aisja?"
     }
    ]
   },
@@ -2711,7 +2723,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Ayesha er syvogtyve år."
+     "text": "Ayesha er syvogtyve år.",
+     "say": "Aisja er syvogtyve år."
     }
    ]
   },
@@ -2731,7 +2744,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Hvad laver din mand, Ayesha?",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Hvad laver din mand, Aisja?"
     }
    ]
   },
@@ -2830,7 +2844,8 @@
      "voice": "da-DK-ChristelNeural",
      "text": "Jeg hedder Ayesha Rana.",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Jeg hedder Aisja Rana."
     }
    ]
   },
@@ -2907,7 +2922,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Tak, Ayesha. Velkommen!",
      "pitch": "-12Hz",
-     "rate": "-6%"
+     "rate": "-6%",
+     "say": "Tak, Aisja. Velkommen!"
     }
    ]
   },
@@ -3296,7 +3312,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Ayesha står op klokken syv."
+     "text": "Ayesha står op klokken syv.",
+     "say": "Aisja står op klokken syv."
     }
    ]
   },
@@ -3333,7 +3350,8 @@
    "lines": [
     {
      "voice": "da-DK-JeppeNeural",
-     "text": "Godmorgen, Ayesha!"
+     "text": "Godmorgen, Ayesha!",
+     "say": "Godmorgen, Ajisja!"
     }
    ]
   },
@@ -3944,7 +3962,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Ayesha har fødselsdag den attende marts."
+     "text": "Ayesha har fødselsdag den attende marts.",
+     "say": "Aisja har fødselsdag den attende marts."
     }
    ]
   },
@@ -4019,7 +4038,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Hvornår har du fødselsdag, Ayesha?",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Hvornår har du fødselsdag, Aisja?"
     }
    ]
   },
@@ -4105,7 +4125,8 @@
    "lines": [
     {
      "voice": "da-DK-JeppeNeural",
-     "text": "Ayesha, er det varmt på søndag?"
+     "text": "Ayesha, er det varmt på søndag?",
+     "say": "Aisja, er det varmt på søndag?"
     }
    ]
   },
@@ -4772,7 +4793,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Tak, Ayesha!",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Tak, Aisja!"
     }
    ]
   },
@@ -5102,7 +5124,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Ayesha står af ved stationen."
+     "text": "Ayesha står af ved stationen.",
+     "say": "Aisja står af ved stationen."
     }
    ]
   },
@@ -5805,7 +5828,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Hej Ayesha! Hvad koster en pose ris?",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Hej Aisja! Hvad koster en pose ris?"
     }
    ]
   },
@@ -7521,7 +7545,8 @@
      "voice": "da-DK-ChristelNeural",
      "text": "Hej Søren, det er Ayesha på anden sal. Der er et problem på badeværelset.",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Hej Søren, det er Aisja på anden sal. Der er et problem på badeværelset."
     }
    ]
   },
@@ -7532,7 +7557,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Hej Ayesha. Er det toilettet?",
      "pitch": "-12Hz",
-     "rate": "-6%"
+     "rate": "-6%",
+     "say": "Hej Aisja. Er det toilettet?"
     }
    ]
   },
@@ -8107,7 +8133,8 @@
      "voice": "da-DK-ChristelNeural",
      "text": "Goddag, det er Ayesha Rana. Jeg vil gerne bestille tid.",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Goddag, det er Aisja Rana. Jeg vil gerne bestille tid."
     }
    ]
   },
@@ -8578,7 +8605,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Mit fornavn er Ayesha, og mit efternavn er Rana."
+     "text": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
+     "say": "Mit fornavn er Aisja, og mit efternavn er Rana."
     }
    ]
   },
@@ -8919,7 +8947,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Mit fornavn er Ayesha, og mit efternavn er Rana."
+     "text": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
+     "say": "Mit fornavn er Aisja, og mit efternavn er Rana."
     }
    ]
   },
@@ -9316,7 +9345,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Godt. Tak, Ayesha. Vi ses!",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Godt. Tak, Aisja. Vi ses!"
     }
    ]
   },
@@ -9338,7 +9368,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Hvor dejligt, Ayesha!",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Hvor dejligt, Ajisja!"
     }
    ]
   },
@@ -9740,7 +9771,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Mange hilsner fra Ayesha."
+     "text": "Mange hilsner fra Ayesha.",
+     "say": "Mange hilsner fra Aisja."
     }
    ]
   },
@@ -9815,7 +9847,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Ayesha og Bilal har været i Helsingør.",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Aisja og Bilal har været i Helsingør."
     }
    ]
   },
@@ -9936,7 +9969,8 @@
      "voice": "da-DK-ChristelNeural",
      "text": "Mange hilsner, Ayesha",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Mange hilsner, Ayisja"
     }
    ]
   },
@@ -10010,7 +10044,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Mange hilsner fra Ayesha."
+     "text": "Mange hilsner fra Ayesha.",
+     "say": "Mange hilsner fra Aisja."
     }
    ]
   },
@@ -10043,7 +10078,8 @@
      "voice": "da-DK-JeppeNeural",
      "text": "Tak! Tillykke, Ayesha!",
      "pitch": "+12Hz",
-     "rate": "+6%"
+     "rate": "+6%",
+     "say": "Tak! Tillykke, Aisja!"
     }
    ]
   },
@@ -10236,7 +10272,8 @@
    "lines": [
     {
      "voice": "da-DK-ChristelNeural",
-     "text": "Jeg hedder Ayesha, og jeg kommer fra Pakistan."
+     "text": "Jeg hedder Ayesha, og jeg kommer fra Pakistan.",
+     "say": "Jeg hedder Aisja, og jeg kommer fra Pakistan."
     }
    ]
   },

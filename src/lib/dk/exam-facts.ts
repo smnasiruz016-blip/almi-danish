@@ -30,7 +30,7 @@ export const PD2_LEVEL = "Prøve i Dansk 2 is at CEFR level B1 in the written pa
 export const PD3_LEVEL = "Prøve i Dansk 3 is at CEFR level B2 in all parts, written and oral.";
 /** For Prøve i Dansk 2 and 3 (Prøve i Dansk 1 is passed or not passed; Studieprøven needs 02 in each part). */
 export const PASS_RULE = "Each test gives three grades on the 7-point scale, for reading, writing and oral. The oral grade counts double, and you pass with an average of at least 2.0.";
-export const RESIDENCE_RULE = "For permanent residence you must pass Prøve i Dansk 2 (or a test at the same or a higher level). You must also meet at least 2 of 4 extra conditions:";
+export const RESIDENCE_RULE = "For permanent residence you must pass Prøve i Dansk 2 (or a test at the same or a higher level). You must meet the other basic conditions too, and at least 2 of 4 extra conditions:";
 export const RESIDENCE_FOUR = [
   "pass Prøve i Dansk 3 (or a test at the same or a higher level);",
   "pass Medborgerskabsprøven, or show at least one year of active citizenship;",
@@ -54,7 +54,8 @@ export const CITIZENSHIP_FACTS = [
   "No overdue debt to the public",
 ] as const;
 export const RESIDENCE_READ_ON = "2026-12-18";
-export const DECIDES = "The Ministry of Immigration and Integration handles citizenship applications, and only Folketinget can grant citizenship. The immigration authorities decide on residence.";
+/** the ministry's page SRC.ministry, read on 2 January 2027 */
+export const DECIDES = "Only Folketinget can grant citizenship. On 2 January 2027 the Ministry of Immigration and Integration said that it does not process applications for citizenship until it is clear which conditions will apply, so the conditions here can change: read its page before you apply. The immigration authorities decide on residence.";
 
 /* ── the tests, one by one ────────────────────────────────────────────────────────────────────────────────────────── */
 export interface TestFact { slug: string; name: string; level: string; parts: string[]; pass: string; src: string }
@@ -87,7 +88,7 @@ export const testFact = (slug: string) => TESTS.find((t) => t.slug === slug);
 export const FEES = [
   { what: "Prøve i Dansk 1, 2 or 3 in 2027, if you pay yourself", fee: "1,689 kr.", src: SRC.home },
   { what: "Studieprøven in 2027, if you pay yourself", fee: "2,024 kr.", src: SRC.home },
-  { what: "Indfødsretsprøven and Medborgerskabsprøven in 2027", fee: "Not yet set on 20 December 2026", src: SRC.home },
+  { what: "Indfødsretsprøven and Medborgerskabsprøven in 2027", fee: "Not yet set on 2 January 2027", src: SRC.home },
 ] as const;
 export const DATES = [
   { what: "Studieprøven, written", date: "10 May 2027", src: SRC.home },

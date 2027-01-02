@@ -224,8 +224,8 @@
   },
   "d0016": {
    "pass": true,
-   "sha": "fe6db7c6de3f6ddf",
-   "seconds": 0.45,
+   "sha": "2fbaef1f96a04987",
+   "seconds": 0.55,
    "lengthOk": true,
    "lines": [
     {
@@ -1090,13 +1090,13 @@
   },
   "d0076": {
    "pass": true,
-   "sha": "ef0a4225e52f9a16",
-   "seconds": 2.5,
+   "sha": "daa31bc6cb4877b7",
+   "seconds": 2.38,
    "lengthOk": true,
    "lines": [
     {
      "text": "Goddag. Ayesha Rana.",
-     "heard": "God dag. Ayesha Rana",
+     "heard": "God dag. Aisha Rana",
      "pass": true,
      "model": "large-v3#"
     }
@@ -1118,17 +1118,15 @@
   },
   "d0078": {
    "pass": false,
-   "sha": "4539e89bc3098497",
-   "seconds": 4.51,
+   "sha": "5dfecdb92472036e",
+   "seconds": 4.47,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ayesha: a, y, e, æs, hå, a.",
-     "heard": "Ayesha, A-Y-E-A-S-H, Andeles.",
+     "heard": "Ayesha, A-Y-E-S-H, Angeles.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 6: Æs, æ, y, i, æs, ho, andilles -6.8, E-H-A-U-I-E-S-H-N-D-L-S -7.9, E-s, æ, y, i, e-s, h, endelig -7.9; against Æs, æ, y, i, æs, ho, andilles: clip -18.3, its own recording -22.7; against E-H-A-U-I-E-S-H-N-D-L-S: clip -17.2, its own recording -19.8; against E-s, æ, y, i, e-s, h, endelig: clip -17.2, its own recording -27.7; against Ayesha, A-Y-E-A-S-H, Andeles: clip -12.4, its own recording -19.5; against Ayesha: a, y, e, æs, hå: clip -0.3, its own recording -5.8; 4.37 s, rendered again 4.49 s",
-     "open": "a planted wrong text was not refused"
+     "model": "large-v3"
     }
    ]
   },
@@ -1306,17 +1304,15 @@
   },
   "d0091": {
    "pass": false,
-   "sha": "27410168a4d4db75",
-   "seconds": 4.77,
+   "sha": "6089623a94b3e8ca",
+   "seconds": 4.73,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ayesha: a, y, e, æs, hå, a.",
-     "heard": "Ayesha, A-Y-E-A-S-H, Angeles.",
+     "heard": "Ayesha, A-Y-E-S-H, Angeles.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 6: Æs, æ, y, i, æs, ho, andilles -6.7, EES, E, Y, I, EES, H, andilles -7.7, H-e-u-i-e-s-h-andilis -11.8; against Æs, æ, y, i, æs, ho, andilles: clip -18.4, its own recording -23.8; against EES, E, Y, I, EES, H, andilles: clip -17.4, its own recording -28.3; against H-e-u-i-e-s-h-andilis: clip -13.3, its own recording -23.1; against Ayesha, A-Y-E-A-S-H, Angeles: clip -9.6, its own recording -15.4; against Ayesha: a, y, e, æs, hå: clip +0.6, its own recording -5.3; 4.64 s, rendered again 4.76 s",
-     "open": "a planted wrong text was not refused"
+     "model": "large-v3"
     }
    ]
   },
@@ -1788,8 +1784,8 @@
   },
   "d0124": {
    "pass": true,
-   "sha": "f9d21169b8e4902e",
-   "seconds": 2.74,
+   "sha": "acd86c40b5e643d6",
+   "seconds": 2.71,
    "lengthOk": true,
    "lines": [
     {
@@ -1914,8 +1910,8 @@
   },
   "d0133": {
    "pass": true,
-   "sha": "fa15135cf95e1919",
-   "seconds": 2.44,
+   "sha": "37b202fe9803931a",
+   "seconds": 2.21,
    "lengthOk": true,
    "lines": [
     {
@@ -1942,8 +1938,8 @@
   },
   "d0135": {
    "pass": true,
-   "sha": "77e81a123dc393be",
-   "seconds": 3.73,
+   "sha": "e2fb81b586390652",
+   "seconds": 3.63,
    "lengthOk": true,
    "lines": [
     {
@@ -2111,8 +2107,8 @@
   },
   "d0147": {
    "pass": true,
-   "sha": "edaa39c96df1b86f",
-   "seconds": 3.55,
+   "sha": "6cad827357a13d99",
+   "seconds": 3.43,
    "lengthOk": true,
    "lines": [
     {
@@ -2239,8 +2235,8 @@
   },
   "d0156": {
    "pass": true,
-   "sha": "f893b6d8ac3a3cf0",
-   "seconds": 4.06,
+   "sha": "591390bcd3d4d24f",
+   "seconds": 3.95,
    "lengthOk": true,
    "lines": [
     {
@@ -2296,8 +2292,8 @@
   },
   "d0160": {
    "pass": true,
-   "sha": "71a614fe9110b3c5",
-   "seconds": 3.21,
+   "sha": "428ccbe5a55d0fb9",
+   "seconds": 3.14,
    "lengthOk": true,
    "lines": [
     {
@@ -3017,15 +3013,15 @@
   },
   "d0210": {
    "pass": true,
-   "sha": "83d14612d14fea2f",
-   "seconds": 1.32,
+   "sha": "1ca53dd6e498888e",
+   "seconds": 1.2,
    "lengthOk": true,
    "lines": [
     {
      "text": "Mit navn er Ayesha.",
      "heard": "Mit navn er Ayesha.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -3059,15 +3055,15 @@
   },
   "d0213": {
    "pass": true,
-   "sha": "4feeba716863060e",
-   "seconds": 1.51,
+   "sha": "27488cedbaf4dbb5",
+   "seconds": 1.35,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hvem er det, Ayesha?",
      "heard": "Hvem er det, Ayesha?",
      "pass": true,
-     "model": "small@6"
+     "model": "large-v3#"
     }
    ]
   },
@@ -3195,9 +3191,7 @@
      "text": "Ja, jeg har en datter.",
      "heard": "Ja, jeg har en del af.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 6: Ja, jeg har en datter -1.4, Ja, jeg har en data -1.7, Ja, jeg har en del af -5.1; against Ja, jeg har en data: clip +0.3, its own recording -2.9; against Ja, jeg har en del af: clip +3.7, its own recording -4.0; against Ja, jeg har en: clip +4.4, its own recording -6.3; against Ja, ja har enten: clip +8.1, its own recording -4.1; against Det er jeg har entet om: clip +9.0, its own recording -7.9; 1.28 s, rendered again 1.28 s",
-     "open": "could not be tested again: the voice service was away"
+     "model": "large-v3"
     }
    ]
   },
@@ -3908,8 +3902,8 @@
   },
   "d0272": {
    "pass": true,
-   "sha": "54a5bd85d78b36c8",
-   "seconds": 1.62,
+   "sha": "320c7eab4d325577",
+   "seconds": 1.53,
    "lengthOk": true,
    "lines": [
     {
@@ -3936,15 +3930,15 @@
   },
   "d1039": {
    "pass": true,
-   "sha": "2b19d35a0a309364",
-   "seconds": 1.75,
+   "sha": "66fe5047cc8b58e1",
+   "seconds": 1.66,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hvad laver din mand, Ayesha?",
      "heard": "Hvad laver din mand, Ayesha?",
      "pass": true,
-     "model": "medium"
+     "model": "small@6"
     }
    ]
   },
@@ -4064,15 +4058,15 @@
   },
   "d0283": {
    "pass": true,
-   "sha": "9a018e79441c26ec",
-   "seconds": 1.4,
+   "sha": "33478d9d56f8282e",
+   "seconds": 1.31,
    "lengthOk": true,
    "lines": [
     {
      "text": "Jeg hedder Ayesha Rana.",
      "heard": "Jeg hedder Ayesha Rana.",
      "pass": true,
-     "model": "small@6"
+     "model": "medium@6"
     }
    ]
   },
@@ -4162,8 +4156,8 @@
   },
   "d0290": {
    "pass": true,
-   "sha": "85a27d8c114d1173",
-   "seconds": 3.19,
+   "sha": "efc881da79fde8bd",
+   "seconds": 2.99,
    "lengthOk": true,
    "lines": [
     {
@@ -4747,15 +4741,15 @@
   },
   "d0330": {
    "pass": true,
-   "sha": "49b7e93572f3ed09",
-   "seconds": 1.45,
+   "sha": "8318b62bc96990d4",
+   "seconds": 1.38,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ayesha står op klokken syv.",
-     "heard": "Ayesha står op kl. syv.",
+     "heard": "Ayesha står op kl. 7.",
      "pass": true,
-     "model": "large-v3#"
+     "model": "small@6"
     }
    ]
   },
@@ -4803,8 +4797,8 @@
   },
   "d0334": {
    "pass": true,
-   "sha": "62c2802790738a5c",
-   "seconds": 1.49,
+   "sha": "2a62e7b7246569fa",
+   "seconds": 1.5,
    "lengthOk": true,
    "lines": [
     {
@@ -5671,8 +5665,8 @@
   },
   "d0395": {
    "pass": true,
-   "sha": "3a01b1a79e4478f5",
-   "seconds": 2.05,
+   "sha": "c18f5ed3ecf28eb1",
+   "seconds": 1.94,
    "lengthOk": true,
    "lines": [
     {
@@ -5783,13 +5777,13 @@
   },
   "d0403": {
    "pass": true,
-   "sha": "a006dd2b7e71f180",
-   "seconds": 1.99,
+   "sha": "2d4b67d35b7fe30f",
+   "seconds": 1.86,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hvornår har du fødselsdag, Ayesha?",
-     "heard": "Hvornår har du fødselsdag? Ayesha?",
+     "heard": "Hvornår har du fødselsdag, Ayesha?",
      "pass": true,
      "model": "medium"
     }
@@ -5895,8 +5889,8 @@
   },
   "d1047": {
    "pass": true,
-   "sha": "904601cdbaef42a3",
-   "seconds": 2.04,
+   "sha": "f10ce8c7c3a36245",
+   "seconds": 1.88,
    "lengthOk": true,
    "lines": [
     {
@@ -6829,8 +6823,8 @@
   },
   "d1064": {
    "pass": true,
-   "sha": "ef5bcdb7352f74b9",
-   "seconds": 1.22,
+   "sha": "e2c40362e5fb8b5e",
+   "seconds": 1.08,
    "lengthOk": true,
    "lines": [
     {
@@ -7313,18 +7307,16 @@
    ]
   },
   "d0511": {
-   "pass": true,
-   "sha": "d2c406aa8d5d5ddf",
-   "seconds": 1.53,
+   "pass": false,
+   "sha": "8b145994b05d12c1",
+   "seconds": 1.46,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ayesha står af ved stationen.",
      "heard": "Ayesha står ved stationen.",
-     "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 5: Ayesha står over stationen -1.3, Ayesha står ved stationen -2.0, Ayesha står af i stationen -3.3; against Ayesha står over stationen: clip -2.3, its own recording -7.1; against Ayesha står ved stationen: clip -1.6, its own recording -7.3; against Ayesha står af i stationen: clip -0.2, its own recording -2.7; against Ayesha står af ved: clip +4.3, its own recording -6.3; 1.39 s, rendered again 1.61 s",
-     "by": "chosen against its rivals"
+     "pass": false,
+     "model": "large-v3"
     }
    ]
   },
@@ -8320,8 +8312,8 @@
   },
   "d0582": {
    "pass": true,
-   "sha": "a8b4cc0ab6a1e870",
-   "seconds": 3.49,
+   "sha": "6dad7e63a25d5bbb",
+   "seconds": 3.38,
    "lengthOk": true,
    "lines": [
     {
@@ -10805,8 +10797,8 @@
   },
   "d0756": {
    "pass": false,
-   "sha": "18c72177fc3ab2fe",
-   "seconds": 4.49,
+   "sha": "7f06f5b6f824b075",
+   "seconds": 4.39,
    "lengthOk": true,
    "lines": [
     {
@@ -10819,15 +10811,15 @@
   },
   "d0757": {
    "pass": true,
-   "sha": "8555d304032a5f40",
-   "seconds": 3.31,
+   "sha": "c72ddaa6412130d5",
+   "seconds": 3.1,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hej Ayesha. Er det toilettet?",
-     "heard": "Hej, Ayesha. Er det toilettet?",
+     "heard": "Hej Ayesha. Er det toilettet?",
      "pass": true,
-     "model": "medium"
+     "model": "medium@6"
     }
    ]
   },
@@ -11177,9 +11169,7 @@
      "text": "Hej! Det er Søren, viceværten. Hvordan er lejligheden?",
      "heard": "Hej, det er Søren, viseverden. Hvordan er lejligheden?",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 3: Hej, det er Søren Viseverden. Hvordan er lejligheden -3.1, Hej! Det er Søren, viceværten. Hvordan er lejligheden -6.7, Hej! Det er Søren, viceværten. Hvordan er -11.0; against Hej, det er Søren Viseverden. Hvordan er lejligheden: clip -3.5, its own recording -5.7; against Hej! Det er Søren, viceværten. Hvordan er: clip +4.3, its own recording -6.6; 5.75 s, rendered again 5.75 s",
-     "open": "did not pass a second time"
+     "model": "large-v3"
     }
    ]
   },
@@ -11638,15 +11628,15 @@
   },
   "d0817": {
    "pass": true,
-   "sha": "3208fe4a0cd32a8e",
-   "seconds": 3.85,
+   "sha": "26ea566ab2bdcc3f",
+   "seconds": 3.78,
    "lengthOk": true,
    "lines": [
     {
      "text": "Goddag, det er Ayesha Rana. Jeg vil gerne bestille tid.",
      "heard": "Goddag, det er Ayesha Rana. Jeg vil gerne bestille tid.",
      "pass": true,
-     "model": "medium"
+     "model": "small@6"
     }
    ]
   },
@@ -12327,15 +12317,15 @@
   },
   "d0865": {
    "pass": true,
-   "sha": "40b1804d51e29589",
-   "seconds": 3.27,
+   "sha": "16d7b51d0f2a81f3",
+   "seconds": 3.19,
    "lengthOk": true,
    "lines": [
     {
      "text": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
      "heard": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
      "pass": true,
-     "model": "medium@6"
+     "model": "large-v3#"
     }
    ]
   },
@@ -12810,13 +12800,13 @@
   },
   "d0899": {
    "pass": true,
-   "sha": "0785d49133c0ee63",
-   "seconds": 3.27,
+   "sha": "ecde1a560ab50610",
+   "seconds": 3.19,
    "lengthOk": true,
    "lines": [
     {
      "text": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
-     "heard": "Mit fornavn er Ayesha og mit efternavn er Rana. Mit fornavn er Ayesha og mit efternavn er Rana.",
+     "heard": "Mit fornavn er Ayesha, og mit efternavn er Rana.",
      "pass": true,
      "model": "medium@6"
     }
@@ -13383,8 +13373,8 @@
   },
   "d1081": {
    "pass": true,
-   "sha": "e9da765ceff436fd",
-   "seconds": 4.08,
+   "sha": "de092a61d061a784",
+   "seconds": 3.92,
    "lengthOk": true,
    "lines": [
     {
@@ -13413,13 +13403,13 @@
   },
   "d1083": {
    "pass": true,
-   "sha": "19c86783ea7a0d9d",
-   "seconds": 1.4,
+   "sha": "ad80aac258bd91bf",
+   "seconds": 1.43,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hvor dejligt, Ayesha!",
-     "heard": "Hvor dejligt, Aisha.",
+     "heard": "Hvor dejligt, Aisha!",
      "pass": true,
      "model": "large-v3#"
     }
@@ -13999,8 +13989,8 @@
   },
   "d0982": {
    "pass": true,
-   "sha": "e6c685c87da3e870",
-   "seconds": 1.57,
+   "sha": "0ab440f5d39032c0",
+   "seconds": 1.45,
    "lengthOk": true,
    "lines": [
     {
@@ -14097,8 +14087,8 @@
   },
   "d0989": {
    "pass": true,
-   "sha": "3d16bd9d99f183df",
-   "seconds": 2.29,
+   "sha": "4d2d0663ec7499ad",
+   "seconds": 2.2,
    "lengthOk": true,
    "lines": [
     {
@@ -14255,8 +14245,8 @@
   },
   "d1000": {
    "pass": true,
-   "sha": "61ba9add27dc212b",
-   "seconds": 1.8,
+   "sha": "cb44df20740fad76",
+   "seconds": 1.82,
    "lengthOk": true,
    "lines": [
     {
@@ -14371,8 +14361,8 @@
   },
   "d1008": {
    "pass": true,
-   "sha": "db67adaa3e8e15e1",
-   "seconds": 1.57,
+   "sha": "7a983bf473113602",
+   "seconds": 1.45,
    "lengthOk": true,
    "lines": [
     {
@@ -14413,15 +14403,15 @@
   },
   "d1091": {
    "pass": true,
-   "sha": "7d24936ce0c70692",
-   "seconds": 2.7,
+   "sha": "1835bf2c7409db8d",
+   "seconds": 2.62,
    "lengthOk": true,
    "lines": [
     {
      "text": "Tak! Tillykke, Ayesha!",
-     "heard": "Tak. Tillykke, Aisha.",
+     "heard": "Tak. Til lykke, Aisha.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -14679,8 +14669,8 @@
   },
   "d1030": {
    "pass": true,
-   "sha": "f2e57e2c5f3d70e6",
-   "seconds": 2.62,
+   "sha": "e0b94f3baf85729f",
+   "seconds": 2.51,
    "lengthOk": true,
    "lines": [
     {
